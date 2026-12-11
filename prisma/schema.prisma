@@ -1,0 +1,167 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Existing user model (NextAuth) retained
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt @default(now())
+  password  String?
+  accounts  Account[]
+  sessions  Session[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope            String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ============ Character Casting Library ============
+
+model Character {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  name          String
+  aliases       String   @default("[]") // JSON array of display aliases
+  franchise     String   @default("DC") // DC | Marvel
+  tier          String   @default("guest") // main | recurring | guest (BTVA billing)
+  // casting class: named characters vs the unnamed background-extras pool
+  // ("Guard 1", "Doctor (2)") — extras stay fully castable/searchable but
+  // carry their own browse class instead of diluting the named roster
+  roleClass     String   @default("named") // named | extra
+  alignment     String   @default("unknown") // hero | villain | antihero | neutral | unknown
+  roleType      String? // casting archetype, e.g. "Vigilante Hero"
+  personality   String?
+  powers        String   @default("[]") // JSON array
+  backstory     String? // wiki-grounded narrative
+  proDescription String? // casting-focused description for writers
+  storyHooks    String   @default("[]") // JSON array of plot seeds
+  shows         String   @default("[]") // JSON [{show, showName, section}] — section: main|recurring|guest|wiki(extended archive)|film(feature-film cast sheet)
+  variants      String   @default("[]") // JSON [{name, show}]
+  incarnations  Int      @default(0)
+  imagePath     String? // /characters/{slug}.jpg when available
+  hasImage      Boolean  @default(false)
+  btvaImage     String? // BehindTheVoiceActors portrait URL (fallback image source)
+  gallery       String   @default("[]") // JSON [{src, show, showName}] extra multi-show portraits
+  tropes        String   @default("[]") // JSON array of TVTropes trope names
+  tropeSource   String? // TVTropes character page the tropes came from
+  wikiUrl       String? // canonical fandom wiki page for this character
+  wikiData      String? // JSON {source, title, bio, primaryImage, images[], categories[], appearances[]}
+  showCount     Int      @default(0)
+  searchText    String   @default("")
+  curated       Boolean  @default(false) // hand-written profile
+  narrative     String?  // 26-field story-engine framework JSON (episode-level dramatic bible)
+  voiceCast     String?  // JSON {cast:[{name, shows:[{show,showName}], count}], otherCount} — BTVA voice-actor credits (the casting record for animation)
+  relationships String?  // JSON [{slug, type: opposition|opposed-by, note}] — canon relationship web mined from story bibles
+  fanScore      Int      @default(0) // 0-100 researched fan rating (IMDb episode quality + fan buzz + depth + prominence)
+  fanData       String?  // JSON {label, ep, signals, buzz, parts} — score breakdown from fan-score.py
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt @default(now())
+
+  @@index([tier])
+  @@index([alignment])
+  @@index([franchise])
+  @@index(asImage])
+  @@index([showCount])
+  @@index([fanScore])
+  @@index([name])
+}
+
+// TVTropes trope dictionary — the on-site Trope Codex. Full entries
+// (laconic + multi-paragraph description) render in-app; nothing redirects
+// out to tvtropes.org. Populated by sync from scraper/data/tropes-dict.json
+// (scraper/tropes-full.py) — which no longer exists, so the sync-side
+// rebuild is dormant; the table is enriched/extended directly by
+// scraper/atlas-import.py (Trope Atlas research corpus).
+model Trope {
+  key         String  @id // lowercase-alnum normalized name
+  title       String // canonical display title, e.g. "Tragic Villain"
+  laconic     String? // one-line definition (Laconic page og:description)
+  description String? // full multi-paragraph definition (Trope Codex), \n\n-separated
+  url         String // TVTropes Main url (attribution)
+  usage       Int     @default(0) // character carriers + episode occurrences
+  hasDesc     Boolean @default(false) // denormalized: description present
+  category    String? // Trope Atlas collection (12 buckets: Characters, Plots & Conflict, ...)
+  atlasData   String? // JSON — Trope Atlas extras: memberships, typed rels, work examples, research notes
+
+  @@index([usage])
+  @@index([title])
+  @@index([category])
+}
+
+// Episode records for the Stories browser — one row per aired episode of
+// the vault's shows. Assembled by scraper/episodes-build.ts from IMDb
+// ratings + TVTropes recap pages (synopsis, tropes) + IMDb principals
+// (per-episode cast linked to vault character slugs).
+model Episode {
+  id             String  @id // "{show}-s{season}e{episode}", e.g. "btas-s1e3"
+  show           String // showKey: btas|tnba|beyond|stas|jl|jlu|batman2004|spiderman
+  season         Int
+  episode        Int
+  title          String // IMDb episode title
+  rating         Float // IMDb episode rating (0-10)
+  votes          Int // IMDb rating votes
+  airDate        String? // original air date from the TVTropes recap
+  synopsis       String? // what happens (TVTropes recap, BTAS-wiki fallback)
+  synopsisSource String  @default("none") // tvtropes | wiki | none
+  logline        String? // one-sentence dramatic essence (from the recap)
+  tone           String  @default("[]") // JSON array: [base genre, ...derived tone tags]
+  tropes         String  @default("[]") // JSON array of trope titles used in the episode
+  guests         String  @default("[]") // JSON array: guest voice-actor names (one-off performances)
+  characters     String  @default("[]") // JSON [{slug, name, role, roleType, want, focus}] — vault-linked cast
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([show, season, episode])
+  @@index([show])
+  @@index([rating])
+  @@index([season])
+}
+
+// Development Room projects (2026-12-08) — the writer's persisted episode
+// package: logline, tone, cast-with-wants, beat outline, notes. Server-side
+// so work survives localStorage loss and the 30-project client cap. No
+// accounts yet: anonymous ownership via a browser-held room key sent as
+// x-room-key; the auth User model stays ready for future migration.
+model Project {
+  id        String   @id @default(cuid())
+  ownerKey  String
+  name      String
+  logline   String   @default("")
+  tone      String   @default("")
+  cast      String   @default("[]") // JSON [{slug,name,roleType,alignment,want}]
+  beats     String   @default("[]") // JSON [{title,summary}] — act/beat outline
+  notes     String   @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([ownerKey, updatedAt])
+}

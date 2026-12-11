@@ -1,0 +1,457 @@
+{
+ "version": 1,
+ "encoding": "gzip+base64",
+ "files": [
+  {
+   "target": "scraper/data/voice-cast.json",
+   "sha256": "d1de0a4b562d15cb9fb30fa0e8a9dceda96d55bf6059592d3a373c100ee6cf12",
+   "size": 203118,
+   "parts": [
+    "data-shards/voice-cast.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "bun.lock",
+   "sha256": "2af15ee13bb064579c6b45c389ac20721ebd4aca7fe26b055026bd16850c756e",
+   "size": 336747,
+   "parts": [
+    "data-shards/bun.lock.000.b64",
+    "data-shards/bun.lock.001.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/images.json",
+   "sha256": "b3d2da1a21e8316b8186576f8321bd659b2e1758f3dbdf03c395b825f3d48683",
+   "size": 185609,
+   "parts": [
+    "data-shards/images.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/batman2004.json",
+   "sha256": "775366653edb5771f5f81659de0ea4a9e1d66bf3030f1c743244107586bccf27",
+   "size": 240219,
+   "parts": [
+    "data-shards/batman2004.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/beyond.json",
+   "sha256": "e7b2fdbd209b616ac9cfecfd3032f87dee0648c8d5f1216108fa7a0e470f5f80",
+   "size": 160955,
+   "parts": [
+    "data-shards/beyond.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/btas.json",
+   "sha256": "3c797c6325c8811ebc1522f13d59b6b8170ff9b97c706f68c5a8a2d97dd54bfd",
+   "size": 208772,
+   "parts": [
+    "data-shards/btas.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/jlu.json",
+   "sha256": "d5116b6a8502189b771b82658308873db454c087b510600236a7446e52a0caac",
+   "size": 135150,
+   "parts": [
+    "data-shards/jlu.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/spiderman.json",
+   "sha256": "959d2d54f38737c3739202192334c02d3d9768cd1f5c97f94857672a2258e980",
+   "size": 181340,
+   "parts": [
+    "data-shards/spiderman.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/stas.json",
+   "sha256": "306f26f2ebcecb661ad01b70d3ce10272ee7aeddccc5b4801d1d9503d6ed6eec",
+   "size": 196022,
+   "parts": [
+    "data-shards/stas.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-pages/tnba.json",
+   "sha256": "d83d07e98ccc3da00b4999772990576ec5c9ea128a84c35fab1c86cce145ef95",
+   "size": 283717,
+   "parts": [
+    "data-shards/tnba.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/narratives-export.json",
+   "sha256": "b7ac117d8cb0901eeb59900ca34c1827dc6874b087a60eb073a04c2886d3bc07",
+   "size": 10626821,
+   "parts": [
+    "data-shards/narratives-export.json.000.b64",
+    "data-shards/narratives-export.json.001.b64",
+    "data-shards/narratives-export.json.002.b64",
+    "data-shards/narratives-export.json.003.b64",
+    "data-shards/narratives-export.json.004.b64",
+    "data-shards/narratives-export.json.005.b64",
+    "data-shards/narratives-export.json.006.b64",
+    "data-shards/narratives-export.json.007.b64",
+    "data-shards/narratives-export.json.008.b64",
+    "data-shards/narratives-export.json.009.b64",
+    "data-shards/narratives-export.json.010.b64",
+    "data-shards/narratives-export.json.011.b64",
+    "data-shards/narratives-export.json.012.b64",
+    "data-shards/narratives-export.json.013.b64",
+    "data-shards/narratives-export.json.014.b64",
+    "data-shards/narratives-export.json.015.b64",
+    "data-shards/narratives-export.json.016.b64",
+    "data-shards/narratives-export.json.017.b64",
+    "data-shards/narratives-export.json.018.b64",
+    "data-shards/narratives-export.json.019.b64",
+    "data-shards/narratives-export.json.020.b64",
+    "data-shards/narratives-export.json.021.b64",
+    "data-shards/narratives-export.json.022.b64",
+    "data-shards/narratives-export.json.023.b64",
+    "data-shards/narratives-export.json.024.b64",
+    "data-shards/narratives-export.json.025.b64",
+    "data-shards/narratives-export.json.026.b64",
+    "data-shards/narratives-export.json.027.b64",
+    "data-shards/narratives-export.json.028.b64",
+    "data-shards/narratives-export.json.029.b64",
+    "data-shards/narratives-export.json.030.b64",
+    "data-shards/narratives-export.json.031.b64",
+    "data-shards/narratives-export.json.032.b64",
+    "data-shards/narratives-export.json.033.b64",
+    "data-shards/narratives-export.json.034.b64",
+    "data-shards/narratives-export.json.035.b64",
+    "data-shards/narratives-export.json.036.b64",
+    "data-shards/narratives-export.json.037.b64",
+    "data-shards/narratives-export.json.038.b64",
+    "data-shards/narratives-export.json.039.b64",
+    "data-shards/narratives-export.json.040.b64",
+    "data-shards/narratives-export.json.041.b64",
+    "data-shards/narratives-export.json.042.b64",
+    "data-shards/narratives-export.json.043.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/episodes/episodes-final.json",
+   "sha256": "e6681194fe2efcb17b7f457de9617bab9126c2e26952eacb38080475dd0818dd",
+   "size": 1377194,
+   "parts": [
+    "data-shards/episodes-final.json.000.b64",
+    "data-shards/episodes-final.json.001.b64",
+    "data-shards/episodes-final.json.002.b64",
+    "data-shards/episodes-final.json.003.b64",
+    "data-shards/episodes-final.json.004.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/characters-merged.json",
+   "sha256": "d1a1dd11f5c42f1a55da10007e4f8faf1425f048402a46a13c4ca5e431a856eb",
+   "size": 1019441,
+   "parts": [
+    "data-shards/characters-merged.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/tropes-raw.json",
+   "sha256": "4059b590e32133c557fff7ff64a7b5b19f211715add2dac36e9360a773cbaf8d",
+   "size": 956234,
+   "parts": [
+    "data-shards/tropes-raw.json.000.b64",
+    "data-shards/tropes-raw.json.001.b64",
+    "data-shards/tropes-raw.json.002.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/characters-with-slugs.json",
+   "sha256": "d102c5ea4e079807767fdc29b7e286f91ba4a87e2c36ff8c5943530d151c7973",
+   "size": 920268,
+   "parts": [
+    "data-shards/characters-with-slugs.json.000.b64",
+    "data-shards/characters-with-slugs.json.001.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/characters-raw.json",
+   "sha256": "2089fa96cf80da1dd0b70f028c8f59a56e5ba95df70b00ad843625b055b0abfa",
+   "size": 559740,
+   "parts": [
+    "data-shards/characters-raw.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/episodes/episodes-template.json",
+   "sha256": "ff76d195207e028bb6dbd983d9eafc8a712c23fba43fb025beae0234a6dcfe8e",
+   "size": 859430,
+   "parts": [
+    "data-shards/episodes-template.json.000.b64",
+    "data-shards/episodes-template.json.001.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/episodes/recap-parsed.json",
+   "sha256": "8b14988cace70e8cc43b0c5baae63bc1376d57464d4c19d9c044b0469137a003",
+   "size": 886058,
+   "parts": [
+    "data-shards/recap-parsed.json.000.b64",
+    "data-shards/recap-parsed.json.001.b64",
+    "data-shards/recap-parsed.json.002.b64",
+    "data-shards/recap-parsed.json.003.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/episodes/cast-imdb.json",
+   "sha256": "d36d3c52dc0274835f8b34c5ebe7bf432002513d0deaa441e9d587d7746e9ab3",
+   "size": 509250,
+   "parts": [
+    "data-shards/cast-imdb.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/btva-match.json",
+   "sha256": "6f51dd70972316be73666bfe27f8de7a06551d0cec26733deb9f1da929cd6884",
+   "size": 610666,
+   "parts": [
+    "data-shards/btva-match.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/btva-portraits.json",
+   "sha256": "4e9703128c1c3e6e38499384331daee7c6c671b6be09938b7e416df894582fbf",
+   "size": 642947,
+   "parts": [
+    "data-shards/btva-portraits.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/btva-faces.json",
+   "sha256": "df10cbca82efc179adbd09a098120c68633de3de3e04bf9aba4af7534a7a1fcb",
+   "size": 540703,
+   "parts": [
+    "data-shards/btva-faces.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/wiki-images.json",
+   "sha256": "d2cdde8a930e8a751456e69db5e71c5af83c29c0f0ba61c31364e8fdd9eb7124",
+   "size": 535568,
+   "parts": [
+    "data-shards/wiki-images.json.000.b64",
+    "data-shards/wiki-images.json.001.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/btva-gallery.json",
+   "sha256": "b9f5c41695608c08a8b861091fab95bf351e7b7e3b81d77f1fd59cf9ed481df4",
+   "size": 156919,
+   "parts": [
+    "data-shards/btva-gallery.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/relationships.json",
+   "sha256": "a0e373a6a9ed96e1fc3540c1e935570bd1e3428390f514aec710fac7302ddffc",
+   "size": 287145,
+   "parts": [
+    "data-shards/relationships.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/fan-research/fan-scores.json",
+   "sha256": "ffff268c452efa64208bdee3f4334df498a3be57db825846ca9d0700641bc560",
+   "size": 552139,
+   "parts": [
+    "data-shards/fan-scores.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/tropes-dict.json",
+   "sha256": "661010eb49de9d450c19cae255261035ae09d4db2b63e5ad49584139e3a8e309",
+   "size": 11987235,
+   "parts": [
+    "data-shards/tropes-dict.json.000.b64",
+    "data-shards/tropes-dict.json.001.b64",
+    "data-shards/tropes-dict.json.002.b64",
+    "data-shards/tropes-dict.json.003.b64",
+    "data-shards/tropes-dict.json.004.b64",
+    "data-shards/tropes-dict.json.005.b64",
+    "data-shards/tropes-dict.json.006.b64",
+    "data-shards/tropes-dict.json.007.b64",
+    "data-shards/tropes-dict.json.008.b64",
+    "data-shards/tropes-dict.json.009.b64",
+    "data-shards/tropes-dict.json.010.b64",
+    "data-shards/tropes-dict.json.011.b64",
+    "data-shards/tropes-dict.json.012.b64",
+    "data-shards/tropes-dict.json.013.b64",
+    "data-shards/tropes-dict.json.014.b64",
+    "data-shards/tropes-dict.json.015.b64",
+    "data-shards/tropes-dict.json.016.b64",
+    "data-shards/tropes-dict.json.017.b64",
+    "data-shards/tropes-dict.json.018.b64",
+    "data-shards/tropes-dict.json.019.b64",
+    "data-shards/tropes-dict.json.020.b64",
+    "data-shards/tropes-dict.json.021.b64",
+    "data-shards/tropes-dict.json.022.b64",
+    "data-shards/tropes-dict.json.023.b64",
+    "data-shards/tropes-dict.json.024.b64",
+    "data-shards/tropes-dict.json.025.b64",
+    "data-shards/tropes-dict.json.026.b64",
+    "data-shards/tropes-dict.json.027.b64",
+    "data-shards/tropes-dict.json.028.b64",
+    "data-shards/tropes-dict.json.029.b64",
+    "data-shards/tropes-dict.json.030.b64",
+    "data-shards/tropes-dict.json.031.b64",
+    "data-shards/tropes-dict.json.032.b64",
+    "data-shards/tropes-dict.json.033.b64",
+    "data-shards/tropes-dict.json.034.b64",
+    "data-shards/tropes-dict.json.035.b64",
+    "data-shards/tropes-dict.json.036.b64",
+    "data-shards/tropes-dict.json.037.b64",
+    "data-shards/tropes-dict.json.038.b64",
+    "data-shards/tropes-dict.json.039.b64",
+    "data-shards/tropes-dict.json.040.b64",
+    "data-shards/tropes-dict.json.041.b64",
+    "data-shards/tropes-dict.json.042.b64",
+    "data-shards/tropes-dict.json.043.b64",
+    "data-shards/tropes-dict.json.044.b64",
+    "data-shards/tropes-dict.json.045.b64",
+    "data-shards/tropes-dict.json.046.b64",
+    "data-shards/tropes-dict.json.047.b64",
+    "data-shards/tropes-dict.json.048.b64",
+    "data-shards/tropes-dict.json.049.b64",
+    "data-shards/tropes-dict.json.050.b64",
+    "data-shards/tropes-dict.json.051.b64",
+    "data-shards/tropes-dict.json.052.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/fan-export.json",
+   "sha256": "2e1881225671efc5ac9ba4feab7ad501f3c92ab6aa5c8584dc147834a34343de",
+   "size": 602711,
+   "parts": [
+    "data-shards/fan-export.json.000.b64"
+   ],
+   "kind": "file"
+  },
+  {
+   "target": "scraper/data/narr2-work.tar.gz",
+   "sha256": "02b6269e08229986b84bbac60417bf798f719ef97d089867966ca0aff664f00d",
+   "size": 6659886,
+   "parts": [
+    "data-shards/narr2-work.tar.gz.000.b64",
+    "data-shards/narr2-work.tar.gz.001.b64",
+    "data-shards/narr2-work.tar.gz.002.b64",
+    "data-shards/narr2-work.tar.gz.003.b64",
+    "data-shards/narr2-work.tar.gz.004.b64",
+    "data-shards/narr2-work.tar.gz.005.b64",
+    "data-shards/narr2-work.tar.gz.006.b64",
+    "data-shards/narr2-work.tar.gz.007.b64",
+    "data-shards/narr2-work.tar.gz.008.b64",
+    "data-shards/narr2-work.tar.gz.009.b64",
+    "data-shards/narr2-work.tar.gz.010.b64",
+    "data-shards/narr2-work.tar.gz.011.b64",
+    "data-shards/narr2-work.tar.gz.012.b64",
+    "data-shards/narr2-work.tar.gz.013.b64",
+    "data-shards/narr2-work.tar.gz.014.b64",
+    "data-shards/narr2-work.tar.gz.015.b64",
+    "data-shards/narr2-work.tar.gz.016.b64",
+    "data-shards/narr2-work.tar.gz.017.b64",
+    "data-shards/narr2-work.tar.gz.018.b64",
+    "data-shards/narr2-work.tar.gz.019.b64",
+    "data-shards/narr2-work.tar.gz.020.b64",
+    "data-shards/narr2-work.tar.gz.021.b64",
+    "data-shards/narr2-work.tar.gz.022.b64",
+    "data-shards/narr2-work.tar.gz.023.b64",
+    "data-shards/narr2-work.tar.gz.024.b64",
+    "data-shards/narr2-work.tar.gz.025.b64",
+    "data-shards/narr2-work.tar.gz.026.b64",
+    "data-shards/narr2-work.tar.gz.027.b64",
+    "data-shards/narr2-work.tar.gz.028.b64",
+    "data-shards/narr2-work.tar.gz.029.b64",
+    "data-shards/narr2-work.tar.gz.030.b64",
+    "data-shards/narr2-work.tar.gz.031.b64",
+    "data-shards/narr2-work.tar.gz.032.b64",
+    "data-shards/narr2-work.tar.gz.033.b64",
+    "data-shards/narr2-work.tar.gz.034.b64",
+    "data-shards/narr2-work.tar.gz.035.b64",
+    "data-shards/narr2-work.tar.gz.036.b64",
+    "data-shards/narr2-work.tar.gz.037.b64",
+    "data-shards/narr2-work.tar.gz.038.b64",
+    "data-shards/narr2-work.tar.gz.039.b64",
+    "data-shards/narr2-work.tar.gz.040.b64",
+    "data-shards/narr2-work.tar.gz.041.b64",
+    "data-shards/narr2-work.tar.gz.042.b64",
+    "data-shards/narr2-work.tar.gz.043.b64",
+    "data-shards/narr2-work.tar.gz.044.b64",
+    "data-shards/narr2-work.tar.gz.045.b64",
+    "data-shards/narr2-work.tar.gz.046.b64",
+    "data-shards/narr2-work.tar.gz.047.b64",
+    "data-shards/narr2-work.tar.gz.048.b64",
+    "data-shards/narr2-work.tar.gz.049.b64",
+    "data-shards/narr2-work.tar.gz.050.b64",
+    "data-shards/narr2-work.tar.gz.051.b64",
+    "data-shards/narr2-work.tar.gz.052.b64",
+    "data-shards/narr2-work.tar.gz.053.b64",
+    "data-shards/narr2-work.tar.gz.054.b64",
+    "data-shards/narr2-work.tar.gz.055.b64",
+    "data-shards/narr2-work.tar.gz.056.b64",
+    "data-shards/narr2-work.tar.gz.057.b64",
+    "data-shards/narr2-work.tar.gz.058.b64",
+    "data-shards/narr2-work.tar.gz.059.b64",
+    "data-shards/narr2-work.tar.gz.060.b64",
+    "data-shards/narr2-work.tar.gz.061.b64",
+    "data-shards/narr2-work.tar.gz.062.b64",
+    "data-shards/narr2-work.tar.gz.063.b64",
+    "data-shards/narr2-work.tar.gz.064.b64",
+    "data-shards/narr2-work.tar.gz.065.b64",
+    "data-shards/narr2-work.tar.gz.066.b64",
+    "data-shards/narr2-work.tar.gz.067.b64",
+    "data-shards/narr2-work.tar.gz.068.b64",
+    "data-shards/narr2-work.tar.gz.069.b64",
+    "data-shards/narr2-work.tar.gz.070.b64",
+    "data-shards/narr2-work.tar.gz.071.b64",
+    "data-shards/narr2-work.tar.gz.072.b64",
+    "data-shards/narr2-work.tar.gz.073.b64",
+    "data-shards/narr2-work.tar.gz.074.b64",
+    "data-shards/narr2-work.tar.gz.075.b64",
+    "data-shards/narr2-work.tar.gz.076.b64",
+    "data-shards/narr2-work.tar.gz.077.b64",
+    "data-shards/narr2-work.tar.gz.078.b64",
+    "data-shards/narr2-work.tar.gz.079.b64",
+    "data-shards/narr2-work.tar.gz.080.b64",
+    "data-shards/narr2-work.tar.gz.081.b64",
+    "data-shards/narr2-work.tar.gz.082.b64"
+   ],
+   "kind": "archive"
+  }
+ ]
+}
