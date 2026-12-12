@@ -89,7 +89,7 @@ model Character {
   @@index([tier])
   @@index([alignment])
   @@index([franchise])
-  @@index(asImage])
+  @@index([hasImage])
   @@index([showCount])
   @@index([fanScore])
   @@index([name])
@@ -108,9 +108,9 @@ model Trope {
   description String? // full multi-paragraph definition (Trope Codex), \n\n-separated
   url         String // TVTropes Main url (attribution)
   usage       Int     @default(0) // character carriers + episode occurrences
-  hasDesc     Boolean @default(false) // denormalized: description present
-  category    String? // Trope Atlas collection (12 buckets: Characters, Plots & Conflict, ...)
-  atlasData   String? // JSON — Trope Atlas extras: memberships, typed rels, work examples, research notes
+  hasDesc      Boolean @default(false) // denormalized: description present
+  category     String? // Trope Atlas collection (12 buckets: Characters, Plots & Conflict, ...)
+  atlasData    String? // JSON — Trope Atlas extras: memberships, typed rels, work examples, research notes
 
   @@index([usage])
   @@index([title])
