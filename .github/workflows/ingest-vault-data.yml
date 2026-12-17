@@ -1,0 +1,79 @@
+name: Ingest vault data
+
+# Machine-to-machine backup transport. The sandbox packs the ledger's pending
+# paths into tar.gz parts (scripts/vault-sync-push.py pack|upload) and writes
+# .vault-data-version with each part's tmpfiles.org file-page URL + SHA-256.
+# Pushing that file makes this workflow pull the payload into the repository
+# itself. tmpfiles.org's signed /dl/ links rotate to a redirect after a few
+# minutes, so at download time each page is fetched and its fresh signed link
+# re-extracted; the file pages live for the full 60 minutes and the bytes are
+# pinned by SHA-256 either way.
+
+on:
+  push:
+    paths: ['.vault-data-version']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vault-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Download, verify and unpack payload
+        run: |
+          set -euo pipefail
+          fetch_part() {
+            page="$1"; out="$2"
+            for attempt in 1 2 3 4 5 6; do
+              link=$(curl -fsSL --retry 3 --retry-delay 5 --connect-timeout 30 "$page" \
+                | grep -oE 'https://tmpfiles\.org/dl/[0-9]+\.[0-9A-Za-z]+/[^" ]+' | head -1) || true
+              if [ -n "${link:-}" ]; then
+                if curl -fsSL --connect-timeout 30 -o "$out" "$link"; then
+                  return 0
+                fi
+              fi
+              echo "attempt $attempt failed for $page; retrying in 10s"
+              sleep 10
+            done
+            echo "could not fetch part from $page"
+            return 1
+          }
+          i=0
+          jq -r '.parts[] | [.url, .sha256, (.bytes|tostring), (.count|tostring)] | @tsv' .vault-data-version \
+          | while IFS=$'\t' read -r page sha bytes count; do
+              i=$((i+1))
+              echo "part $i: $count paths, $bytes bytes"
+              fetch_part "$page" "/tmp/part$i.tar.gz"
+              actual=$(stat -c %s "/tmp/part$i.tar.gz")
+              [ "$actual" = "$bytes" ] || { echo "size mismatch: $actual != $bytes"; exit 1; }
+              echo "$sha  /tmp/part$i.tar.gz" | sha256sum -c -
+              tar -xzf "/tmp/part$i.tar.gz" -C .
+              rm -f "/tmp/part$i.tar.gz"
+            done
+      - name: Commit payload
+        run: |
+          set -euo pipefail
+          git config user.name "vault-sync[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          # -f: the app repo gitignores /db/, *.db and friends; the payload is
+          # the vetted ledger set, so force-add is exactly what is wanted here
+          git add -f -A
+          n=$(git diff --cached --name-only | wc -l)
+          if [ "$n" -eq 0 ]; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "vault backup: ingest payload - $n paths (tar.gz parts, SHA-256 verified) [skip ci]"
+          for attempt in 1 2 3; do
+            if git push; then break; fi
+            git pull --rebase origin main
+            if [ "$attempt" = "3" ]; then echo "push failed after rebase attempts"; exit 1; fi
+          done
+          echo "committed $n paths"
