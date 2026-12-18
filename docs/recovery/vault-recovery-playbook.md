@@ -1,39 +1,28 @@
 # The Animated Casting Vault — recovery playbook
 
-> **UPDATE 2026-12-18 — root cause found; supersedes the earlier stall theory.** The reason nothing landed on `main`: the automation payloads used the GitHub owner string `sergey9546`, an account that never existed (the account is `sergey9519546`; repo `sergey9519546/The-Animated-Casting-Vault`). The steward's workflow gate 404ed on every 10-minute run, so it answered "VAULT INGEST WAITING: workflow not on main" and never uploaded — while the workflow has been installed since Dec 17. The earlier "stuck session cannot complete GitHub calls" diagnosis is retired. Full evidence: `root-cause-update-2026-12-18.md`. The old watcher 578547 (wrong repo URL in its header, run_count 0) was deleted and replaced by v3 (id 578628, corrected URL + `git remote set-url` hardening).
+> **UPDATE 2026-12-18 ~04:00 UTC — escalation phase.** The wrong-owner-string root cause (`sergey9546` → never existed; real owner `sergey9519546`) was found and fixed in the steward job (id 573950, verified in the registry at 03:21 UTC). The post-fix watch then proved the bridge still delivers nothing: runs 330-333 (03:24:29-03:54:29 UTC) each finished in under 10 minutes with zero commits landing on main — while a genuine pack/upload takes 20-30 minutes. The stuck session's agent turns work, but its GitHub tool bridge is broken platform-side. Next actions: (1) the top-right RESTART control inside the stuck session (not a page reload); (2) if that fails, send `vault-recovery-support-ticket.md` to Z.ai support — restart the session or host-side extract its volume (`db/custom.db`, `scraper/data/`, `public/characters/`, `src/`, `prisma/`) and attach them to the healthy session. Watcher v3 (578628) stays armed and auto-restores anything that lands on main; the healthy clone is clean and fetch-ready.
 
-Last re-verified: 2026-12-18 (UTC). Full retrospective: see the incident-audit document in the healthy session's `download/` folder.
+Last re-verified: 2026-12-18 ~04:00 UTC. Full retrospective: the incident-audit document in the healthy session's `download/` folder.
 
 ## Current status
 
 | Item | State |
 | --- | --- |
 | Data location | ONLY in the stuck session "DC Character Scraping & Index Creation" (chat `f372e713-c8ef-4c30-93c6-8057d8365ea2`) volume |
-| DB backups | NOT in the healthy workspace — the whole filesystem, the PolarFS persistence volume (`/tmp/my-project`) and the OSS sync mount (`/home/sync`) were searched. Ten nightly snapshots live inside the stuck volume, all integrity ok, from `custom-20261209-063808.db` to the latest (Dec 17 20:23 LA) which carries the final dataset |
-| GitHub `main` | app shell (batches + recovery-shell completion commits 8b7ab6e/5ab5c68), shard manifest (29 targets / 219 shards listed, contents never pushed), staged workflow copy, **installed ingest workflow** (commit `566c84f`, Dec 17 23:14 UTC, byte-identical to the staged copy), Dec 13 payload manifest (expired links), recovery docs incl. `root-cause-update-2026-12-18.md` (commit `de8839e` and later) |
-| Cron jobs | Steward **573950 ENABLED** (every 10 min; run_count 329 as of Dec 18 ~03:25 UTC; its message text now reads `sergey9519546` correctly in all three spots — verified in the registry; if it ever regresses to `sergey9546`, fix it in the scheduled-tasks UI); DB backup **568264 DISABLED** (Dec 18 06:56 UTC, "Disabled by API", after 10/10 successful runs); watcher **v3 578628 ACTIVE** (every 8 h, expires Dec 28 07:00 UTC; replaces 578547 which had the wrong repo URL) |
-| Transport pre-flight | PASS Dec 17 — `bash scripts/tmpfiles-preflight.sh` |
-| Healthy sandbox | clean clone, dev server 200 on :3000, `db/custom.db` = empty schema shell (0 rows) — not the vault yet |
-| GitHub MCP writes to `.github/workflows/` | 403 (owner-only) — no longer needed: the owner installed the workflow |
-| GitHub Actions | ENABLED; run #1 (manual dispatch, Dec 17) failed as expected against the dead Dec-13 links — harmless |
+| DB backups | Ten nightly snapshots inside the stuck volume, all integrity ok, latest Dec 17 20:23 LA (final full dataset). NOT in the healthy workspace (filesystem, PolarFS `/tmp/my-project`, OSS mount `/home/sync` all searched) |
+| GitHub `main` | app shell + recovery console (8b7ab6e/5ab5c68), installed ingest workflow (566c84f), stale Dec-13 manifest, recovery docs incl. root-cause write-up + escalation ticket (latest: this commit series) |
+| Cron jobs | Steward **573950 ENABLED**, text CORRECT (verified 03:21 UTC), runs 330-333 observed 03:24-03:54 UTC — all fast no-ops, no delivery; watcher **v3 578628 ACTIVE** (every 8 h, next ~19:21 UTC, expires Dec 28); DB backup **568264 DISABLED** (Dec 18 06:56 UTC) |
+| Healthy sandbox | clone clean (stash kept), fetch OK, dev server 200 on :3000 (recovery console shell, empty DB) |
+| Verdict | Owner-side fixes exhausted; platform-side restart or host-side extraction required (see the ticket) |
 
-## The remaining step — verify the steward's text, then watch delivery (Dec 18, ~03:25 UTC)
+## The escalation path (current)
 
-1. Open "Vault completion steward" (id 573950) in the Z.ai scheduled-tasks UI and confirm every occurrence of the GitHub owner reads `sergey9519546` (it does as of Dec 18 ~03:25 UTC; `sergey9546` has never existed and 404s every API call).
-2. Watch GitHub → **Actions** for a run named "Ingest vault data" — expected within ~10-45 minutes of a gate-passing steward run (the pack/upload of ~7,590 paths takes 20-30 min; the steward fires every 10 min, last run 329 at ~03:14 UTC).
-3. Watcher v3 (578628) will restore, verify and report in the healthy chat automatically (cron limits can delay it up to 8 h; a message to the healthy session triggers an instant check too).
-
-If the steward's replies in the stuck session's chat still say "WAITING" or "github ingest deferred" with the corrected text → send `vault-recovery-support-ticket.md` to Z.ai support (restart the stuck session, or host-side extraction of its volume + deliver the files to the healthy session).
-
-## What happens automatically once the steward's text is correct
-
-1. The steward (running inside the still-alive stuck volume) passes the workflow gate, packs the ~7,590 pending paths, uploads them to tmpfiles.org and pushes a fresh `.vault-data-version`; the installed workflow downloads the parts, verifies SHA-256 and commits `vault backup: ingest payload - N paths` to `main`.
-2. Watcher v3 (healthy chat) detects the ingest commit — or, if GitHub Actions fails, downloads the fresh parts directly using the same verified transport — resets the clone, runs `python3 tools/reassemble-data.py`, boots the app, checks the row counts and reports loudly, then deletes itself.
-3. From then on the repo is the permanent backup: `git pull && bun install && python3 tools/reassemble-data.py && bun run dev` (see `RESTORE.md`).
-4. The account's cron limit is ~3 executions/day, so detection may lag up to 8 hours behind the ingest commit. That is normal; do not re-create the job.
+1. User: open the stuck session and use the top-right RESTART control (session restart — stronger than the reload, which is already known not to clear the init failure).
+2. If that fails or is unavailable: send `vault-recovery-support-ticket.md` to Z.ai support (restart the stuck session so its steward completes the bridge; or host-side extract its `/home/z/my-project` and attach the five paths to the healthy session `37e4f598-…`).
+3. If support restarts the session: the steward's next run packs/uploads/pushes automatically (~1 hour to full recovery); watcher v3 restores, verifies and reports in the healthy chat.
 
 ## What is already safe on this branch
 
 - Full repo shell (prisma 7-table schema, next.config, tailwind, README/RESTORE, `tools/reassemble-data.py`, manifests).
 - Boot modules (`scraper/boot-hook.sh`, `src/lib/db.ts`, `src/lib/pipeline/autosync.ts`, `/api/stats`, `/api/characters`, recovery console `src/components/library/library-app.tsx`) — a fresh clone boots with `bun install && bun run dev`.
-- Transport pre-flight `scripts/tmpfiles-preflight.sh` (PASS).
+- Transport pre-flight `scripts/tmpfiles-preflight.sh` (PASS, Dec 17).
