@@ -1,0 +1,3076 @@
+{
+ "map": {
+  "batman-bruce-wayne": "btas-s1e34",
+  "robin-dick-grayson": "btas-s1e51",
+  "joker": "btas-s1e38",
+  "harley-quinn-harleen-quinzel": "btas-s3e6",
+  "catwoman-selina-kyle": "btas-s1e33",
+  "commissioner-james-gordon": "btas-s2e1",
+  "penguin-oswald-cobblepot": "btas-s1e52",
+  "two-face-harvey-dent": "btas-s1e17",
+  "summer-gleeson": "btas-s1e38",
+  "lucius-fox": "btas-s1e4",
+  "clayface-matt-hagen": "btas-s2e3",
+  "riddler-edward-nigma": "btas-s1e41",
+  "man-bat-dr-kirk-langstrom": "btas-s1e2",
+  "rupert-thorne": "btas-s1e17",
+  "ventriloquist-and-scarface": "tnba-s1e6",
+  "ra-s-al-ghul": "btas-s1e57",
+  "ubu": "btas-s1e57",
+  "clock-king": "btas-s1e14",
+  "roland-daggett": "btas-s1e4",
+  "dr-leslie-thompkins": "btas-s1e12",
+  "dr-achilles-milo": "btas-s1e36",
+  "isis": "btas-s1e33",
+  "maven": "btas-s1e1",
+  "ninja": "btas-s1e28",
+  "yoru": "btas-s1e55",
+  "h-a-r-d-a-c": "btas-s1e39",
+  "dr-march": "btas-s1e37",
+  "francine": "btas-s1e2",
+  "arnold-stromwell": "btas-s1e6",
+  "dr-bartholomew": "btas-s1e31",
+  "judge-maria-vargas": "btas-s1e29",
+  "eagleton": "btas-s1e54",
+  "sheldrake": "btas-s1e48",
+  "falcone": "btas-s1e48",
+  "janet-van-dorn": "btas-s2e9",
+  "rhino": "tnba-s1e6",
+  "zatanna": "btas-s1e50",
+  "gray-ghost": "btas-s1e32",
+  "bane": "btas-s3e1",
+  "lock-up": "btas-s3e9",
+  "maxie-zeus": "btas-s1e60",
+  "tygrus": "btas-s1e30",
+  "fox": "btas-s4e1",
+  "vulture-armand-lydecker": "btas-s4e1",
+  "shark": "btas-s4e1",
+  "dr-emile-dorian": "btas-s1e30",
+  "werewolf-fx": "btas-s1e36",
+  "female-lab-technician": "btas-s1e2",
+  "dr-long": "btas-s1e10",
+  "matron": "btas-s1e27",
+  "wilkes": "btas-s1e13",
+  "hackle": "btas-s1e13",
+  "driller": "btas-s1e13",
+  "scarface": "btas-s1e13",
+  "dan-riley": "btas-s1e23",
+  "ivan": "btas-s1e23",
+  "guard-1": "btas-s1e23",
+  "real-jekko": "btas-s1e11",
+  "grace": "btas-s1e17",
+  "doctor-2": "btas-s1e17",
+  "frankie": "btas-s1e17",
+  "dr-nora-crest": "btas-s1e17",
+  "carlos": "btas-s1e17",
+  "min-and-max": "btas-s1e17",
+  "chick": "btas-s1e6",
+  "constance-blaine": "btas-s1e6",
+  "mason": "btas-s1e6",
+  "father-michael-stromwell": "btas-s1e6",
+  "nick": "btas-s1e20",
+  "mrs-grant": "btas-s1e20",
+  "frank": "btas-s1e20",
+  "roberta": "btas-s1e20",
+  "jay": "btas-s1e20",
+  "stern": "btas-s1e1",
+  "elliot": "btas-s1e56",
+  "hartness": "btas-s1e56",
+  "kimmy": "btas-s1e56",
+  "helen": "btas-s1e56",
+  "lucas": "btas-s1e22",
+  "lisa": "btas-s1e22",
+  "ethan": "btas-s1e22",
+  "ted-dymer": "btas-s1e32",
+  "raymond-bell": "btas-s1e4",
+  "germs": "btas-s1e4",
+  "teddy": "btas-s1e4",
+  "charlie-collins": "btas-s1e7",
+  "brian": "btas-s1e19",
+  "boseman": "btas-s1e19",
+  "office-boy": "btas-s1e14",
+  "nitro": "btas-s1e12",
+  "crocker": "btas-s1e12",
+  "billy": "btas-s1e24",
+  "alice": "btas-s1e24",
+  "marcia-cates": "btas-s1e24",
+  "dr-wu": "btas-s1e31",
+  "orderly": "btas-s1e31",
+  "lily": "btas-s1e16",
+  "mcwhirter": "btas-s1e25",
+  "dolan": "btas-s1e51",
+  "night-manager": "btas-s1e28",
+  "judge": "btas-s1e33",
+  "jessy": "btas-s1e33",
+  "radio-d-j": "btas-s1e33",
+  "randa": "btas-s1e39",
+  "irving": "btas-s1e42",
+  "hamner": "btas-s1e36",
+  "andrea": "btas-s1e36",
+  "flight-attendant": "btas-s1e37",
+  "pierce": "btas-s1e52",
+  "clerk": "btas-s1e45",
+  "shadow-agent": "btas-s1e44",
+  "sidney": "btas-s1e49",
+  "murphy": "btas-s1e49",
+  "eddie": "btas-s1e49",
+  "stella-bates": "btas-s2e3",
+  "matthew-thorne": "btas-s2e5",
+  "chubb": "btas-s2e5",
+  "rundle": "btas-s1e48",
+  "earl-cooper": "btas-s1e48",
+  "chairman": "btas-s1e47",
+  "mad-dog": "btas-s2e1",
+  "gil-mason": "btas-s2e1",
+  "dr-lee": "btas-s1e54",
+  "captor": "btas-s1e57",
+  "stavros": "btas-s1e60",
+  "manager": "btas-s1e59",
+  "ratso": "btas-s1e59",
+  "jaguar-shaman": "btas-s2e4",
+  "goliath": "btas-s2e7",
+  "richard": "btas-s2e7",
+  "may-and-june": "btas-s2e7",
+  "thoth-khepera": "btas-s2e8",
+  "chris-carlyle": "btas-s2e6",
+  "cindy": "btas-s2e6",
+  "doctor-4": "btas-s2e6",
+  "kelly-carlyle": "btas-s2e6",
+  "rebecca-fallbrook": "btas-s4e1",
+  "auctioneer": "btas-s3e5",
+  "spunky-spencer": "btas-s3e4",
+  "brian-daily": "btas-s3e4",
+  "tammy-vance": "btas-s3e4",
+  "tod-baker": "btas-s3e4",
+  "bert": "btas-s4e5",
+  "frederick": "btas-s4e5",
+  "ernie": "tnba-s1e7",
+  "m2": "btas-s4e5",
+  "m3": "btas-s4e5",
+  "governor": "btas-s4e2",
+  "arcady-duvall": "btas-s4e2",
+  "sheriff": "btas-s4e2",
+  "barmaid": "btas-s4e2",
+  "brenda": "btas-s3e3",
+  "zowie": "btas-s3e3",
+  "charles-baxter": "btas-s3e3",
+  "general-vreeland": "btas-s3e6",
+  "dr-joan-leland": "btas-s3e6",
+  "host": "btas-s3e7",
+  "mighty-mom": "btas-s3e7",
+  "condiment-king": "btas-s3e7",
+  "pack-rat": "btas-s3e7",
+  "grant-walker": "btas-s3e10",
+  "chemist": "btas-s3e8",
+  "gabe": "btas-s1e6",
+  "beechum": "btas-s2e5",
+  "hoffman": "btas-s2e5",
+  "firefly-garfield-lynns": "tnba-s1e12",
+  "jack-ryder": "tnba-s2e10",
+  "roxy-rocket": "stas-s3e2",
+  "creeper": "tnba-s2e10",
+  "livewire": "stas-s2e5",
+  "klarion-the-witch-boy": "tnba-s1e10",
+  "mugsy": "tnba-s1e6",
+  "mrs-segar": "tnba-s1e6",
+  "hips-mcmanus": "tnba-s1e6",
+  "guru": "tnba-s1e4",
+  "sarah": "tnba-s1e4",
+  "harry": "tnba-s1e13",
+  "cassidy": "tnba-s1e12",
+  "howlin-jake": "tnba-s1e12",
+  "vincenzo": "tnba-s1e12",
+  "irv-kleinman": "tnba-s1e9",
+  "donna-day": "tnba-s1e9",
+  "farmer-brown": "tnba-s2e2",
+  "judge-2": "tnba-s2e2",
+  "sergeant": "tnba-s2e2",
+  "martin": "tnba-s2e3",
+  "female-cultist": "tnba-s2e3",
+  "miranda-kane": "tnba-s2e4",
+  "strongman": "tnba-s2e4",
+  "knife-thrower-s-wife": "tnba-s2e4",
+  "connor": "tnba-s2e5",
+  "anchorwoman": "tnba-s2e9",
+  "batman-terry-mcginnis": "beyond-s1e13",
+  "dana-tan": "beyond-s2e9",
+  "max-gibson": "beyond-s2e6",
+  "mary-mcginnis": "beyond-s1e1",
+  "blight": "beyond-s1e13",
+  "nelson-nash": "beyond-s1e4",
+  "king": "beyond-s2e7",
+  "queen": "beyond-s2e7",
+  "jack": "beyond-s3e1",
+  "zeta": "beyond-s3e12",
+  "big-barda": "jlu-s2e2",
+  "willie-watt": "beyond-s1e4",
+  "zander": "beyond-s3e10",
+  "kairi-tanaga": "beyond-s3e10",
+  "armory": "beyond-s2e17",
+  "jared-tate": "beyond-s2e17",
+  "paxton-powers": "beyond-s3e1",
+  "ollie": "beyond-s1e10",
+  "warren-mcginnis": "beyond-s1e1",
+  "mr-fixx": "beyond-s1e1"
+ },
+ "detail": [
+  {
+   "slug": "batman-bruce-wayne",
+   "name": "Batman / Bruce Wayne",
+   "ep": "btas-s1e34",
+   "score": 8,
+   "hits": [
+    "jazzman",
+    "commissioner"
+   ],
+   "runnerUp": "btas-s1e12",
+   "runnerScore": 6
+  },
+  {
+   "slug": "robin-dick-grayson",
+   "name": "Robin / Dick Grayson",
+   "ep": "btas-s1e51",
+   "score": 16,
+   "hits": [
+    "tony",
+    "zucco"
+   ],
+   "runnerUp": "batman2004-s4e1",
+   "runnerScore": 13
+  },
+  {
+   "slug": "joker",
+   "name": "Joker",
+   "ep": "btas-s1e38",
+   "score": 22,
+   "hits": [
+    "christmas",
+    "eve",
+    "commissioner",
+    "summer",
+    "gleeson",
+    "harvey",
+    "bullock"
+   ],
+   "runnerUp": "tnba-s1e1",
+   "runnerScore": 10
+  },
+  {
+   "slug": "harley-quinn-harleen-quinzel",
+   "name": "Harley Quinn / Harleen Quinzel",
+   "ep": "btas-s3e6",
+   "score": 15,
+   "hits": [
+    "veronica",
+    "vreeland"
+   ],
+   "runnerUp": "tnba-s1e1",
+   "runnerScore": 10
+  },
+  {
+   "slug": "catwoman-selina-kyle",
+   "name": "Catwoman / Selina Kyle",
+   "ep": "btas-s1e33",
+   "score": 11,
+   "hits": [
+    "isis",
+    "daggett"
+   ],
+   "runnerUp": "btas-s3e8",
+   "runnerScore": 8
+  },
+  {
+   "slug": "commissioner-james-gordon",
+   "name": "Commissioner James Gordon",
+   "ep": "btas-s2e1",
+   "score": 16,
+   "hits": [
+    "gil",
+    "mason",
+    "barbara"
+   ],
+   "runnerUp": "btas-s1e13",
+   "runnerScore": 7
+  },
+  {
+   "slug": "penguin-oswald-cobblepot",
+   "name": "Penguin / Oswald Cobblepot",
+   "ep": "btas-s1e52",
+   "score": 10,
+   "hits": [
+    "veronica",
+    "vreeland"
+   ],
+   "runnerUp": "batman2004-s1e2",
+   "runnerScore": 1
+  },
+  {
+   "slug": "two-face-harvey-dent",
+   "name": "Two-Face / Harvey Dent",
+   "ep": "btas-s1e17",
+   "score": 22,
+   "hits": [
+    "rupert",
+    "thorne",
+    "grace",
+    "big",
+    "bad",
+    "harv"
+   ],
+   "runnerUp": "btas-s3e2",
+   "runnerScore": 12
+  },
+  {
+   "slug": "summer-gleeson",
+   "name": "Summer Gleeson",
+   "ep": "btas-s1e38",
+   "score": 11,
+   "hits": [
+    "christmas",
+    "bullock",
+    "eve"
+   ],
+   "runnerUp": "btas-s1e10",
+   "runnerScore": 5
+  },
+  {
+   "slug": "lucius-fox",
+   "name": "Lucius Fox",
+   "ep": "btas-s1e4",
+   "score": 23,
+   "hits": [
+    "roland",
+    "daggett",
+    "enterprises",
+    "hagen",
+    "matt"
+   ],
+   "runnerUp": "btas-s1e33",
+   "runnerScore": 6
+  },
+  {
+   "slug": "clayface-matt-hagen",
+   "name": "Clayface / Matt Hagen",
+   "ep": "btas-s2e3",
+   "score": 999,
+   "hits": [
+    "curated"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "riddler-edward-nigma",
+   "name": "Riddler / Edward Nigma",
+   "ep": "btas-s1e41",
+   "score": 16,
+   "hits": [
+    "nygma",
+    "daniel",
+    "mockridge"
+   ],
+   "runnerUp": "btas-s3e3",
+   "runnerScore": 6
+  },
+  {
+   "slug": "man-bat-dr-kirk-langstrom",
+   "name": "Man-Bat / Dr. Kirk Langstrom",
+   "ep": "btas-s1e2",
+   "score": 22,
+   "hits": [
+    "harvey",
+    "dent",
+    "francine",
+    "bullock",
+    "bat",
+    "batcave"
+   ],
+   "runnerUp": "btas-s1e37",
+   "runnerScore": 8
+  },
+  {
+   "slug": "rupert-thorne",
+   "name": "Rupert Thorne",
+   "ep": "btas-s1e17",
+   "score": 15,
+   "hits": [
+    "harvey",
+    "dent",
+    "big",
+    "bad",
+    "harv"
+   ],
+   "runnerUp": "btas-s3e2",
+   "runnerScore": 11
+  },
+  {
+   "slug": "ventriloquist-and-scarface",
+   "name": "Ventriloquist and Scarface",
+   "ep": "tnba-s1e6",
+   "score": 19,
+   "hits": [
+    "enterprises",
+    "arnold",
+    "wesker",
+    "rhino",
+    "mugsy"
+   ],
+   "runnerUp": "batman2004-s1e9",
+   "runnerScore": 6
+  },
+  {
+   "slug": "ra-s-al-ghul",
+   "name": "Ra's al Ghul",
+   "ep": "btas-s1e57",
+   "score": 8,
+   "hits": [
+    "talia",
+    "demon"
+   ],
+   "runnerUp": "btas-s1e44",
+   "runnerScore": 6
+  },
+  {
+   "slug": "ubu",
+   "name": "Ubu",
+   "ep": "btas-s1e57",
+   "score": 13,
+   "hits": [
+    "ghul",
+    "talia",
+    "demon"
+   ],
+   "runnerUp": "btas-s2e8",
+   "runnerScore": 11
+  },
+  {
+   "slug": "clock-king",
+   "name": "Clock King",
+   "ep": "btas-s1e14",
+   "score": 16,
+   "hits": [
+    "temple",
+    "fugate",
+    "mayor",
+    "hamilton",
+    "hill"
+   ],
+   "runnerUp": "btas-s3e5",
+   "runnerScore": 8
+  },
+  {
+   "slug": "roland-daggett",
+   "name": "Roland Daggett",
+   "ep": "btas-s1e4",
+   "score": 27,
+   "hits": [
+    "renuyu",
+    "enterprises",
+    "clayface",
+    "lucius",
+    "fox",
+    "hagen"
+   ],
+   "runnerUp": "btas-s3e8",
+   "runnerScore": 10
+  },
+  {
+   "slug": "dr-leslie-thompkins",
+   "name": "Dr. Leslie Thompkins",
+   "ep": "btas-s1e12",
+   "score": 22,
+   "hits": [
+    "roland",
+    "daggett",
+    "park",
+    "row",
+    "alley",
+    "free"
+   ],
+   "runnerUp": "btas-s1e26",
+   "runnerScore": 1
+  },
+  {
+   "slug": "dr-achilles-milo",
+   "name": "Dr. Achilles Milo",
+   "ep": "btas-s1e36",
+   "score": 23,
+   "hits": [
+    "romulus",
+    "john",
+    "hamner",
+    "alaskan",
+    "anthony"
+   ],
+   "runnerUp": "btas-s1e33",
+   "runnerScore": 6
+  },
+  {
+   "slug": "isis",
+   "name": "Isis",
+   "ep": "btas-s1e33",
+   "score": 26,
+   "hits": [
+    "kyle",
+    "daggett",
+    "selina",
+    "milo",
+    "catwoman"
+   ],
+   "runnerUp": "btas-s1e1",
+   "runnerScore": 15
+  },
+  {
+   "slug": "maven",
+   "name": "Maven",
+   "ep": "btas-s1e1",
+   "score": 32,
+   "hits": [
+    "kyle",
+    "catwoman",
+    "red",
+    "claw",
+    "multigon",
+    "selina",
+    "isis"
+   ],
+   "runnerUp": "btas-s1e33",
+   "runnerScore": 28
+  },
+  {
+   "slug": "ninja",
+   "name": "Ninja",
+   "ep": "btas-s1e28",
+   "score": 27,
+   "hits": [
+    "yoru",
+    "kyodai",
+    "ken",
+    "japan",
+    "enterprises",
+    "summer",
+    "gleeson"
+   ],
+   "runnerUp": "btas-s1e55",
+   "runnerScore": 22
+  },
+  {
+   "slug": "yoru",
+   "name": "Yoru",
+   "ep": "btas-s1e55",
+   "score": 19,
+   "hits": [
+    "kairi",
+    "tanaga",
+    "kyodai",
+    "ken"
+   ],
+   "runnerUp": "btas-s1e28",
+   "runnerScore": 7
+  },
+  {
+   "slug": "h-a-r-d-a-c",
+   "name": "H.A.R.D.A.C.",
+   "ep": "btas-s1e39",
+   "score": 17,
+   "hits": [
+    "barbara",
+    "karl",
+    "rossum"
+   ],
+   "runnerUp": "btas-s1e43",
+   "runnerScore": 13
+  },
+  {
+   "slug": "dr-march",
+   "name": "Dr. March",
+   "ep": "btas-s1e37",
+   "score": 21,
+   "hits": [
+    "kirk",
+    "langstrom",
+    "francine"
+   ],
+   "runnerUp": "btas-s1e2",
+   "runnerScore": 19
+  },
+  {
+   "slug": "francine",
+   "name": "Francine",
+   "ep": "btas-s1e2",
+   "score": 11,
+   "hits": [
+    "langstrom",
+    "kirk"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "arnold-stromwell",
+   "name": "Arnold Stromwell",
+   "ep": "btas-s1e6",
+   "score": 11,
+   "hits": [
+    "rupert",
+    "thorne"
+   ],
+   "runnerUp": "btas-s1e51",
+   "runnerScore": 1
+  },
+  {
+   "slug": "dr-bartholomew",
+   "name": "Dr. Bartholomew",
+   "ep": "btas-s1e31",
+   "score": 11,
+   "hits": [
+    "scarecrow",
+    "crane"
+   ],
+   "runnerUp": "btas-s3e9",
+   "runnerScore": 1
+  },
+  {
+   "slug": "judge-maria-vargas",
+   "name": "Judge Maria Vargas",
+   "ep": "btas-s1e29",
+   "score": 10,
+   "hits": [
+    "hugo",
+    "strange"
+   ],
+   "runnerUp": "btas-s1e34",
+   "runnerScore": 4
+  },
+  {
+   "slug": "eagleton",
+   "name": "Eagleton",
+   "ep": "btas-s1e54",
+   "score": 8,
+   "hits": [
+    "penguin",
+    "raven"
+   ],
+   "runnerUp": "btas-s1e48",
+   "runnerScore": 5
+  },
+  {
+   "slug": "sheldrake",
+   "name": "Sheldrake",
+   "ep": "btas-s1e48",
+   "score": 7,
+   "hits": [
+    "penguin",
+    "batmobile"
+   ],
+   "runnerUp": "btas-s1e54",
+   "runnerScore": 5
+  },
+  {
+   "slug": "falcone",
+   "name": "Falcone",
+   "ep": "btas-s1e48",
+   "score": 19,
+   "hits": [
+    "batmobile",
+    "penguin",
+    "earl",
+    "cooper"
+   ],
+   "runnerUp": "btas-s1e54",
+   "runnerScore": 5
+  },
+  {
+   "slug": "janet-van-dorn",
+   "name": "Janet Van Dorn",
+   "ep": "btas-s2e9",
+   "score": 6,
+   "hits": [
+    "district",
+    "attorney"
+   ],
+   "runnerUp": "btas-s2e1",
+   "runnerScore": 1
+  },
+  {
+   "slug": "rhino",
+   "name": "Rhino",
+   "ep": "tnba-s1e6",
+   "score": 22,
+   "hits": [
+    "ventriloquist",
+    "arnold",
+    "wesker",
+    "scarface",
+    "mugsy"
+   ],
+   "runnerUp": "batman2004-s1e9",
+   "runnerScore": 16
+  },
+  {
+   "slug": "zatanna",
+   "name": "Zatanna",
+   "ep": "btas-s1e50",
+   "score": 5,
+   "hits": [
+    "mint",
+    "magic"
+   ],
+   "runnerUp": "jlu-s1e5",
+   "runnerScore": 3
+  },
+  {
+   "slug": "gray-ghost",
+   "name": "Gray Ghost",
+   "ep": "btas-s1e32",
+   "score": 16,
+   "hits": [
+    "simon",
+    "trent",
+    "mad",
+    "bomber"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "bane",
+   "name": "Bane",
+   "ep": "btas-s3e1",
+   "score": 11,
+   "hits": [
+    "rupert",
+    "thorne",
+    "venom"
+   ],
+   "runnerUp": "stas-s3e2",
+   "runnerScore": 3
+  },
+  {
+   "slug": "lock-up",
+   "name": "Lock-Up",
+   "ep": "btas-s3e9",
+   "score": 17,
+   "hits": [
+    "summer",
+    "gleeson",
+    "bolton"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "maxie-zeus",
+   "name": "Maxie Zeus",
+   "ep": "btas-s1e60",
+   "score": 10,
+   "hits": [
+    "olympus",
+    "shipping",
+    "greek"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "tygrus",
+   "name": "Tygrus",
+   "ep": "btas-s1e30",
+   "score": 17,
+   "hits": [
+    "dorian",
+    "selina",
+    "kyle"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "fox",
+   "name": "Fox",
+   "ep": "btas-s4e1",
+   "score": 18,
+   "hits": [
+    "warren",
+    "terrible",
+    "trio",
+    "vulture",
+    "shark"
+   ],
+   "runnerUp": "btas-s1e56",
+   "runnerScore": 1
+  },
+  {
+   "slug": "vulture-armand-lydecker",
+   "name": "Vulture / Armand Lydecker",
+   "ep": "btas-s4e1",
+   "score": 16,
+   "hits": [
+    "terrible",
+    "trio",
+    "fox",
+    "shark"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "shark",
+   "name": "Shark",
+   "ep": "btas-s4e1",
+   "score": 5,
+   "hits": [
+    "terrible",
+    "trio"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dr-emile-dorian",
+   "name": "Dr. Emile Dorian",
+   "ep": "btas-s1e30",
+   "score": 24,
+   "hits": [
+    "selina",
+    "kyle",
+    "tyger",
+    "tygrus",
+    "catwoman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "werewolf-fx",
+   "name": "Werewolf FX",
+   "ep": "btas-s1e36",
+   "score": 22,
+   "hits": [
+    "wolf",
+    "milo",
+    "anthony",
+    "romulus"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "female-lab-technician",
+   "name": "Female Lab Technician",
+   "ep": "btas-s1e2",
+   "score": 21,
+   "hits": [
+    "phoenix",
+    "pharmaceuticals",
+    "leather",
+    "wings",
+    "bullock",
+    "langstrom"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dr-long",
+   "name": "Dr. Long",
+   "ep": "btas-s1e10",
+   "score": 10,
+   "hits": [
+    "university",
+    "fear",
+    "scarecrow"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "matron",
+   "name": "Matron",
+   "ep": "btas-s1e27",
+   "score": 14,
+   "hits": [
+    "sewer",
+    "king",
+    "underdwellers"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "wilkes",
+   "name": "Wilkes",
+   "ep": "btas-s1e13",
+   "score": 18,
+   "hits": [
+    "internal",
+    "affairs",
+    "officer",
+    "bullock",
+    "montoya"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "hackle",
+   "name": "Hackle",
+   "ep": "btas-s1e13",
+   "score": 22,
+   "hits": [
+    "internal",
+    "affairs",
+    "montoya",
+    "bullock",
+    "wilkes"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "driller",
+   "name": "Driller",
+   "ep": "btas-s1e13",
+   "score": 19,
+   "hits": [
+    "officer",
+    "renee",
+    "montoya",
+    "detective",
+    "bullock"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "scarface",
+   "name": "Scarface",
+   "ep": "btas-s1e13",
+   "score": 18,
+   "hits": [
+    "officer",
+    "renee",
+    "montoya",
+    "bullock"
+   ],
+   "runnerUp": "btas-s1e59",
+   "runnerScore": 2
+  },
+  {
+   "slug": "dan-riley",
+   "name": "Dan Riley",
+   "ep": "btas-s1e23",
+   "score": 11,
+   "hits": [
+    "boss",
+    "biggis"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "ivan",
+   "name": "Ivan",
+   "ep": "btas-s1e23",
+   "score": 13,
+   "hits": [
+    "biggis",
+    "riley"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "guard-1",
+   "name": "Guard 1",
+   "ep": "btas-s1e23",
+   "score": 11,
+   "hits": [
+    "boss",
+    "biggis"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "real-jekko",
+   "name": "Real Jekko",
+   "ep": "btas-s1e11",
+   "score": 14,
+   "hits": [
+    "clown",
+    "jordan",
+    "mayor"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "grace",
+   "name": "Grace",
+   "ep": "btas-s1e17",
+   "score": 25,
+   "hits": [
+    "harvey",
+    "dent",
+    "rupert",
+    "thorne",
+    "big",
+    "bad",
+    "harv"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "doctor-2",
+   "name": "Doctor (2)",
+   "ep": "btas-s1e17",
+   "score": 14,
+   "hits": [
+    "harvey",
+    "dent",
+    "bad",
+    "harv"
+   ],
+   "runnerUp": "batman2004-s5e4",
+   "runnerScore": 0
+  },
+  {
+   "slug": "frankie",
+   "name": "Frankie",
+   "ep": "btas-s1e17",
+   "score": 21,
+   "hits": [
+    "thorne",
+    "harvey",
+    "dent",
+    "grace"
+   ],
+   "runnerUp": "btas-s3e2",
+   "runnerScore": 17
+  },
+  {
+   "slug": "dr-nora-crest",
+   "name": "Dr. Nora Crest",
+   "ep": "btas-s1e17",
+   "score": 20,
+   "hits": [
+    "dent",
+    "big",
+    "bad",
+    "harv",
+    "harvey",
+    "thorne"
+   ],
+   "runnerUp": "btas-s3e2",
+   "runnerScore": 16
+  },
+  {
+   "slug": "carlos",
+   "name": "Carlos",
+   "ep": "btas-s1e17",
+   "score": 26,
+   "hits": [
+    "dent",
+    "rupert",
+    "thorne",
+    "harvey",
+    "grace"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "min-and-max",
+   "name": "Min and Max",
+   "ep": "btas-s1e17",
+   "score": 17,
+   "hits": [
+    "rupert",
+    "thorne",
+    "grace"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "chick",
+   "name": "Chick",
+   "ep": "btas-s1e6",
+   "score": 15,
+   "hits": [
+    "arnold",
+    "stromwell",
+    "restaurant"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "constance-blaine",
+   "name": "Constance Blaine",
+   "ep": "btas-s1e6",
+   "score": 23,
+   "hits": [
+    "rupert",
+    "stromwell",
+    "thorne",
+    "arnold"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mason",
+   "name": "Mason",
+   "ep": "btas-s1e6",
+   "score": 24,
+   "hits": [
+    "stromwell",
+    "rupert",
+    "thorne",
+    "arnold",
+    "father"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "father-michael-stromwell",
+   "name": "Father Michael Stromwell",
+   "ep": "btas-s1e6",
+   "score": 12,
+   "hits": [
+    "arnold",
+    "thorne"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "nick",
+   "name": "Nick",
+   "ep": "btas-s1e20",
+   "score": 11,
+   "hits": [
+    "penguin",
+    "sherman"
+   ],
+   "runnerUp": "tnba-s2e6",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mrs-grant",
+   "name": "Mrs. Grant",
+   "ep": "btas-s1e20",
+   "score": 11,
+   "hits": [
+    "penguin",
+    "sherman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "frank",
+   "name": "Frank",
+   "ep": "btas-s1e20",
+   "score": 11,
+   "hits": [
+    "sherman",
+    "penguin"
+   ],
+   "runnerUp": "tnba-s1e12",
+   "runnerScore": 0
+  },
+  {
+   "slug": "roberta",
+   "name": "Roberta",
+   "ep": "btas-s1e20",
+   "score": 11,
+   "hits": [
+    "penguin",
+    "sherman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "jay",
+   "name": "Jay",
+   "ep": "btas-s1e20",
+   "score": 11,
+   "hits": [
+    "penguin",
+    "sherman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "stern",
+   "name": "Stern",
+   "ep": "btas-s1e1",
+   "score": 15,
+   "hits": [
+    "international",
+    "red",
+    "claw",
+    "multigon"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "elliot",
+   "name": "Elliot",
+   "ep": "btas-s1e56",
+   "score": 13,
+   "hits": [
+    "lloyd",
+    "ventrix"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "hartness",
+   "name": "Hartness",
+   "ep": "btas-s1e56",
+   "score": 13,
+   "hits": [
+    "lloyd",
+    "ventrix"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "kimmy",
+   "name": "Kimmy",
+   "ep": "btas-s1e56",
+   "score": 13,
+   "hits": [
+    "ventrix",
+    "lloyd"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "helen",
+   "name": "Helen",
+   "ep": "btas-s1e56",
+   "score": 13,
+   "hits": [
+    "ventrix",
+    "lloyd"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "lucas",
+   "name": "Lucas",
+   "ep": "btas-s1e22",
+   "score": 16,
+   "hits": [
+    "nostromos",
+    "brotherhood",
+    "lisa"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "lisa",
+   "name": "Lisa",
+   "ep": "btas-s1e22",
+   "score": 10,
+   "hits": [
+    "nostromos",
+    "brotherhood"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "ethan",
+   "name": "Ethan",
+   "ep": "btas-s1e22",
+   "score": 16,
+   "hits": [
+    "nostromos",
+    "lisa",
+    "brotherhood"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "ted-dymer",
+   "name": "Ted Dymer",
+   "ep": "btas-s1e32",
+   "score": 30,
+   "hits": [
+    "mad",
+    "bomber",
+    "gray",
+    "ghost",
+    "simon",
+    "trent",
+    "library"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "raymond-bell",
+   "name": "Raymond Bell",
+   "ep": "btas-s1e4",
+   "score": 37,
+   "hits": [
+    "daggett",
+    "renuyu",
+    "matt",
+    "hagen",
+    "lucius",
+    "fox",
+    "enterprises",
+    "clayface"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "germs",
+   "name": "Germs",
+   "ep": "btas-s1e4",
+   "score": 36,
+   "hits": [
+    "daggett",
+    "lucius",
+    "fox",
+    "renuyu",
+    "clayface",
+    "matt",
+    "hagen"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "teddy",
+   "name": "Teddy",
+   "ep": "btas-s1e4",
+   "score": 30,
+   "hits": [
+    "hagen",
+    "renuyu",
+    "clayface",
+    "roland",
+    "daggett",
+    "matt"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "charlie-collins",
+   "name": "Charlie Collins",
+   "ep": "btas-s1e7",
+   "score": 5,
+   "hits": [
+    "commissioner",
+    "bonnie"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "brian",
+   "name": "Brian",
+   "ep": "btas-s1e19",
+   "score": 25,
+   "hits": [
+    "rogers",
+    "university",
+    "scarecrow",
+    "tech",
+    "state",
+    "dick",
+    "grayson"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "boseman",
+   "name": "Boseman",
+   "ep": "btas-s1e19",
+   "score": 21,
+   "hits": [
+    "scarecrow",
+    "tech",
+    "university",
+    "state",
+    "brian",
+    "rogers"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "office-boy",
+   "name": "Office Boy",
+   "ep": "btas-s1e14",
+   "score": 26,
+   "hits": [
+    "temple",
+    "fugate",
+    "clock",
+    "king",
+    "mayor",
+    "hamilton",
+    "hill"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "nitro",
+   "name": "Nitro",
+   "ep": "btas-s1e12",
+   "score": 23,
+   "hits": [
+    "daggett",
+    "park",
+    "row",
+    "crocker",
+    "leslie"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "crocker",
+   "name": "Crocker",
+   "ep": "btas-s1e12",
+   "score": 33,
+   "hits": [
+    "roland",
+    "daggett",
+    "park",
+    "row",
+    "alley",
+    "nitro",
+    "leslie"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "billy",
+   "name": "Billy",
+   "ep": "btas-s1e24",
+   "score": 28,
+   "hits": [
+    "hatter",
+    "alice",
+    "tetch",
+    "mad",
+    "jervis"
+   ],
+   "runnerUp": "stas-s3e1",
+   "runnerScore": 0
+  },
+  {
+   "slug": "alice",
+   "name": "Alice",
+   "ep": "btas-s1e24",
+   "score": 22,
+   "hits": [
+    "jervis",
+    "tetch",
+    "mad",
+    "hatter"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "marcia-cates",
+   "name": "Marcia Cates",
+   "ep": "btas-s1e24",
+   "score": 22,
+   "hits": [
+    "tetch",
+    "mad",
+    "hatter",
+    "jervis"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dr-wu",
+   "name": "Dr. Wu",
+   "ep": "btas-s1e31",
+   "score": 7,
+   "hits": [
+    "hospital",
+    "scarecrow"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "orderly",
+   "name": "Orderly",
+   "ep": "btas-s1e31",
+   "score": 7,
+   "hits": [
+    "hospital",
+    "scarecrow"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "lily",
+   "name": "Lily",
+   "ep": "btas-s1e16",
+   "score": 9,
+   "hits": [
+    "poison",
+    "ivy"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mcwhirter",
+   "name": "McWhirter",
+   "ep": "btas-s1e25",
+   "score": 20,
+   "hits": [
+    "cape",
+    "cowl",
+    "byelocroatia",
+    "josiah",
+    "wormwood"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dolan",
+   "name": "Dolan",
+   "ep": "btas-s1e51",
+   "score": 12,
+   "hits": [
+    "zucco",
+    "tony"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "night-manager",
+   "name": "Night Manager",
+   "ep": "btas-s1e28",
+   "score": 12,
+   "hits": [
+    "kyodai",
+    "ken",
+    "ninja"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "judge",
+   "name": "Judge",
+   "ep": "btas-s1e33",
+   "score": 21,
+   "hits": [
+    "scratch",
+    "selina",
+    "kyle",
+    "catwoman",
+    "red",
+    "claw"
+   ],
+   "runnerUp": "btas-s2e9",
+   "runnerScore": 1
+  },
+  {
+   "slug": "jessy",
+   "name": "Jessy",
+   "ep": "btas-s1e33",
+   "score": 29,
+   "hits": [
+    "scratch",
+    "daggett",
+    "milo",
+    "kyle",
+    "catwoman",
+    "selina"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "radio-d-j",
+   "name": "Radio D.J.",
+   "ep": "btas-s1e33",
+   "score": 13,
+   "hits": [
+    "scratch",
+    "daggett",
+    "catwoman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "randa",
+   "name": "Randa",
+   "ep": "btas-s1e39",
+   "score": 17,
+   "hits": [
+    "karl",
+    "rossum",
+    "barbara"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "irving",
+   "name": "Irving",
+   "ep": "btas-s1e42",
+   "score": 9,
+   "hits": [
+    "kaiser",
+    "wild"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "hamner",
+   "name": "Hamner",
+   "ep": "btas-s1e36",
+   "score": 28,
+   "hits": [
+    "zoo",
+    "bullock",
+    "wolf",
+    "anthony",
+    "romulus",
+    "milo"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "andrea",
+   "name": "Andrea",
+   "ep": "btas-s1e36",
+   "score": 23,
+   "hits": [
+    "dark",
+    "knight",
+    "anthony",
+    "romulus",
+    "milo",
+    "tony"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "flight-attendant",
+   "name": "Flight Attendant",
+   "ep": "btas-s1e37",
+   "score": 16,
+   "hits": [
+    "francine",
+    "langstrom",
+    "batwing",
+    "bat"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "pierce",
+   "name": "Pierce",
+   "ep": "btas-s1e52",
+   "score": 27,
+   "hits": [
+    "chapman",
+    "penguin",
+    "oswald",
+    "veronica",
+    "vreeland"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "clerk",
+   "name": "Clerk",
+   "ep": "btas-s1e45",
+   "score": 7,
+   "hits": [
+    "riddler",
+    "commissioner"
+   ],
+   "runnerUp": "stas-s2e22",
+   "runnerScore": 0
+  },
+  {
+   "slug": "shadow-agent",
+   "name": "Shadow Agent",
+   "ep": "btas-s1e44",
+   "score": 9,
+   "hits": [
+    "society",
+    "shadows",
+    "talia"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "sidney",
+   "name": "Sidney",
+   "ep": "btas-s1e49",
+   "score": 19,
+   "hits": [
+    "killed",
+    "squid",
+    "debris",
+    "thorne",
+    "sid"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "murphy",
+   "name": "Murphy",
+   "ep": "btas-s1e49",
+   "score": 8,
+   "hits": [
+    "killed",
+    "sid",
+    "squid"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "eddie",
+   "name": "Eddie",
+   "ep": "btas-s1e49",
+   "score": 18,
+   "hits": [
+    "killed",
+    "thorne",
+    "squid",
+    "sid",
+    "rupert"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "stella-bates",
+   "name": "Stella Bates",
+   "ep": "btas-s2e3",
+   "score": 11,
+   "hits": [
+    "clayface",
+    "matt"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "matthew-thorne",
+   "name": "Matthew Thorne",
+   "ep": "btas-s2e5",
+   "score": 19,
+   "hits": [
+    "rupert",
+    "leslie",
+    "thompkins",
+    "doctor"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "chubb",
+   "name": "Chubb",
+   "ep": "btas-s2e5",
+   "score": 29,
+   "hits": [
+    "rupert",
+    "thorne",
+    "leslie",
+    "thompkins",
+    "matthew"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "rundle",
+   "name": "Rundle",
+   "ep": "btas-s1e48",
+   "score": 19,
+   "hits": [
+    "batmobile",
+    "penguin",
+    "earl",
+    "cooper"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "earl-cooper",
+   "name": "Earl Cooper",
+   "ep": "btas-s1e48",
+   "score": 7,
+   "hits": [
+    "batmobile",
+    "penguin"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "chairman",
+   "name": "Chairman",
+   "ep": "btas-s1e47",
+   "score": 9,
+   "hits": [
+    "poison",
+    "ivy"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mad-dog",
+   "name": "Mad Dog",
+   "ep": "btas-s2e1",
+   "score": 13,
+   "hits": [
+    "commissioner",
+    "gil",
+    "mason"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "gil-mason",
+   "name": "Gil Mason",
+   "ep": "btas-s2e1",
+   "score": 16,
+   "hits": [
+    "commissioner",
+    "barbara",
+    "rupert",
+    "thorne"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dr-lee",
+   "name": "Dr. Lee",
+   "ep": "btas-s1e54",
+   "score": 8,
+   "hits": [
+    "raven",
+    "penguin"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "captor",
+   "name": "Captor",
+   "ep": "btas-s1e57",
+   "score": 13,
+   "hits": [
+    "demon",
+    "talia",
+    "ghul"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "stavros",
+   "name": "Stavros",
+   "ep": "btas-s1e60",
+   "score": 15,
+   "hits": [
+    "maxie",
+    "zeus",
+    "cannon"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "manager",
+   "name": "Manager",
+   "ep": "btas-s1e59",
+   "score": 11,
+   "hits": [
+    "ventriloquist",
+    "scarface"
+   ],
+   "runnerUp": "stas-s2e22",
+   "runnerScore": 0
+  },
+  {
+   "slug": "ratso",
+   "name": "Ratso",
+   "ep": "btas-s1e59",
+   "score": 11,
+   "hits": [
+    "ventriloquist",
+    "scarface"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "jaguar-shaman",
+   "name": "Jaguar Shaman",
+   "ep": "btas-s2e4",
+   "score": 11,
+   "hits": [
+    "veronica",
+    "vreeland"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "goliath",
+   "name": "Goliath",
+   "ep": "btas-s2e7",
+   "score": 24,
+   "hits": [
+    "richard",
+    "killer",
+    "croc",
+    "billy",
+    "dark",
+    "knight"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "richard",
+   "name": "Richard",
+   "ep": "btas-s2e7",
+   "score": 18,
+   "hits": [
+    "killer",
+    "croc",
+    "billy",
+    "dark",
+    "knight"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "may-and-june",
+   "name": "May and June",
+   "ep": "btas-s2e7",
+   "score": 28,
+   "hits": [
+    "killer",
+    "croc",
+    "billy",
+    "richard",
+    "goliath"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "thoth-khepera",
+   "name": "Thoth Khepera",
+   "ep": "btas-s2e8",
+   "score": 17,
+   "hits": [
+    "egyptian",
+    "ghul",
+    "talia",
+    "scroll"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "chris-carlyle",
+   "name": "Chris Carlyle",
+   "ep": "btas-s2e6",
+   "score": 22,
+   "hits": [
+    "poison",
+    "ivy",
+    "dick",
+    "grayson",
+    "steven"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "cindy",
+   "name": "Cindy",
+   "ep": "btas-s2e6",
+   "score": 19,
+   "hits": [
+    "dick",
+    "grayson",
+    "poison",
+    "ivy"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "doctor-4",
+   "name": "Doctor (4)",
+   "ep": "btas-s2e6",
+   "score": 9,
+   "hits": [
+    "ivy",
+    "poison"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "kelly-carlyle",
+   "name": "Kelly Carlyle",
+   "ep": "btas-s2e6",
+   "score": 25,
+   "hits": [
+    "poison",
+    "ivy",
+    "dick",
+    "grayson",
+    "chris"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "rebecca-fallbrook",
+   "name": "Rebecca Fallbrook",
+   "ep": "btas-s4e1",
+   "score": 8,
+   "hits": [
+    "fox",
+    "warren"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "auctioneer",
+   "name": "Auctioneer",
+   "ep": "btas-s3e5",
+   "score": 11,
+   "hits": [
+    "clock",
+    "king"
+   ],
+   "runnerUp": "tnba-s1e10",
+   "runnerScore": 0
+  },
+  {
+   "slug": "spunky-spencer",
+   "name": "Spunky Spencer",
+   "ep": "btas-s3e4",
+   "score": 11,
+   "hits": [
+    "baby",
+    "dahl",
+    "cousin"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "brian-daily",
+   "name": "Brian Daily",
+   "ep": "btas-s3e4",
+   "score": 9,
+   "hits": [
+    "dahl",
+    "baby"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "tammy-vance",
+   "name": "Tammy Vance",
+   "ep": "btas-s3e4",
+   "score": 9,
+   "hits": [
+    "baby",
+    "dahl"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "tod-baker",
+   "name": "Tod Baker",
+   "ep": "btas-s3e4",
+   "score": 9,
+   "hits": [
+    "baby",
+    "dahl"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "bert",
+   "name": "Bert",
+   "ep": "btas-s4e5",
+   "score": 10,
+   "hits": [
+    "claw",
+    "red"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "frederick",
+   "name": "Frederick",
+   "ep": "btas-s4e5",
+   "score": 10,
+   "hits": [
+    "red",
+    "claw"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "ernie",
+   "name": "Ernie",
+   "ep": "tnba-s1e7",
+   "score": 14,
+   "hits": [
+    "king",
+    "barlowe"
+   ],
+   "runnerUp": "btas-s4e5",
+   "runnerScore": 10
+  },
+  {
+   "slug": "m2",
+   "name": "M2",
+   "ep": "btas-s4e5",
+   "score": 13,
+   "hits": [
+    "service",
+    "claw",
+    "red"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "m3",
+   "name": "M3",
+   "ep": "btas-s4e5",
+   "score": 13,
+   "hits": [
+    "service",
+    "red",
+    "claw"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "governor",
+   "name": "Governor",
+   "ep": "btas-s4e2",
+   "score": 20,
+   "hits": [
+    "railroad",
+    "ghul",
+    "jonah",
+    "hex"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "arcady-duvall",
+   "name": "Arcady Duvall",
+   "ep": "btas-s4e2",
+   "score": 20,
+   "hits": [
+    "ghul",
+    "railroad",
+    "jonah",
+    "hex"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "sheriff",
+   "name": "Sheriff",
+   "ep": "btas-s4e2",
+   "score": 12,
+   "hits": [
+    "jonah",
+    "hex"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "barmaid",
+   "name": "Barmaid",
+   "ep": "btas-s4e2",
+   "score": 12,
+   "hits": [
+    "jonah",
+    "hex"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "brenda",
+   "name": "Brenda",
+   "ep": "btas-s3e3",
+   "score": 26,
+   "hits": [
+    "edward",
+    "nygma",
+    "charles",
+    "baxter",
+    "riddler"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "zowie",
+   "name": "Zowie",
+   "ep": "btas-s3e3",
+   "score": 14,
+   "hits": [
+    "riddler",
+    "edward",
+    "nygma"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "charles-baxter",
+   "name": "Charles Baxter",
+   "ep": "btas-s3e3",
+   "score": 19,
+   "hits": [
+    "toys",
+    "riddler",
+    "nygma",
+    "edward",
+    "wacko"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "general-vreeland",
+   "name": "General Vreeland",
+   "ep": "btas-s3e6",
+   "score": 15,
+   "hits": [
+    "veronica",
+    "bullock",
+    "bennett"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "dr-joan-leland",
+   "name": "Dr. Joan Leland",
+   "ep": "btas-s3e6",
+   "score": 11,
+   "hits": [
+    "veronica",
+    "vreeland"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "host",
+   "name": "Host",
+   "ep": "btas-s3e7",
+   "score": 55,
+   "hits": [
+    "mad",
+    "hatter",
+    "buddy",
+    "standler",
+    "harry",
+    "loomis",
+    "lisa",
+    "lorraine"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mighty-mom",
+   "name": "Mighty Mom",
+   "ep": "btas-s3e7",
+   "score": 7,
+   "hits": [
+    "lisa",
+    "lorraine"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "condiment-king",
+   "name": "Condiment King",
+   "ep": "btas-s3e7",
+   "score": 39,
+   "hits": [
+    "buddy",
+    "standler",
+    "mad",
+    "hatter",
+    "harry",
+    "loomis",
+    "pack",
+    "rat"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "pack-rat",
+   "name": "Pack Rat",
+   "ep": "btas-s3e7",
+   "score": 9,
+   "hits": [
+    "harry",
+    "loomis",
+    "mad",
+    "hatter"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "grant-walker",
+   "name": "Grant Walker",
+   "ep": "btas-s3e10",
+   "score": 14,
+   "hits": [
+    "freeze",
+    "victor",
+    "nora"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "chemist",
+   "name": "Chemist",
+   "ep": "btas-s3e8",
+   "score": 24,
+   "hits": [
+    "catwoman",
+    "stacked",
+    "deck",
+    "jade",
+    "cat",
+    "roland",
+    "daggett"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "gabe",
+   "name": "Gabe",
+   "ep": "btas-s1e6",
+   "score": 23,
+   "hits": [
+    "stromwell",
+    "rupert",
+    "thorne",
+    "arnold"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "beechum",
+   "name": "Beechum",
+   "ep": "btas-s2e5",
+   "score": 23,
+   "hits": [
+    "thorne",
+    "leslie",
+    "thompkins",
+    "rupert"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "hoffman",
+   "name": "Hoffman",
+   "ep": "btas-s2e5",
+   "score": 29,
+   "hits": [
+    "thorne",
+    "rupert",
+    "matthew",
+    "leslie",
+    "thompkins"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "firefly-garfield-lynns",
+   "name": "Firefly / Garfield Lynns",
+   "ep": "tnba-s1e12",
+   "score": 8,
+   "hits": [
+    "cassidy",
+    "rock"
+   ],
+   "runnerUp": "batman2004-s1e7",
+   "runnerScore": 1
+  },
+  {
+   "slug": "jack-ryder",
+   "name": "Jack Ryder",
+   "ep": "tnba-s2e10",
+   "score": 9,
+   "hits": [
+    "chemicals",
+    "creeper"
+   ],
+   "runnerUp": "tnba-s1e3",
+   "runnerScore": 1
+  },
+  {
+   "slug": "roxy-rocket",
+   "name": "Roxy Rocket",
+   "ep": "stas-s3e2",
+   "score": 5,
+   "hits": [
+    "enterprises",
+    "penguin"
+   ],
+   "runnerUp": "tnba-s2e1",
+   "runnerScore": 1
+  },
+  {
+   "slug": "creeper",
+   "name": "Creeper",
+   "ep": "tnba-s2e10",
+   "score": 16,
+   "hits": [
+    "jack",
+    "ryder",
+    "clown",
+    "prince"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "livewire",
+   "name": "Livewire",
+   "ep": "stas-s2e5",
+   "score": 7,
+   "hits": [
+    "leslie",
+    "willis"
+   ],
+   "runnerUp": "stas-s2e10",
+   "runnerScore": 1
+  },
+  {
+   "slug": "klarion-the-witch-boy",
+   "name": "Klarion the Witch Boy",
+   "ep": "tnba-s1e10",
+   "score": 12,
+   "hits": [
+    "jason",
+    "blood"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mugsy",
+   "name": "Mugsy",
+   "ep": "tnba-s1e6",
+   "score": 22,
+   "hits": [
+    "ventriloquist",
+    "scarface",
+    "arnold",
+    "wesker",
+    "rhino"
+   ],
+   "runnerUp": "batman2004-s1e9",
+   "runnerScore": 17
+  },
+  {
+   "slug": "mrs-segar",
+   "name": "Mrs. Segar",
+   "ep": "tnba-s1e6",
+   "score": 29,
+   "hits": [
+    "arnold",
+    "wesker",
+    "scarface",
+    "rhino",
+    "mugsy",
+    "ventriloquist"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "hips-mcmanus",
+   "name": "Hips McManus",
+   "ep": "tnba-s1e6",
+   "score": 21,
+   "hits": [
+    "scarface",
+    "rhino",
+    "mugsy",
+    "wesker"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "guru",
+   "name": "Guru",
+   "ep": "tnba-s1e4",
+   "score": 14,
+   "hits": [
+    "scarecrow",
+    "hill",
+    "matches",
+    "malone"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "sarah",
+   "name": "Sarah",
+   "ep": "tnba-s1e4",
+   "score": 19,
+   "hits": [
+    "scarecrow",
+    "grey",
+    "guru",
+    "hill"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "harry",
+   "name": "Harry",
+   "ep": "tnba-s1e13",
+   "score": 5,
+   "hits": [
+    "love",
+    "dahl"
+   ],
+   "runnerUp": "stas-s2e24",
+   "runnerScore": 0
+  },
+  {
+   "slug": "cassidy",
+   "name": "Cassidy",
+   "ep": "tnba-s1e12",
+   "score": 20,
+   "hits": [
+    "garfield",
+    "lynns",
+    "firefly",
+    "rock"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "howlin-jake",
+   "name": "Howlin' Jake",
+   "ep": "tnba-s1e12",
+   "score": 26,
+   "hits": [
+    "rock",
+    "firefly",
+    "garfield",
+    "lynns",
+    "cassidy"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "vincenzo",
+   "name": "Vincenzo",
+   "ep": "tnba-s1e12",
+   "score": 24,
+   "hits": [
+    "firefly",
+    "garfield",
+    "lynns",
+    "cassidy"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "irv-kleinman",
+   "name": "Irv Kleinman",
+   "ep": "tnba-s1e9",
+   "score": 11,
+   "hits": [
+    "calendar",
+    "girl"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "donna-day",
+   "name": "Donna Day",
+   "ep": "tnba-s1e9",
+   "score": 11,
+   "hits": [
+    "calendar",
+    "girl"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "farmer-brown",
+   "name": "Farmer Brown",
+   "ep": "tnba-s2e2",
+   "score": 11,
+   "hits": [
+    "bullock",
+    "emmylou"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "judge-2",
+   "name": "Judge (2)",
+   "ep": "tnba-s2e2",
+   "score": 12,
+   "hits": [
+    "farmer",
+    "brown"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "sergeant",
+   "name": "Sergeant",
+   "ep": "tnba-s2e2",
+   "score": 16,
+   "hits": [
+    "farmer",
+    "brown",
+    "bullock"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "martin",
+   "name": "Martin",
+   "ep": "tnba-s2e3",
+   "score": 11,
+   "hits": [
+    "blake",
+    "catwoman"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "female-cultist",
+   "name": "Female Cultist",
+   "ep": "tnba-s2e3",
+   "score": 11,
+   "hits": [
+    "catwoman",
+    "blake"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "miranda-kane",
+   "name": "Miranda Kane",
+   "ep": "tnba-s2e4",
+   "score": 9,
+   "hits": [
+    "circus",
+    "dick"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "strongman",
+   "name": "Strongman",
+   "ep": "tnba-s2e4",
+   "score": 20,
+   "hits": [
+    "circus",
+    "dick",
+    "grayson",
+    "miranda"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "knife-thrower-s-wife",
+   "name": "Knife-Thrower's Wife",
+   "ep": "tnba-s2e4",
+   "score": 11,
+   "hits": [
+    "dick",
+    "grayson"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "connor",
+   "name": "Connor",
+   "ep": "tnba-s2e5",
+   "score": 5,
+   "hits": [
+    "dynamic",
+    "duo"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "anchorwoman",
+   "name": "Anchorwoman",
+   "ep": "tnba-s2e9",
+   "score": 12,
+   "hits": [
+    "judge",
+    "councilman",
+    "corcoran"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "batman-terry-mcginnis",
+   "name": "Batman / Terry McGinnis",
+   "ep": "beyond-s1e13",
+   "score": 11,
+   "hits": [
+    "powers",
+    "blight"
+   ],
+   "runnerUp": "beyond-s1e1",
+   "runnerScore": 9
+  },
+  {
+   "slug": "dana-tan",
+   "name": "Dana Tan",
+   "ep": "beyond-s2e9",
+   "score": 8,
+   "hits": [
+    "terry",
+    "rats"
+   ],
+   "runnerUp": "beyond-s1e1",
+   "runnerScore": 5
+  },
+  {
+   "slug": "max-gibson",
+   "name": "Max Gibson",
+   "ep": "beyond-s2e6",
+   "score": 13,
+   "hits": [
+    "terminal",
+    "carter",
+    "wilson",
+    "terry"
+   ],
+   "runnerUp": "beyond-s2e5",
+   "runnerScore": 7
+  },
+  {
+   "slug": "mary-mcginnis",
+   "name": "Mary McGinnis",
+   "ep": "beyond-s1e1",
+   "score": 13,
+   "hits": [
+    "terry",
+    "warren",
+    "derek",
+    "powers"
+   ],
+   "runnerUp": "beyond-s2e6",
+   "runnerScore": 5
+  },
+  {
+   "slug": "blight",
+   "name": "Blight",
+   "ep": "beyond-s1e13",
+   "score": 11,
+   "hits": [
+    "powers",
+    "paxton"
+   ],
+   "runnerUp": "beyond-s1e1",
+   "runnerScore": 8
+  },
+  {
+   "slug": "nelson-nash",
+   "name": "Nelson Nash",
+   "ep": "beyond-s1e4",
+   "score": 999,
+   "hits": [
+    "curated"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "king",
+   "name": "King",
+   "ep": "beyond-s2e7",
+   "score": 8,
+   "hits": [
+    "melanie",
+    "jokerz"
+   ],
+   "runnerUp": "jl-s2e21",
+   "runnerScore": 5
+  },
+  {
+   "slug": "queen",
+   "name": "Queen",
+   "ep": "beyond-s2e7",
+   "score": 11,
+   "hits": [
+    "ten",
+    "melanie",
+    "jokerz"
+   ],
+   "runnerUp": "beyond-s3e1",
+   "runnerScore": 7
+  },
+  {
+   "slug": "jack",
+   "name": "Jack",
+   "ep": "beyond-s3e1",
+   "score": 7,
+   "hits": [
+    "jokerz",
+    "king"
+   ],
+   "runnerUp": "jl-s2e21",
+   "runnerScore": 5
+  },
+  {
+   "slug": "zeta",
+   "name": "Zeta",
+   "ep": "beyond-s3e12",
+   "score": 15,
+   "hits": [
+    "bennett",
+    "selig",
+    "agent"
+   ],
+   "runnerUp": "beyond-s2e20",
+   "runnerScore": 1
+  },
+  {
+   "slug": "big-barda",
+   "name": "Big Barda",
+   "ep": "jlu-s2e2",
+   "score": 14,
+   "hits": [
+    "mister",
+    "miracle",
+    "apokolips",
+    "bind"
+   ],
+   "runnerUp": "beyond-s3e7",
+   "runnerScore": 1
+  },
+  {
+   "slug": "willie-watt",
+   "name": "Willie Watt",
+   "ep": "beyond-s1e4",
+   "score": 10,
+   "hits": [
+    "beyond",
+    "terry"
+   ],
+   "runnerUp": "beyond-s2e11",
+   "runnerScore": 5
+  },
+  {
+   "slug": "zander",
+   "name": "Zander",
+   "ep": "beyond-s3e10",
+   "score": 10,
+   "hits": [
+    "kobra",
+    "terry"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "kairi-tanaga",
+   "name": "Kairi Tanaga",
+   "ep": "beyond-s3e10",
+   "score": 10,
+   "hits": [
+    "kobra",
+    "terry"
+   ],
+   "runnerUp": "btas-s1e55",
+   "runnerScore": 0
+  },
+  {
+   "slug": "armory",
+   "name": "Armory",
+   "ep": "beyond-s2e17",
+   "score": 999,
+   "hits": [
+    "curated"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "jared-tate",
+   "name": "Jared Tate",
+   "ep": "beyond-s2e17",
+   "score": 11,
+   "hits": [
+    "terry",
+    "armory"
+   ],
+   "runnerUp": "beyond-s1e10",
+   "runnerScore": 5
+  },
+  {
+   "slug": "paxton-powers",
+   "name": "Paxton Powers",
+   "ep": "beyond-s3e1",
+   "score": 11,
+   "hits": [
+    "ransom",
+    "king",
+    "terry"
+   ],
+   "runnerUp": "beyond-s1e13",
+   "runnerScore": 1
+  },
+  {
+   "slug": "ollie",
+   "name": "Ollie",
+   "ep": "beyond-s1e10",
+   "score": 999,
+   "hits": [
+    "curated"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "warren-mcginnis",
+   "name": "Warren McGinnis",
+   "ep": "beyond-s1e1",
+   "score": 6,
+   "hits": [
+    "terry",
+    "powers"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  },
+  {
+   "slug": "mr-fixx",
+   "name": "Mr. Fixx",
+   "ep": "beyond-s1e1",
+   "score": 13,
+   "hits": [
+    "derek",
+    "powers",
+    "terry",
+    "warren"
+   ],
+   "runnerUp": "-",
+   "runnerScore": 0
+  }
+ ]
+}

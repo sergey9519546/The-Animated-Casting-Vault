@@ -1,0 +1,158 @@
+{
+  "spider-man-peter-parker-2": {
+    "alignment": "hero", "roleType": "The Everyman Wall-Crawler — Guilt-Driven Hero of the Ordinary",
+    "personality": "Quippy, self-deprecating, and quietly heroic — a science nerd who turns fear into wisecracks and guilt into responsibility.",
+    "powers": ["Superhuman strength and agility", "Wall-crawling", "Spider-sense (danger precognition)", "Web-shooters (invented)", "Genius-level science"],
+    "backstory": "Peter Parker was a bookish orphan in Queens until a radioactive spider bite gave him the proportional powers of an arachnid. At first he used them for profit — until a burglar he could have stopped murdered his Uncle Ben, teaching him the lesson that defines him: with great power comes great responsibility. In the 1994 animated series, Peter balances college, the Daily Bugle, his ailing Aunt May, and a double life that keeps costing him everyone he loves — Mary Jane's disappearance into another dimension among the cruelest. Across five seasons he faces Venom, the Green Goblin's dynasty, the Kingpin's empire, and the Beyonder's Secret Wars, while J. Jonah Jameson's editorials make his heroism a public controversy. He's the hero who can't pay rent and still saves the city.",
+    "proDescription": "Cast Spider-Man when you want heroism at street level with maximum personal cost: his life is a juggling act, and every rescue drops something. The quips give you comedy; the guilt gives you tragedy; the spider-sense gives you action choreography with built-in suspense. Perfect for stories where the real villain is time — and the mask's real power is what it costs to wear.",
+    "storyHooks": [
+      "Peter's spider-sense goes silent for exactly one hour a day — and something has noticed the pattern.",
+      "Mary Jane returns from wherever she vanished to — with memories of a life Peter never lived.",
+      "A graduate student recreates Peter's web fluid formula for a class project."
+    ]
+  },
+  "mary-jane-watson": {
+    "alignment": "hero", "roleType": "The Leading Lady — Actress with Steel Under the Glamour",
+    "personality": "Vivacious, warm, and tougher than her modeling portfolio suggests — a woman who loves a man she can't fully know and refuses to be fragile about it.",
+    "powers": ["Acting and performance", "Emotional resilience", "Composure under supervillain captivity (extensive experience)", "Fashion and social fluency"],
+    "backstory": "Mary Jane Watson was the girl next door Peter never noticed — an aspiring actress and model with a troubled home life she covered with a dazzling smile. She became Peter's great love across the 1994 series: his confidante before the reveal, his partner after it, and repeatedly the pawn of villains who learned what the web-slinger loves. Her arc includes engagements interrupted by clones and symbiotes, and the series' most haunting loss — MJ vanished in a dimensional collapse caused by the Green Goblin, leaving Peter grieving a woman no one could confirm was dead. Her eventual return, and the question of what she experienced beyond, gives their romance a wound time never quite closes.",
+    "proDescription": "Cast Mary Jane for the love story with teeth: she's the civilian partner who pays the hero's secret costs and demands honesty as the rent. Use her for stories about what the people behind the mask go through — the waiting, the danger, the discoveries. As an actress, she can also play roles within the story: a fake engagement here, an undercover performance there.",
+    "storyHooks": [
+      "MJ is offered the role of a lifetime: playing a supervillain's muse in a biopic the villain is financing.",
+      "The dimensional rift that took MJ starts appearing again — and she remembers the way through.",
+      "A mugger learns what an actress who's played Lady Macbeth can do with a prop sword."
+    ]
+  },
+  "venom-eddie-brock": {
+    "alignment": "villain", "roleType": "The Dark Mirror — Spider-Man's Hate Made Flesh",
+    "personality": "Vengeful, muscular piety — a man who believes he was wronged and that God wants him to right it, with teeth.",
+    "powers": ["All of Spider-Man's powers (stronger)", "Shapeshifting symbiote (camouflage, tendrils)", "Webbing organically produced", "Immunity to spider-sense", "Klyntar bond: independent suit intelligence"],
+    "backstory": "Eddie Brock was the Daily Bugle's star investigative reporter until Spider-Man exposed the Sin-Eater case he'd built on a false confession — his career, marriage, and faith destroyed in one correction. Praying for forgiveness in a church, Eddie found an answer: the alien symbiote Spider-Man had rejected, equally burned by the same man. Their fusion became Venom — everything Spider-Man is, with none of his restraint and all of his knowledge: his name, his friends, his haunts. Across the 1994 series Venom is the most personal of threats ('we' will destroy what 'he' loves), until the symbiote's offspring births Carnage and forces Eddie toward an uncomfortable truth: he hates Spider-Man more than he loves the kill — a line even he won't cross.",
+    "proDescription": "Cast Venom when you need a villain who knows the hero completely: identity, loved ones, weaknesses — the stalker made of equal parts. The dual-voice ('we') gives dialogue an unsettling music. He works as dark mirror, reluctant antihero, or horror; his code (protect the innocent, punish the guilty, hating one man above all) makes him weirdly honorable.",
+    "storyHooks": [
+      "The symbiote starts protecting people Eddie hasn't chosen to save — a war for the steering wheel.",
+      "Eddie's journalistic instincts resurface: something big is buried under the Bugle's Sin-Eater coverage.",
+      "A support group for symbiote hosts forms, and Eddie attends under protest."
+    ]
+  },
+  "green-goblin-norman-osborn": {
+    "alignment": "villain", "roleType": "The Cackling Industrialist — Halloween Nightmare with a Corporate Jet",
+    "personality": "Bombastically theatrical and razor-sane underneath — a ruthless businessman who found in the Goblin the freedom to do everything Norman Osborn couldn't.",
+    "powers": ["Goblin Formula: enhanced strength and insanity", "Glider and pumpkin bombs", "Chemistry and weapons genius", "Corporate empire", "Theatrical unpredictability"],
+    "backstory": "Norman Osborn was a hard-driving industrialist whose chemical company's formula — untested in his desperation to beat Oscorp's rivals — exploded and granted him strength at the cost of his sanity. The Green Goblin persona became his liberation: a cackling terrorist on a bat-shaped glider who could seize what boardrooms couldn't. In the 1994 series he targets Spider-Man personally — discovering he's Peter Parker and attacking through his loved ones — and his dynasty spreads: the Hobgoblin steals his arsenal first, and his son Harry inherits both the company and the madness. His final act — the dimensional cannon that claims Mary Jane — makes him the series' cruelest loss.",
+    "proDescription": "Cast the Green Goblin when your story needs a villain with resources, theatrics, and intimacy: he attacks identities, not just bodies. The glider-and-gadget action is iconic staging; the father-son tragedy (Norman to Harry) gives the madness a legacy structure. He's at his best when the hero knows the man under the mask — and can't tell anyone.",
+    "storyHooks": [
+      "Norman is declared sane and released — and immediately funds a mental health foundation with Goblin money.",
+      "Harry finds his father's journal and can't tell confession from programming.",
+      "The Goblin's old glider tech resurfaces in a street gang's hands."
+    ]
+  },
+  "doctor-octopus-dr-otto-octavius": {
+    "alignment": "villain", "roleType": "The Gentle Scientist Unbent — Arms with a Mind of Their Own",
+    "personality": "Soft-spoken, courteous, and quietly megalomaniacal — a brilliant physicist whose harness gave his ambition extra reach.",
+    "powers": ["Four mechanically-controlled tentacle arms", "Genius nuclear physics and engineering", "The arms' autonomous strength (indestructible titanium-steel)", "Criminal network leadership (the Insidious Six)"],
+    "backstory": "Dr. Otto Octavius was a visionary nuclear physicist who built a harness of four robotic arms to handle dangerous materials — until a lab accident fused the harness to his body and the neural interface rewired his mind. As Doctor Octopus he turned to crime to fund the research the world wouldn't sanction, becoming Spider-Man's most cerebral recurring threat and the founding employer of the Insidious Six. In the 1994 series his schemes run from fusion reactions to memory theft, always with the methodical patience of a man who believes he's simply running the experiment the rest of the world is too cowardly to authorize.",
+    "proDescription": "Cast Doc Ock when you need a thinking villain with reach: the tentacles make fight scenes chess matches, and his scientist's rationale ('the work must continue') justifies everything from robbery to abduction. He organizes teams well — a natural employer for ensemble villainy. The pathos lives in what the accident took: the gentle man who can no longer hold a beaker with his own hands.",
+    "storyHooks": [
+      "Ock's actuators begin displaying preferences he doesn't remember programming.",
+      "A university offers Octavius a legitimate lab — and Peter Parker as a teaching assistant.",
+      "The Insidious Six reform for one job: stealing back something Ock already lost."
+    ]
+  },
+  "kingpin-wilson-fisk": {
+    "alignment": "villain", "roleType": "The Crime CEO — The City's Other Owner",
+    "personality": "Immaculately composed and mountain-calm — a gentleman's voice over a gorilla's strength, running crime like a Fortune 500.",
+    "powers": ["Vast criminal empire (the real one, behind every crime wave)", "Peak-human strength concealed in a massive frame", "Legal insulation and political leverage", "Strategic patience", "Master of 'legitimate business'"],
+    "backstory": "Wilson Fisk presents himself as a charitable business magnate while operating as New York's undisputed king of crime — the man from whom the city's villains rent their opportunities. In the 1994 series he's the series' structural antagonist: the employer of the Insidious Six, the owner of researchers who create monsters, the wall Spider-Man can never quite bring down because nothing illegal ever sticks to him. His empire's tendrils reach from street crime to interdimensional research (the Titanian Key, the Doomsday Device) — and his genuine love for his son, who despises him, and his wife grounds the coldest man in the cast.",
+    "proDescription": "Cast Kingpin as the villain your hero defeats scene after scene without ever defeating: he's the untouchable apex of crime, and his patience makes every victory against him feel temporary. He elevates street-level stories by providing an economy behind the chaos — a reason the monsters keep coming. His physical strength is a surprise card for finales.",
+    "storyHooks": [
+      "Fisk announces retirement and a philanthropic foundation — and every criminal in New York panics about the succession.",
+      "A prosecutor finally builds a case that might stick, and Fisk offers her a judgeship.",
+      "Spider-Man and Kingpin sign an actual, literal truce — over a threat only they can stop together."
+    ]
+  },
+  "black-cat-felicia-hardy": {
+    "alignment": "antihero", "roleType": "The Crossover Temptation — Cat Burglar with a Hero's Heart (Mostly)",
+    "personality": "Sultry, sardonic, and adrenaline-addicted — a socialite who found her true self in a mask and a life of beautiful crime.",
+    "powers": ["Acrobatic mastery", "Grappling hook and claw gauntlets", "Luck-based probability field (latently)", "Stealth and thievery", "Chemistry knowledge (from her father's legacy)"],
+    "backstory": "Felicia Hardy was Manhattan society royalty — bored, brilliant, and hiding her father's secret: he was the Cat, the world's greatest jewel thief. When crime boss Wilson Fisk held her father's past over her, Felicia became the Black Cat to steal her way free — and discovered she loved the life. Across the 1994 series she and Spider-Man share a charged, complicated partnership: she flirts, he lectures, both save each other repeatedly. Her arc takes her through the Super Soldier program (a strength upgrade she keeps), her father's true legacy, and a romantic triangle with Peter that never resolves because neither will tell the other the whole truth.",
+    "proDescription": "Cast Black Cat as the dangerous ally: she's the wildcard who makes the hero's lines blur — thief with ethics, flirt with depth. Heist plots, seduction scenes, and reluctant team-ups are her habitat. Her father-legacy storyline gives you a mystery spine if you want one; her chemistry with a committed hero gives you delicious tension if you don't.",
+    "storyHooks": [
+      "Felicia is offered immunity to testify against Fisk — and protection she doesn't trust for a father she barely knows.",
+      "A copycat Black Cat starts hurting people, and Felicia must clear her name outside the law.",
+      "The Super Soldier program's other graduates surface — and they remember Felicia."
+    ]
+  },
+  "hobgoblin-jason-philips": {
+    "alignment": "villain", "roleType": "The Mercenary Nightmare — Goblin Tech for Hire",
+    "personality": "Grasping, gleeful, and utterly mercenary — a hired terror who'd frighten for the highest bidder and betray them for a better offer.",
+    "powers": ["Goblin glider and arsenal (stolen tech)", "Enhanced strength (later formula)", "Media manipulation (former reporter)", "Aerial combat mastery"],
+    "backstory": "The Hobgoblin began as a mystery: someone found Norman Osborn's abandoned Goblin tech and improved on it — orange hood, louder cackle, the same glider-and-bomb carnage with a hired gun's business model. In the 1994 series his identity ties to Jason Philips, a ruthless man in Fisk's orbit whose discovery of the Goblin cache turned him from crooked fixer to aerial terror. The Hobgoblin wars — double-crossing Kingpin, framing Osborn, hunting Spider-Man for bounty — make him the series' great chaos agent: no ideology, no tragedy, just a mercenary who loves the work.",
+    "proDescription": "Cast the Hobgoblin when you need a villain others hire — the disruptor in any alliance, the fight that breaks out mid-heist. His lack of loyalty makes him a perfect third party: heroes and villains both have reasons to hunt him. The visual (orange hood against night sky) is instantly readable menace.",
+    "storyHooks": [
+      "The Hobgoblin starts auctioning his services exclusively to villains who target other villains.",
+      "A journalist connects the Hobgoblin's gear to Osborn tech — and both men want the story dead.",
+      "Hobgoblin demands police protection as a witness — and a payday."
+    ]
+  },
+  "carnage-cletus-kasady": {
+    "alignment": "villain", "roleType": "The Pure Chaos — Serial Killer Symbiote",
+    "personality": "Giggling, gleeful annihilation — Kasady was a murderer before the alien, and the alien just removed the brakes.",
+    "powers": ["Symbiote powers (stronger than Venom)", "Blade and tendril morphing", "Total physical camouflage", "Kasady's feral unpredictability", "No moral code whatsoever"],
+    "backstory": "Cletus Kasady was a serial killer sharing a cell with Eddie Brock when the Venom symbiote's offspring — a more vicious child — bonded with him. Carnage was born: all of Venom's power with none of his codes, a red-and-black grin that kills for joy. In the 1994 series he's the escalation that horrifies even his 'father': Kasady's body count ambitions run from murder sprees to ('the day everyone in New York kills one person') — symbiote-assisted apocalypse. His team-ups (with Demogoblin, in the Beyonder's Secret Wars) are marriages of convenience that always end in betrayal, because Carnage has exactly one loyalty: the punchline.",
+    "proDescription": "Cast Carnage when your story needs a horror villain in a superhero world: he's the threat that unites enemies — Venom and Spider-Man have fought him together. Write him as pure id with a stand-up's timing; the comedy makes the carnage worse. Use sparingly; he's the knife in the drawer that should frighten the other knives.",
+    "storyHooks": [
+      "Kasady's symbiote produces another offspring — and this one bonds with someone trying to control it.",
+      "Carnage discovers religion — specifically, a doomsday cult eager to be his congregation.",
+      "A victim's family tracks Carnage's human contacts to find where the monster hides between murders."
+    ]
+  },
+  "lizard": {
+    "alignment": "villain", "roleType": "The Tragic Transformation — The Friend Beneath the Scales",
+    "personality": "Two minds in one body: Curt Connors' gentle conscience and the Lizard's cold reptilian hunger, each fighting for the same tail.",
+    "powers": ["Superhuman strength and regeneration", "Reptilian biology (scales, tail, claws)", "Wall-crawling", "Telepathic control of reptiles (in some storylines)", "Scientific genius (as Connors)"],
+    "backstory": "Dr. Curt Connors was a brilliant biologist and family man who lost his arm — and couldn't accept it. His reptilian regeneration serum regrew the limb and then some: it transformed him into the Lizard, a cold-blooded monster with a mind of its own and a growing hatred of mammals. In the 1994 series he's both victim and villain — Spider-Man's friend and ally in the lab (Connors helps analyze the symbiote, studies the mutate crisis) and a ravenous threat when the formula wins. Each cure is temporary; each transformation goes further. The Lizard is the DCAU-adjacent story of a good man whose body keeps voting against him.",
+    "proDescription": "Cast the Lizard for Jekyll-and-Hyde plotting with a scientific heart: Connors gives you a sympathetic ally, the Lizard gives you the monster, and the fight to cure him gives your hero a moral mission rather than a brawl. Perfect for stories about disability, transformation, and the people who love someone with a monster inside.",
+    "storyHooks": [
+      "Connors' serum enters the city's water supply at dilute strength — and the sewers grow crowded.",
+      "The Lizard's mind starts retaining memories from each transformation — and doesn't like what it learns about Curt.",
+      "A biotech company offers Connors full funding — no questions, no oversight."
+    ]
+  },
+  "aquaman-arthur-curry": {
+    "alignment": "hero", "roleType": "The Sea King — Sovereign of a Rival Nation",
+    "personality": "Regal, prideful, and thunderously direct — a king who considers surface-dwellers' squabbles beneath him, then saves them anyway.",
+    "powers": ["Superhuman strength (deep-sea adapted)", "Marine telepathy and command", "Trident mastery", "Aquatic supremacy", "Royal authority over Atlantis"],
+    "backstory": "Arthur Curry is the King of Atlantis — the hidden undersea superpower whose grievances with the surface are always one trident-throw from war. In the DCAU he's the League's most reluctant member: an absolute monarch in a democracy of heroes, prone to annexing the conversation. His episodes define him — the coup by his brother Orm that cost him his hand ('I'm no longer married to the sea — it's an abusive relationship'), his hard-line protection of the oceans from surface exploitation, his grudging respect for the teammates who earned it. Aquaman is what happens when a king must be a teammate.",
+    "proDescription": "Cast Aquaman for geopolitical stakes in your superhero story: every surface-vs-sea dispute is a war story with capes. His royal pride makes him the perfect difficult ally — the hero who disagrees, loudly, and acts on his own judgment. The hand-loss and trident hook give you a warrior's visual shorthand and a survivor's edge.",
+    "storyHooks": [
+      "Atlantis discovers a surface corporation dumping experimental waste — and Arthur answers with an ultimatum.",
+      "A faction of Atlanteans demands Arthur take the surface throne he's never wanted.",
+      "The League asks Aquaman for a favor beneath the waves — and he names his price."
+    ]
+  },
+  "green-arrow-oliver-queen": {
+    "alignment": "hero", "roleType": "The Conscience with a Bow — Liberal Aristocrat, Arrow Absolutist",
+    "personality": "Flippant, principled, and allergic to authority — a billionaire socialist with a goatee, a bow, and zero patience for establishment heroes.",
+    "powers": ["Master archer (trick arrows)", "Peak human athleticism", "Martial arts", "Vast wealth and resources", "Loud moral compass"],
+    "backstory": "Oliver Queen was a careless playboy until being shipwrecked on a desert island forced him to master the bow to survive — and to think about the man he'd been. Returning home, he became Green Arrow: a vigilante for the little guy, an anti-establishment voice on the expanded Justice League roster. In the DCAU's Unlimited era, Ollie is the team's conscience and its contrarian — the one who remembers that a Watchtower full of demigods can scare the people it protects. His arguments with the League's leadership are as important as his arrows; his trick-arrow quiver keeps even apocalyptic battles a little wry.",
+    "proDescription": "Cast Green Arrow when your story needs a hero who questions the heroes: he's the ethical debate in a quiver, perfect for team-stories about oversight and power. His everyman gadgets (a bow!) contrast nicely with god-tier teammates. Use him for stories about class, conscience, and the cost of being right too loudly.",
+    "storyHooks": [
+      "Green Arrow discovers the League has a file on him — and demands a meeting about it.",
+      "A street-level vigilante starts using Ollie's arrows and methods — and making mistakes.",
+      "Oliver runs a food bank that a supervillain's gentrification scheme needs demolished."
+    ]
+  },
+  "zatanna": {
+    "alignment": "hero", "roleType": "The Stage Magician — Real Magic, Great Legs, Better Timing",
+    "personality": "Showman's confidence with a sorcerer's depth — a woman who speaks spells backwards and forwards in the same breath.",
+    "powers": ["Backwards-speech spellcasting", "Stage illusion and sleight of hand", "True sorcery (her father Zatara's legacy)", "Escapology"],
+    "backstory": "Zatanna Zatara is the daughter of Giovanni Zatara, one of the world's greatest magicians — of both the stage and the arcane varieties. Following her father into the business, she became a headliner whose illusions are genuine: speak a sentence backwards, and reality rearranges itself to listen. In the DCAU she aids Batman (a family friend since his training days under Zatara), joins the Justice League Unlimited roster for magical threats, and walks comfortably between worlds — the Vegas dressing room and the dimension of Chaos Lord. Her charm is that she treats universe-altering power as a performance discipline: the show must go on, whatever the odds.",
+    "proDescription": "Cast Zatanna when your story needs magic with showmanship: her backwards spells give dialogue a signature music, and her stage background means she thinks in misdirection — perfect for heists and escapes. She bridges the Bat-world and the League's supernatural side, making her the ideal connector character.",
+    "storyHooks": [
+      "Zatanna's act starts doing tricks she didn't script — real magic with its own ideas.",
+      "A rival magician steals one of Zatara's old spellbooks and can't put it down — literally.",
+      "A dimension-hopping threat books itself into her theater for one night only."
+    ]
+  }
+}
