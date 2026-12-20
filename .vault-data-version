@@ -1,36 +1,24 @@
 {
- "at": "2026-12-13T03:49:56Z",
+ "at": "2026-12-20T05:21:03Z",
  "source": "tmpfiles.org file page (signed /dl link rotates; workflow re-extracts it at download time)",
  "parts": [
   {
-   "url": "https://tmpfiles.org/wHAqDjmMYAvw/part01.tar.gz",
-   "sha256": "4c72ea94d0d00b814904a3a28df53935b805718e924e56088340fe981e224643",
-   "bytes": 52652269,
-   "count": 1807
+   "url": "https://tmpfiles.org/w6AHsQFUW7Hr/part01.tar.gz",
+   "sha256": "a5dfd84a9468edce8f5de849085b94e20e424671ad90be9236ac80e3307a5176",
+   "bytes": 52705924,
+   "count": 1822
   },
   {
-   "url": "https://tmpfiles.org/wxAiD6meY551/part02.tar.gz",
-   "sha256": "44d976fc4f52d3d175a608dbd87ef3dafea9ed81c6d730f89c0d46ef72028155",
-   "bytes": 65288691,
-   "count": 1643
+   "url": "https://tmpfiles.org/w6AVs7FBW9U7/part02.tar.gz",
+   "sha256": "10e50d7efde56e1700a30fb1700bc5fb37ce84f03aa7e9017ac1df2e25f126a4",
+   "bytes": 37613753,
+   "count": 1126
   },
   {
-   "url": "https://tmpfiles.org/wRAoDpmaY7W1/part03.tar.gz",
-   "sha256": "449011f4a2a43e7b934b21f86a054c8b1e447fa51f7d50b281ca58d2a32872b7",
-   "bytes": 69225497,
-   "count": 1293
-  },
-  {
-   "url": "https://tmpfiles.org/wDADDWm9YQOq/part04.tar.gz",
-   "sha256": "ed6a764c5c2801ff7f3cbbd51da966839a41021c52e0c4531d871ed32efc2537",
-   "bytes": 67623361",
-   "count": 1830
-  },
-  {
-   "url": "https://tmpfiles.org/wuA4DwmPYPsi/part05.tar.gz",
-   "sha256": "a425869598ab3cc283e41cbae0290d8895d493c0b10ad99daf95fbdaf88c6c69",
-   "bytes": 34677394",
-   "count": 1017
+   "url": "https://tmpfiles.org/wCA7skFOWyMq/part03.tar.gz",
+   "sha256": "cfb6315e9516e91a40aa785f106edfcc4bd4a59edc6d5ea8e61debf55a31d412",
+   "bytes": 24305754,
+   "count": 1635
   }
  ]
 }
