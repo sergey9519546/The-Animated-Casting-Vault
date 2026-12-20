@@ -121,49 +121,24 @@
   }
 }
 
-/* ===== Casting Vault custom styles ===== */
+/* ---- vault utilities (components rely on these) ---- */
 
-/* thin elegant scrollbars for long lists */
+/* thin styled scroll areas for suggestion lists, facet menus and rosters */
 .scrollbar-thin {
   scrollbar-width: thin;
-  scrollbar-color: rgba(161, 161, 170, 0.25) transparent;
+  scrollbar-color: #3f3f46 transparent;
 }
 .scrollbar-thin::-webkit-scrollbar {
-  height: 6px;
   width: 6px;
+  height: 6px;
 }
 .scrollbar-thin::-webkit-scrollbar-track {
   background: transparent;
 }
 .scrollbar-thin::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.25);
-  border-radius: 999px;
+  background: #3f3f46;
+  border-radius: 9999px;
 }
 .scrollbar-thin::-webkit-scrollbar-thumb:hover {
-  background: rgba(245, 158, 11, 0.45);
-}
-
-/* dialog/sheet scrollbars */
-[data-radix-dialog-content]::-webkit-scrollbar,
-[data-vaul-drawer]::-webkit-scrollbar {
-  width: 6px;
-}
-[data-radix-dialog-content]::-webkit-scrollbar-thumb,
-[data-vaul-drawer]::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.25);
-  border-radius: 999px;
-}
-
-/* search input: hide the ugly clear button in webkit */
-input[type="search"]::-webkit-search-cancel-button {
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-/* Next.js dev-tools badge ("N" button, bottom-left): the floating dev
-   indicator renders inside a <nextjs-portal> shadow root. devIndicators:
-   false in next.config does not retire it in Next 16, so it is hidden here —
-   the preview shows the product, not the framework. */
-nextjs-portal {
-  display: none !important;
+  background: #52525b;
 }

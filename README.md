@@ -35,9 +35,10 @@ Prisma: `bun run db:push` regenerates the schema against SQLite.
 Character narratives, voice casts, episode data and trope annotations were researched from public sources (episode recaps, voice-actor databases, trope dictionaries) over multiple pipeline passes.
 
 - Personality and professional casting descriptions are LLM-written per character, dual-written to the DB and `scraper/data/backstories.json`, and reconciled (0 drift at time of writing; a background worker finishes the last batch of background characters as quota allows).
-- `wikiUrl` coverage is ~68% and non-empty tropes ~67%: the primary wiki source sits behind a Cloudflare wall that blocked further research.
+- `wikiUrl` coverage is ~32% and non-empty tropes ~34% (2026-12-12): the primary wiki source (fandom) and TV Tropes both sit behind a Cloudflare wall that blocked further crawling. Mitigations shipped: `scraper/wikiurl-fill.py` links characters to Wikipedia articles through its open API (conservative title match), and `scraper/tropes-gap.py --offline` re-parses the 49 cached in-universe TV Tropes pages to recover researched trope lists that the first crawl never linked.
 - 12 generic henchman groups share one short shared personality line (background goons; accepted compromise).
-- Not in this repo (size limits of the push transport): portrait images (~230 MB), the SQLite DB binary, and the large source JSONs (`scraper/data/backstories.json` 2.5 MB, episodes, btva-match). The DB is integrity-checked and backed up on a schedule via `scripts/db-backup.py`.
+- Everything else ships in this repo: the large source JSONs (backstories, episodes, tropes, voice casts, narratives, fan ledgers), all 1,614 portraits, and the referenced gallery art travel as gzip+base64 shards under `data-shards/`, `avatar-shards/` and `gallery-shards/`, each SHA-256-manifested. See `RESTORE.md` for the one-command reassembly (`python3 tools/reassemble-data.py`). The SQLite DB binary also ships: `data-shards/custom.db.*.b64` is a consistent sqlite3-backup snapshot (gzip+base64, SHA-256 in `data-shards/manifest.json`). It is still derived — it rebuilds from the JSONs via the boot hook — and the sandbox holds scheduled integrity-checked backups (`scripts/db-backup.py`).
+- Not in this repo: 22 portrait originals (1–6 MB studio scans; pushed as optimized ~350 KB re-encodes), the raw IMDb reference dumps (64 MB, already distilled into `episodes-final.json`), and ~3,100 unreferenced gallery files left over from the retired wiki-images crawl.
 
 ## License / ownership
 

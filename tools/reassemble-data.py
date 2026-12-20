@@ -87,14 +87,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--data', action='store_true', help='only data shards')
     ap.add_argument('--avatars', action='store_true', help='only avatar shards')
+    ap.add_argument('--gallery', action='store_true', help='only gallery shards')
     args = ap.parse_args()
-    only = args.data or args.avatars
+    only = args.data or args.avatars or args.gallery
     total_ok = total_bad = total_missing = 0
     jobs = []
     if not only or args.data:
         jobs.append(os.path.join(ROOT, 'data-shards', 'manifest.json'))
     if not only or args.avatars:
         jobs.append(os.path.join(ROOT, 'avatar-shards', 'manifest.json'))
+    if not only or args.gallery:
+        jobs.append(os.path.join(ROOT, 'gallery-shards', 'manifest.json'))
     for m in jobs:
         if not os.path.exists(m):
             print(f'(no manifest at {os.path.relpath(m, ROOT)} — skipping)')

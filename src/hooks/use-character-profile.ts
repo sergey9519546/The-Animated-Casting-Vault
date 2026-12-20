@@ -66,8 +66,8 @@ export interface CharacterProfile {
 }
 
 /** Session cache: a popup → page transition (or revisiting a character)
- * renders instantly without a refetch. Character data is static per
- * session, so entries never go stale in practice. */
+ *  renders instantly without a refetch. Character data is static per
+ *  session, so entries never go stale in practice. */
 const profileCache = new Map<string, CharacterProfile>();
 
 /**
@@ -78,8 +78,8 @@ const profileCache = new Map<string, CharacterProfile>();
  *  2. otherwise the grid summary as an instant shell while fetching,
  *  3. the full payload when it lands (sections pop in over the shell).
  *
- * Used by both the short popup and the full character page, which is what
- * makes the popup → page transition feel like navigation, not a reload.
+ * Used by the full character page (the popup renders from the grid summary
+ * directly — only this hook pays the detail-fetch cost).
  */
 export function useCharacterProfile(slug: string | null) {
   const [profile, setProfile] = useState<CharacterProfile | null>(

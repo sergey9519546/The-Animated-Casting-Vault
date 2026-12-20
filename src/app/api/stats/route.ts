@@ -1,64 +1,54 @@
-import { NextResponse } from "next/server"
-import { promises as fs } from "fs"
-import path from "path"
-import { prisma } from "@/lib/db"
+import { NextRequest, NextResponse } from 'next/server';
+import { ensureCache } from '@/lib/character-cache';
+import { db } from '@/lib/db';
 
-export const dynamic = "force-dynamic"
+export const dynamic = 'force-dynamic';
 
-type Manifest = {
-  files?: Array<{ parts?: string[] }>
-}
-
-async function readShardManifest() {
+export async function GET(_req: NextRequest) {
   try {
-    const raw = await fs.readFile(
-      path.join(process.cwd(), "data-shards", "manifest.json"),
-      "utf8",
-    )
-    const manifest = JSON.parse(raw) as Manifest
-    const files = manifest.files ?? []
-    return {
-      targets: files.length,
-      shards: files.reduce((n, f) => n + (f.parts?.length ?? 0), 0),
-    }
-  } catch {
-    return { targets: 0, shards: 0 }
-  }
-}
+  const all = await ensureCache();
+  const showMap: Record<string, string> = {};
+  for (const c of all) for (const s of c.shows) showMap[s.show] = s.showName;
 
-export async function GET() {
-  try {
-    const [characters, withImage, episodes, tropes, projects, latest, pending] =
-      await Promise.all([
-        prisma.character.count(),
-        prisma.character.count({ where: { hasImage: true } }),
-        prisma.episode.count(),
-        prisma.trope.count(),
-        prisma.project.count(),
-        prisma.character.findFirst({
-          orderBy: { updatedAt: "desc" },
-          select: { updatedAt: true },
-        }),
-        readShardManifest(),
-      ])
-    return NextResponse.json({
-      characters,
-      withImage,
-      episodes,
-      tropes,
-      projects,
-      lastMutation: latest?.updatedAt ?? null,
-      recovery: {
-        // 29 payload targets / 219 gzip+base64 shards listed in
-        // data-shards/manifest.json, still awaiting reassembly from the
-        // stranded session; 1,573 portraits were slated for avatar-shards/.
-        dataTargets: pending.targets,
-        dataShards: pending.shards,
-        avatarShards: 1573,
-        appSourcePending: true,
-      },
-    })
-  } catch (error) {
-    return NextResponse.json({ error: String(error) }, { status: 500 })
+  const looks = all.reduce((a, c) => a + (c.gallery?.length || 0), 0);
+
+  const dbCount = await db.character.count();
+  // produced-episode count — the Stories archive size (same table /api/stories
+  // serves); one cheap indexed count per stats fetch. datedEpisodes powers
+  // the air-date chronology (the 2026-12 Wikipedia enrichment completed it:
+  // every episode now carries its original broadcast date)
+  const episodes = await db.episode.count();
+  const datedEpisodes = await db.episode.count({ where: { airDate: { not: null } } });
+
+  return NextResponse.json({
+    characters: all.length,
+    // casting classes: the unnamed background-extras pool ("Guard 1"…) kept
+    // as its own browsable class; feature films = wiki cast-sheet integration
+    extras: all.filter(c => (c.roleClass || 'named') === 'extra').length,
+    films: new Set(all.flatMap(c => c.shows).filter((s: any) => s.section === 'film').map((s: any) => s.show)).size,
+    dbCount,
+    episodes,
+    datedEpisodes,
+    withImages: all.filter(c => c.hasImage).length,
+    withBackstories: all.filter(c => c.backstory).length,
+    curated: all.filter(c => c.curated).length,
+    multiShow: all.filter(c => c.showCount > 1).length,
+    shows: Object.keys(showMap).length,
+    showList: Object.entries(showMap).map(([key, name]) => ({ key, name })),
+    looks,
+    withGalleries: all.filter(c => (c.gallery?.length || 0) > 0).length,
+    heroes: all.filter(c => c.alignment === 'hero').length,
+    villains: all.filter(c => c.alignment === 'villain').length,
+    antiheroes: all.filter(c => c.alignment === 'antihero').length,
+    fanScored: all.filter(c => (c.fanScore || 0) > 0).length,
+    fanFavorites: all.filter(c => (c.fanScore || 0) >= 78).length,
+    cultFavorites: all.filter(c => c.fanLabel === 'Cult Favorite').length,
+    withBibles: all.filter(c => c.narrative?.logline).length,
+  });
+  } catch (e) {
+    // never swallow the root cause again — post-recycle 503s here were
+    // undiagnosable for weeks because this catch was silent
+    console.error('stats route failed:', e);
+    return NextResponse.json({ error: 'stats unavailable' }, { status: 503 });
   }
 }
