@@ -28,11 +28,12 @@
 //      carried --accept-data-loss — and the boot's `bun run db:push` then
 //      WIPED the vault tables in place before any vault code could run. The
 //      template trio has unambiguous signatures: tiny schema, tiny homepage,
-//      the accept-data-loss marker. Recovery re-fetches the run-critical
-//      files from the GitHub mirror (raw.githubusercontent, converged and
-//      byte-verified), restores the DB from the newest db/backups snapshot
-//      only when the live DB actually lost the Character table, regenerates
-//      the Prisma client and restarts the dev server supervised.)
+//      the accept-data-loss marker. Recovery fetches recover-manifest.json from
+//      the GitHub mirror — the durable list of every clobberable/cleanable path
+//      (template overlay set + files absent from the archive git) — raw-restores
+//      each file, restores the DB from the newest db/backups snapshot only when
+//      the live DB actually lost the Character table, regenerates the Prisma
+//      client and restarts the dev server supervised.)
 //
 // Pure infra: shell-outs to the existing canonical commands only.
 
@@ -47,17 +48,12 @@ const MAX_RECOVERY_ATTEMPTS = 5;
 const RECOVERY_RETRY_AFTER_MS = 30 * 60_000; // attempts-cap cools down after this
 const RAW_BASE =
   "https://raw.githubusercontent.com/sergey9519546/The-Animated-Casting-Vault/main";
-
-// the run-critical template-clobber set (fetched from the mirror on recovery)
-const RECOVER_FILES = [
-  "package.json",
-  "prisma/schema.prisma",
-  "src/app/page.tsx",
-  "src/app/layout.tsx",
-  "next.config.ts",
-  "tailwind.config.ts",
-  "tsconfig.json",
-];
+const MANIFEST_URL =
+  `${RAW_BASE}/mini-services/watchdog-service/recover-manifest.json`;
+// raw REST paths need URL-encoding for curl (curl globs [..] in URLs)
+function rawUrl(path: string): string {
+  return `${RAW_BASE}/${path.replace(/\[/g, "%5B").replace(/\]/g, "%5D").replace(/ /g, "%20")}`;
+}
 
 let portFailures = 0;
 let clobberStreak = 0;
@@ -148,16 +144,30 @@ function recoverFromRecycle(why: string[]): void {
   // 1) stop whatever dev server is running (it is serving template code)
   stopDevserver();
 
-  // 2) restore the run-critical files from the GitHub mirror
-  let restored = 0;
-  for (const f of RECOVER_FILES) {
-    if (sh(`curl -fsSL --max-time 60 ${RAW_BASE}/${f} -o ${f} && echo ok`) === "ok") restored += 1;
-    else log(`WARNING: raw fetch failed for ${f}`);
+  // 2) fetch the recovery manifest (the durable list of every clobberable or
+  //    cleanable path) and raw-restore each file
+  if (sh(`curl -fsSL --max-time 60 ${MANIFEST_URL} -o /tmp/vault-recover-manifest.json && echo ok`) !== "ok") {
+    log("recovery aborted: manifest fetch failed (origin unreachable?) — will retry on a later pass");
+    return;
   }
-  if (restored < RECOVER_FILES.length) {
+  const paths = sh("jq -r '.paths[]' /tmp/vault-recover-manifest.json")
+    .split("\n")
+    .filter(Boolean);
+  if (paths.length < 50) {
+    log(`recovery aborted: manifest looks wrong (${paths.length} paths) — will retry on a later pass`);
+    return;
+  }
+  let restored = 0;
+  const failed: string[] = [];
+  for (const f of paths) {
+    if (sh(`curl -fsSL --max-time 60 ${rawUrl(f)} -o '${f}' && echo ok`) === "ok") restored += 1;
+    else failed.push(f);
+  }
+  log(`manifest restore: ${restored}/${paths.length} files`);
+  if (failed.length > 0) {
     log(
-      `recovery aborted: only ${restored}/${RECOVER_FILES.length} files restored ` +
-        `(origin unreachable?) — will retry on a later pass`
+      `recovery incomplete: ${failed.length} file(s) failed ` +
+        `(${failed.slice(0, 5).join(", ")}${failed.length > 5 ? "…" : ""}) — will retry on a later pass`
     );
     return;
   }
