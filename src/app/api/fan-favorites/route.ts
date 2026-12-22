@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
-import { ensureTropeCache } from '@/lib/trope-cache';
 import { storiesGeneration } from '@/lib/stories-cache';
 import type { FanRow } from '@/lib/types';
 
@@ -241,8 +240,14 @@ export async function GET(req: NextRequest) {
     return new NextResponse(fanBoardCache, { headers: { 'content-type': 'application/json' } });
   }
   const buildGen = storiesGeneration();
-  const [all, tropes] = await Promise.all([ensureCache(), ensureTropeCache()]);
-  const tropeKeyByTitle = new Map(tropes.map(t => [t.title, t]));
+  // trope dictionary rows for the analysis pass — read straight from the
+  // table (key/title/hasDesc); the trope-cache lib is a single-title lookup
+  // memo by design, so the bulk read stays local to this route
+  const [all, tropeRows] = await Promise.all([
+    ensureCache(),
+    db.trope.findMany({ select: { key: true, title: true, hasDesc: true } }),
+  ]);
+  const tropeKeyByTitle = new Map(tropeRows.map(t => [t.title, t] as const));
 
   const byScore = rankedOf(all);
   const rankOf = rankMapOf(byScore);
@@ -368,7 +373,7 @@ export async function GET(req: NextRequest) {
   }
   for (const c of baseline) {
     const seen = new Set<string>(c.tropes || []);
-    for (const t of seen) allCounts.set(t, (allCounts.get(t) || 0) + 1);
+    for (const t of seen) topCounts.set(t, (topCounts.get(t) || 0) + 1);
   }
   const tropeStats = [...topCounts.entries()]
     .filter(([, n]) => n >= 4)
