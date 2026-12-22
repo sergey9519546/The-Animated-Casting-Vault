@@ -379,8 +379,8 @@
   },
   {
    "target": "bun.lock",
-   "sha256": "0c07c96bc51ade4a5c385e5b59e21e37530d24a389f927194606f8166aa7559d",
-   "size": 328127,
+   "sha256": "278a4e53dda6243d1c1f9f0afb0a89c7cf1fb71e0c3963543461c3dca585c1fc",
+   "size": 341883,
    "parts": [
     "data-shards/bun.lock.000.b64"
    ],
@@ -388,7 +388,7 @@
   },
   {
    "target": "db/custom.db",
-   "sha256": "bc41b68abf0d42c54ccded99562ce7fb0b6cad02acf8ac6e156e1d438186c415",
+   "sha256": "ea3803f6b5b6228e8190fe18b7372f0c1be0a71095a62ed9033c8cd6fbc400aa",
    "size": 42352640,
    "parts": [
     "data-shards/custom.db.000.b64",

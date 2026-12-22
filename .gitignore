@@ -78,3 +78,11 @@ prisma/custom.db
 .env.*
 *.bak
 *.bak-*
+
+# vault-sync vehicle artifacts and sandbox platform files (stay local-only)
+/.vault-sync/
+/.zscripts/
+/Caddyfile
+/.steward-acceptance.json
+/.wikiurl-sync-done
+/.g-*

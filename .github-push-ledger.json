@@ -1,11 +1,171 @@
 {
  "repo": "sergey9519546/The-Animated-Casting-Vault",
  "branch": "main",
- "updatedAt": "2026-12-20T10:13:20Z",
+ "updatedAt": "2026-12-22T23:17:57Z",
  "pending": [
+  "data-shards/backstories.json.000.b64",
+  "data-shards/backstories.json.001.b64",
+  "data-shards/backstories.json.002.b64",
+  "data-shards/backstories.json.003.b64",
+  "data-shards/backstories.json.004.b64",
+  "data-shards/bun.lock.000.b64",
+  "data-shards/custom.db.000.b64",
+  "data-shards/custom.db.001.b64",
+  "data-shards/custom.db.002.b64",
+  "data-shards/custom.db.003.b64",
+  "data-shards/custom.db.004.b64",
+  "data-shards/custom.db.005.b64",
+  "data-shards/custom.db.006.b64",
+  "data-shards/custom.db.007.b64",
+  "data-shards/custom.db.008.b64",
+  "data-shards/custom.db.009.b64",
+  "data-shards/custom.db.010.b64",
+  "data-shards/custom.db.011.b64",
+  "data-shards/custom.db.012.b64",
+  "data-shards/custom.db.013.b64",
+  "data-shards/custom.db.014.b64",
+  "data-shards/custom.db.015.b64",
+  "data-shards/custom.db.016.b64",
+  "data-shards/custom.db.017.b64",
+  "data-shards/custom.db.018.b64",
+  "data-shards/custom.db.019.b64",
+  "data-shards/custom.db.020.b64",
+  "data-shards/custom.db.021.b64",
+  "data-shards/custom.db.022.b64",
+  "data-shards/custom.db.023.b64",
+  "data-shards/custom.db.024.b64",
+  "data-shards/custom.db.025.b64",
+  "data-shards/custom.db.026.b64",
+  "data-shards/custom.db.027.b64",
+  "data-shards/custom.db.028.b64",
+  "data-shards/custom.db.029.b64",
+  "data-shards/custom.db.030.b64",
+  "data-shards/custom.db.031.b64",
+  "data-shards/custom.db.032.b64",
+  "data-shards/custom.db.033.b64",
+  "data-shards/custom.db.034.b64",
+  "data-shards/custom.db.035.b64",
+  "data-shards/custom.db.036.b64",
+  "data-shards/custom.db.037.b64",
+  "data-shards/custom.db.038.b64",
+  "data-shards/custom.db.039.b64",
+  "data-shards/custom.db.040.b64",
+  "data-shards/custom.db.041.b64",
+  "data-shards/custom.db.042.b64",
+  "data-shards/custom.db.043.b64",
+  "data-shards/custom.db.044.b64",
+  "data-shards/custom.db.045.b64",
+  "data-shards/custom.db.046.b64",
+  "data-shards/custom.db.047.b64",
+  "data-shards/custom.db.048.b64",
+  "data-shards/custom.db.049.b64",
+  "data-shards/custom.db.050.b64",
+  "data-shards/custom.db.051.b64",
+  "data-shards/custom.db.052.b64",
+  "data-shards/custom.db.053.b64",
+  "data-shards/custom.db.054.b64",
+  "data-shards/custom.db.055.b64",
+  "data-shards/custom.db.056.b64",
+  "data-shards/custom.db.057.b64",
+  "data-shards/custom.db.058.b64",
+  "data-shards/custom.db.059.b64",
+  "data-shards/custom.db.060.b64",
+  "data-shards/custom.db.061.b64",
+  "data-shards/custom.db.062.b64",
+  "data-shards/custom.db.063.b64",
+  "data-shards/custom.db.064.b64",
+  "data-shards/custom.db.065.b64",
+  "data-shards/custom.db.066.b64",
+  "data-shards/custom.db.067.b64",
+  "data-shards/custom.db.068.b64",
+  "data-shards/custom.db.069.b64",
+  "data-shards/custom.db.070.b64",
+  "data-shards/custom.db.071.b64",
+  "data-shards/custom.db.072.b64",
+  "data-shards/custom.db.073.b64",
+  "data-shards/custom.db.074.b64",
+  "data-shards/custom.db.075.b64",
+  "data-shards/custom.db.076.b64",
+  "data-shards/custom.db.077.b64",
+  "data-shards/custom.db.078.b64",
+  "data-shards/custom.db.079.b64",
+  "data-shards/custom.db.080.b64",
+  "data-shards/custom.db.081.b64",
+  "data-shards/custom.db.082.b64",
+  "data-shards/custom.db.083.b64",
+  "data-shards/narr2-work.tar.gz.000.b64",
+  "data-shards/narr2-work.tar.gz.001.b64",
+  "data-shards/narr2-work.tar.gz.002.b64",
+  "data-shards/narr2-work.tar.gz.003.b64",
+  "data-shards/narr2-work.tar.gz.004.b64",
+  "data-shards/narr2-work.tar.gz.005.b64",
+  "data-shards/narr2-work.tar.gz.006.b64",
+  "data-shards/narr2-work.tar.gz.007.b64",
+  "data-shards/narr2-work.tar.gz.008.b64",
+  "data-shards/narr2-work.tar.gz.009.b64",
+  "data-shards/narr2-work.tar.gz.010.b64",
+  "data-shards/narr2-work.tar.gz.011.b64",
+  "data-shards/narr2-work.tar.gz.012.b64",
+  "data-shards/narr2-work.tar.gz.013.b64",
+  "data-shards/narr2-work.tar.gz.014.b64",
+  "data-shards/narr2-work.tar.gz.015.b64",
+  "data-shards/narr2-work.tar.gz.016.b64",
+  "data-shards/narr2-work.tar.gz.017.b64",
+  "data-shards/narr2-work.tar.gz.018.b64",
+  "data-shards/narr2-work.tar.gz.019.b64",
+  "data-shards/narr2-work.tar.gz.020.b64",
+  "data-shards/narr2-work.tar.gz.021.b64",
+  "data-shards/narr2-work.tar.gz.022.b64",
+  "data-shards/narr2-work.tar.gz.023.b64",
+  "data-shards/narr2-work.tar.gz.024.b64",
+  "data-shards/narr2-work.tar.gz.025.b64",
+  "data-shards/narr2-work.tar.gz.026.b64",
+  "data-shards/narr2-work.tar.gz.027.b64",
+  "data-shards/narr2-work.tar.gz.028.b64",
+  "data-shards/narr2-work.tar.gz.029.b64",
+  "data-shards/narr2-work.tar.gz.030.b64",
+  "data-shards/narr2-work.tar.gz.031.b64",
+  "data-shards/narr2-work.tar.gz.032.b64",
+  "data-shards/narr2-work.tar.gz.033.b64",
+  "data-shards/narr2-work.tar.gz.034.b64",
+  "data-shards/narr2-work.tar.gz.035.b64",
+  "data-shards/narr2-work.tar.gz.036.b64",
+  "data-shards/narr2-work.tar.gz.037.b64",
+  "data-shards/narr2-work.tar.gz.038.b64",
+  "data-shards/narr2-work.tar.gz.039.b64",
+  "data-shards/narr2-work.tar.gz.040.b64",
+  "data-shards/narr2-work.tar.gz.041.b64",
+  "data-shards/narr2-work.tar.gz.042.b64",
+  "data-shards/narr2-work.tar.gz.043.b64",
+  "data-shards/narr2-work.tar.gz.044.b64",
+  "data-shards/narr2-work.tar.gz.045.b64",
+  "data-shards/narr2-work.tar.gz.046.b64",
+  "data-shards/narr2-work.tar.gz.047.b64",
+  "data-shards/narr2-work.tar.gz.048.b64",
+  "data-shards/narr2-work.tar.gz.049.b64",
+  "data-shards/narr2-work.tar.gz.050.b64",
+  "data-shards/narr2-work.tar.gz.051.b64",
+  "data-shards/narr2-work.tar.gz.052.b64",
+  "data-shards/narr2-work.tar.gz.053.b64",
+  "data-shards/narr2-work.tar.gz.054.b64",
+  "data-shards/narr2-work.tar.gz.055.b64",
+  "data-shards/narr2-work.tar.gz.056.b64",
+  "data-shards/narr2-work.tar.gz.057.b64",
+  "data-shards/narr2-work.tar.gz.058.b64",
+  "data-shards/narr2-work.tar.gz.059.b64",
+  "data-shards/narr2-work.tar.gz.060.b64",
+  "data-shards/narr2-work.tar.gz.061.b64",
+  "data-shards/narr2-work.tar.gz.062.b64",
+  "data-shards/narr2-work.tar.gz.063.b64",
+  "data-shards/narr2-work.tar.gz.064.b64",
+  "README.md",
+  "RESTORE.md",
+  "data-shards/manifest.json",
   ".github-push-ledger.json",
-  ".github-push-queue.json",
-  ".shards-changed.json"
+  ".gitignore",
+  "RECOVERY.md",
+  "scripts/personality-fill.progress.json",
+  "public/characters/evil-star.jpg"
  ],
  "pushed": {
   ".gitignore": "2026-12-12T01:38:39Z",
@@ -4600,101 +4760,382 @@
   "src/lib/utils.ts": "2026-12-20T05:33:22Z",
   "src/store/library.ts": "2026-12-20T05:33:22Z",
   "tools/reassemble-data.py": "2026-12-20T05:33:22Z",
-  "tsconfig.json": "2026-12-20T05:33:22Z",
-  "docs/superpowers/specs/2026-11-05-character-library-design.md": "2026-12-20T10:13:11Z",
-  "scraper/audit-auto-apply.ts": "2026-12-20T10:13:11Z",
-  "scraper/audit-btas-apply.ts": "2026-12-20T10:13:11Z",
-  "scraper/audit-flag.ts": "2026-12-20T10:13:11Z",
-  "scraper/bl-download-exact.ts": "2026-12-20T10:13:11Z",
-  "scraper/bl-download-six.ts": "2026-12-20T10:13:11Z",
-  "scraper/bl-portraits.ts": "2026-12-20T10:13:11Z",
-  "scraper/browserless.ts": "2026-12-20T10:13:11Z",
-  "scraper/btva-download.ts": "2026-12-20T10:13:11Z",
-  "scraper/btva-faces.ts": "2026-12-20T10:13:11Z",
-  "scraper/btva-gallery.ts": "2026-12-20T10:13:11Z",
-  "scraper/btva-match.ts": "2026-12-20T10:13:11Z",
-  "scraper/btva-portraits.ts": "2026-12-20T10:13:11Z",
-  "scraper/build-show-bibles.py": "2026-12-20T10:13:11Z",
-  "scraper/charimages.py": "2026-12-20T10:13:11Z",
-  "scraper/data/curated-3.json": "2026-12-20T10:13:11Z",
-  "scraper/data/episodes/recap-index.json": "2026-12-20T10:13:11Z",
-  "scraper/data/episodes/want-map.json": "2026-12-20T10:13:11Z",
-  "scraper/episodes-build.ts": "2026-12-20T10:13:11Z",
-  "scraper/episodes-cast.py": "2026-12-20T10:13:11Z",
-  "scraper/episodes-parse.py": "2026-12-20T10:13:11Z",
-  "scraper/episodes-recap.py": "2026-12-20T10:13:11Z",
-  "scraper/episodes-template.ts": "2026-12-20T10:13:11Z",
-  "scraper/episodes-want-match.ts": "2026-12-20T10:13:11Z",
-  "scraper/extend-films-bibles.py": "2026-12-20T10:13:11Z",
-  "scraper/fan-articles-discover.py": "2026-12-20T10:13:11Z",
-  "scraper/fan-buzz-build.py": "2026-12-20T10:13:11Z",
-  "scraper/fan-score.py": "2026-12-20T10:13:11Z",
-  "scraper/fan-ymmv.py": "2026-12-20T10:13:11Z",
-  "scraper/fandom-images.ts": "2026-12-20T10:13:11Z",
-  "scraper/fetch.ts": "2026-12-20T10:13:11Z",
-  "scraper/fix-dupes.ts": "2026-12-20T10:13:11Z",
-  "scraper/fix-merged.ts": "2026-12-20T10:13:11Z",
-  "scraper/fix-wiki-backstories.py": "2026-12-20T10:13:11Z",
-  "scraper/gallery-download.ts": "2026-12-20T10:13:11Z",
-  "scraper/gallery-judge.ts": "2026-12-20T10:13:11Z",
-  "scraper/gen-missing-images.ts": "2026-12-20T10:13:11Z",
-  "scraper/grid-capture.sh": "2026-12-20T10:13:11Z",
-  "scraper/grid-png2jpg.ts": "2026-12-20T10:13:11Z",
-  "scraper/image-quality-fix.py": "2026-12-20T10:13:11Z",
-  "scraper/images.ts": "2026-12-20T10:13:11Z",
-  "scraper/imdb-episodes.py": "2026-12-20T10:13:11Z",
-  "scraper/integrate-btas-wiki.ts": "2026-12-20T10:13:11Z",
-  "scraper/integrate-dcau-wiki.ts": "2026-12-20T10:13:11Z",
-  "scraper/last-mile-portraits.ts": "2026-12-20T10:13:11Z",
-  "scraper/merge.ts": "2026-12-20T10:13:11Z",
-  "scraper/parse.ts": "2026-12-20T10:13:11Z",
-  "scraper/portrait-audit.ts": "2026-12-20T10:13:11Z",
-  "scraper/probe-bl.ts": "2026-12-20T10:13:11Z",
-  "scraper/purge-bad-images.py": "2026-12-20T10:13:11Z",
-  "scraper/purge-wiki-art.py": "2026-12-20T10:13:11Z",
-  "scraper/recheck-dropped.ts": "2026-12-20T10:13:11Z",
-  "scraper/resolve-six.ts": "2026-12-20T10:13:11Z",
-  "scraper/run-pipeline.sh": "2026-12-20T10:13:11Z",
-  "scraper/show-pipeline.cjs": "2026-12-20T10:13:11Z",
-  "scraper/showbibles.ts": "2026-12-20T10:13:11Z",
-  "scraper/showbibles2.ts": "2026-12-20T10:13:11Z",
-  "scraper/smoke-grid.sh": "2026-12-20T10:13:11Z",
-  "scraper/test-reader.ts": "2026-12-20T10:13:11Z",
-  "scraper/tropes-episode-full.py": "2026-12-20T10:13:11Z",
-  "scraper/tropes-fix-final.py": "2026-12-20T10:13:11Z",
-  "scraper/tropes-groups.py": "2026-12-20T10:13:11Z",
-  "scraper/tropes-universe-clean.py": "2026-12-20T10:13:11Z",
-  "scraper/tropes-wire-gaps.py": "2026-12-20T10:13:11Z",
-  "scraper/tropes.ts": "2026-12-20T10:13:11Z",
-  "scraper/tropes2.py": "2026-12-20T10:13:11Z",
-  "scraper/unslop-artifacts.py": "2026-12-20T10:13:11Z",
-  "scraper/unslop-data.py": "2026-12-20T10:13:11Z",
-  "scraper/wiki-char-images.ts": "2026-12-20T10:13:11Z",
-  "scraper/wiki-images.cjs": "2026-12-20T10:13:11Z",
-  "scraper/wiki-to-manifest.ts": "2026-12-20T10:13:11Z",
-  "scripts/analyze-unmatched.ts": "2026-12-20T10:13:11Z",
-  "scripts/apply_image_audit.py": "2026-12-20T10:13:11Z",
-  "scripts/apply_style_audit.py": "2026-12-20T10:13:11Z",
-  "scripts/audit_backstories.py": "2026-12-20T10:13:11Z",
-  "scripts/audit_data.py": "2026-12-20T10:13:11Z",
-  "scripts/audit_data2.py": "2026-12-20T10:13:11Z",
-  "scripts/audit_images.py": "2026-12-20T10:13:11Z",
-  "scripts/btva-match-v3-candidates.ts": "2026-12-20T10:13:11Z",
-  "scripts/contact_sheet.mjs": "2026-12-20T10:13:11Z",
-  "scripts/rebuild-images-manifest.ts": "2026-12-20T10:13:11Z",
-  "scripts/vlm_audit_images.ts": "2026-12-20T10:13:11Z",
-  "scripts/watchdog-progress.py": "2026-12-20T10:13:11Z",
-  "scripts/zoom_sheet.mjs": "2026-12-20T10:13:11Z",
-  "src/app/api/audit/route.ts": "2026-12-20T10:13:11Z",
-  "src/app/api/fan-favorites/route.ts": "2026-12-20T10:13:11Z",
-  "src/app/api/picks/route.ts": "2026-12-20T10:13:11Z",
-  "src/app/api/tropes/[key]/route.ts": "2026-12-20T10:13:11Z",
-  "src/components/library/constellation-force.ts": "2026-12-20T10:13:11Z",
-  "src/components/library/constellation-shared.ts": "2026-12-20T10:13:11Z",
-  "src/components/library/tonight-picks.tsx": "2026-12-20T10:13:11Z",
-  "src/lib/pipeline/autosync.ts": "2026-12-20T10:13:11Z"
+  "tsconfig.json": "2026-12-20T05:33:22Z"
  },
  "failed": {},
- "skipped": [],
+ "skipped": [
+  {
+   "path": "src/instrumentation.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/app/api/audit/route.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/app/api/fan-favorites/route.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/app/api/picks/route.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/app/api/tropes/[key]/route.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/lib/pipeline/autosync.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/components/library/constellation-force.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/components/library/constellation-shared.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "src/components/library/tonight-picks.tsx",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/analyze-unmatched.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/apply_image_audit.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/apply_style_audit.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/audit_backstories.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/audit_data.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/audit_data2.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/audit_images.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/btva-match-v3-candidates.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/contact_sheet.mjs",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/rebuild-images-manifest.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/vlm_audit_images.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/watchdog-progress.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scripts/zoom_sheet.mjs",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/audit-auto-apply.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/audit-btas-apply.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/audit-flag.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/bl-download-exact.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/bl-download-six.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/bl-portraits.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/browserless.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/btva-download.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/btva-faces.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/btva-gallery.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/btva-match.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/btva-portraits.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/build-show-bibles.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/charimages.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-build.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-cast.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-parse.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-recap.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-template.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/episodes-want-match.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/extend-films-bibles.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fan-articles-discover.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fan-buzz-build.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fan-score.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fan-ymmv.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fandom-images.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fetch.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fix-dupes.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fix-merged.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/fix-wiki-backstories.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/gallery-download.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/gallery-judge.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/gen-missing-images.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/grid-capture.sh",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/grid-png2jpg.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/image-quality-fix.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/images.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/imdb-episodes.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/integrate-btas-wiki.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/integrate-dcau-wiki.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/last-mile-portraits.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/merge.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/parse.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/portrait-audit.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/probe-bl.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/purge-bad-images.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/purge-wiki-art.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/recheck-dropped.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/resolve-six.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/run-pipeline.sh",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/show-pipeline.cjs",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/showbibles.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/showbibles2.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/smoke-grid.sh",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/test-reader.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes-episode-full.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes-fix-final.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes-groups.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes-universe-clean.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes-wire-gaps.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/tropes2.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/unslop-artifacts.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/unslop-data.py",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/wiki-char-images.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/wiki-images.cjs",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/wiki-to-manifest.ts",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "docs/superpowers/specs/2026-11-05-character-library-design.md",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/data/curated-3.json",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/data/episodes/recap-index.json",
+   "reason": "missing on disk"
+  },
+  {
+   "path": "scraper/data/episodes/want-map.json",
+   "reason": "missing on disk"
+  }
+ ],
  "protocol": "push_files one call per batch (<=15 files, <=250KB; oversized file alone); confirm after success; never hand-edit this file"
 }
