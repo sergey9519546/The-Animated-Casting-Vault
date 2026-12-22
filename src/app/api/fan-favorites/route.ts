@@ -373,7 +373,7 @@ export async function GET(req: NextRequest) {
   }
   for (const c of baseline) {
     const seen = new Set<string>(c.tropes || []);
-    for (const t of seen) topCounts.set(t, (topCounts.get(t) || 0) + 1);
+    for (const t of seen) allCounts.set(t, (allCounts.get(t) || 0) + 1);
   }
   const tropeStats = [...topCounts.entries()]
     .filter(([, n]) => n >= 4)
