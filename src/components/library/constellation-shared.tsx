@@ -6,9 +6,9 @@
 import type { ConstellationEdgeType, ConstellationEvidence } from '@/lib/constellation-types';
 
 /** Per-edge-type chrome: full label, tiny pathfinder tag, text color class
- * and the SVG stroke used by the graph canvas. Canon opposition flares
- * rose, shared screen time stays zinc, film co-cast glows amber, and
- * trope DNA (the loose bridge) burns violet. */
+ *  and the SVG stroke used by the graph canvas. Canon opposition flares
+ *  rose, shared screen time stays zinc, film co-cast glows amber, and
+ *  trope DNA (the loose bridge) burns violet. */
 export const EDGE_TYPE_META: Record<ConstellationEdgeType, {
   label: string;
   short: string;
@@ -22,7 +22,7 @@ export const EDGE_TYPE_META: Record<ConstellationEdgeType, {
 };
 
 /** Flatten one hop's evidence into a readable tooltip line. Episode
- * evidence carries {title, show} records; the rest are free-text strings. */
+ *  evidence carries {title, show} records; the rest are free-text strings. */
 export function formatEvidence(type: ConstellationEdgeType, evidence: ConstellationEvidence): string {
   if (!evidence) return 'shared canon';
   if (typeof evidence === 'string') return evidence;
