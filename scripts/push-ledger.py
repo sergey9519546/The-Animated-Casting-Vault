@@ -150,7 +150,7 @@ def _expire_claims(l):
     stale = [p for p, c in l.get("claimed", {}).items()
              if now - c.get("ts", 0) > c.get("ttl", 600)]
     for p in stale:
-        l["claimed"].pop(p, None)
+        l["claimed"].pop(p)
         if p not in l["pending"]:
             l["pending"].insert(0, p)
     return bool(stale)
