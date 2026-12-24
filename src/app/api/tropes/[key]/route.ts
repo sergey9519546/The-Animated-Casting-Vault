@@ -175,7 +175,7 @@ async function linkify(description: string, selfKey: string): Promise<TropeDescS
  * blended total ranks the companions.
  */
 function relatedTropes(target: string, carriers: CharacterRow[], episodes: Array<{ tropes: string[] }>): Map<string, { count: number; title: string }> {
-  const tally = new Map<string, { count: number; title: string }>;
+  const tally = new Map<string, { count: number; title: string }>();
   const vote = (titles: string[]) => {
     const seen = new Set<string>();
     for (const t of titles) {
