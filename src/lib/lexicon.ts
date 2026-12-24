@@ -87,7 +87,7 @@ const INTENTS: Array<{ keys: string[]; intent: Omit<Intent, 'tokens'> }> = [
 
 /** Read a premise: which intents fire, which concept tokens they add, and
  *  the human tone labels. Silently empty on a premise with no triggers. */
-export function readIntents(premise: string): Intent[] & { tokens: string[]; labels: string[] } {
+export function readIntents(premise: string): { intents: Intent[]; tokens: string[]; labels: string[] } {
   const text = premise.toLowerCase();
   const fired: Intent[] = [];
   const tokens: string[] = [];
@@ -99,5 +99,5 @@ export function readIntents(premise: string): Intent[] & { tokens: string[]; lab
       labels.push(intent.label);
     }
   }
-  return Object.assign(fired, { tokens, labels });
+  return { intents: fired, tokens, labels };
 }
