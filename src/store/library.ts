@@ -17,11 +17,30 @@ let charReqSeq = 0;
 let premiseReqSeq = 0;
 let statsReqSeq = 0;
 
-/** Persisted-cast write gate. With skipHydration, the store's initial
- *  cast=[] is what every early set() (the mount-time fetchCharacters, a
- *  Fast Refresh re-eval) would persist over the saved slate BEFORE the
- *  mount-effect rehydrate() lands — deterministic data loss on every
- *  reload. Writes are dropped until the first rehydrate completes. */
+/** One pinned episode in the marathon queue — the Stories browser's bookmark.
+ *  Slim by design: the marathon drawer renders title / show / season-episode /
+ *  rating and deep-links back into Stories via (show, id), so the full dossier
+ *  stays one openStoryEpisode away. rating is 0 when the archive carries no
+ *  IMDb number for the story (the drawer only renders the star for a positive
+ *  finite rating). Arrival order is the queue order. */
+export interface WatchEntry {
+  /** episode id ("{show}-s{season}e{episode}") */
+  id: string;
+  /** show key (SHOW_META) */
+  show: string;
+  season: number;
+  episode: number;
+  title: string;
+  /** IMDb 0-10; 0 = no rating on record */
+  rating: number;
+}
+
+/** Persisted-state write gate (cast + marathon queue). With skipHydration, the
+ *  store's initial cast=[] / watchlist=[] is what every early set() (the
+ *  mount-time fetchCharacters, a Fast Refresh re-eval) would persist over the
+ *  saved shelves BEFORE the mount-effect rehydrate() lands — deterministic
+ *  data loss on every reload. Writes are dropped until the first rehydrate
+ *  completes. */
 let castPersistReady = false;
 const castStorage = {
   getItem: (name: string): string | null => {
@@ -148,7 +167,7 @@ interface LibraryState {
   openBible: (showKey: string | null) => void;
   setView: (v: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'room' | 'ledger' | 'voices') => void;
   /** Constellation view seed — the character the ego graph centers on.
-   * Round-trips through ?star= (deep-linkable constellations). */
+   *  Round-trips through ?star= (deep-linkable constellations). */
   constellationStar: string;
   setConstellationStar: (slug: string) => void;
   // cast-a-story matcher (audit v4 O3)
@@ -220,7 +239,7 @@ interface LibraryState {
   tropeLoadedKey: string | null;
   /** false once an append page added nothing new (dedupe ate every row or the
    *  page came back empty) — stops the infinite-scroll observer from
-   *  re-triggering fetchTropes forever when usage-sorted pagination shifts */
+   * re-triggering fetchTropes forever when usage-sorted pagination shifts */
   tropeHasMore: boolean;
   setTropeQuery: (q: string) => void;
   setTropeSort: (s: TropeSort) => void;
@@ -228,6 +247,21 @@ interface LibraryState {
   setTropeHasDesc: (b: boolean) => void;
   setTropeCategory: (c: string) => void;
   fetchTropes: (opts?: { append?: boolean; silent?: boolean }) => Promise<void>;
+  // marathon queue (persisted) — episodes pinned from the Stories browser,
+  // ordered by add-time; the right-side marathon drawer (marathon-drawer.tsx)
+  // reads it. "Sort by rating" reorders the drawer's VIEW only — pins keep
+  // their arrival order here.
+  watchlist: WatchEntry[];
+  /** marathon drawer open when true */
+  watchOpen: boolean;
+  setWatchOpen: (open: boolean) => void;
+  /** pin an episode to the queue — a no-op when it is already pinned */
+  addToWatch: (entry: WatchEntry) => void;
+  /** the episode-card bookmark: pin when absent, unpin when present. Returns
+   *  the entry's pinned state after the call so a chip can toast the outcome. */
+  toggleWatch: (entry: WatchEntry) => boolean;
+  removeFromWatch: (id: string) => void;
+  clearWatch: () => void;
   // casting desk (persisted)
   cast: CastEntry[];
   // co-star suggestions (server-derived from cast)
@@ -262,8 +296,8 @@ interface LibraryState {
   addSlugsToCast: (slugs: string[]) => Promise<number>;
   /** adopt a shared cast (?cast= deep link). With an empty desk the slate is
    *  adopted wholesale; with a populated desk the shared members the reader
-   * is missing are offered as a one-click merge (the reader's own pins always
-   * win — a shared link never silently overwrites a live desk). */
+   *  is missing are offered as a one-click merge (the reader's own pins always
+   *  win — a shared link never silently overwrites a live desk). */
   hydrateCastFromUrl: (slugs: string[], append?: boolean) => Promise<void>;
   fetchCostars: () => Promise<void>;
   forgePremise: (genre?: string) => Promise<void>;
@@ -358,6 +392,8 @@ export const useLibrary = create<LibraryState>()(
       tropeHasDesc: false,
       tropeCategory: '',
       tropeCategories: [],
+      watchlist: [],
+      watchOpen: false,
       cast: [],
       costars: [],
       costarsLoading: false,
@@ -602,6 +638,28 @@ export const useLibrary = create<LibraryState>()(
       setCastingOpen: (open) => set({ castingOpen: open }),
       setFiltersOpen: (open) => set({ filtersOpen: open }),
 
+      setWatchOpen: (open) => set({ watchOpen: open }),
+      addToWatch: (entry) => {
+        // dedupe on the episode id — the same story pinned from two cards is
+        // still one night's episode
+        if (!entry?.id || get().watchlist.some(w => w.id === entry.id)) return;
+        set({ watchlist: [...get().watchlist, entry] });
+      },
+      toggleWatch: (entry) => {
+        const { watchlist } = get();
+        if (!entry?.id) return false;
+        if (watchlist.some(w => w.id === entry.id)) {
+          set({ watchlist: watchlist.filter(w => w.id !== entry.id) });
+          return false;
+        }
+        set({ watchlist: [...watchlist, entry] });
+        return true;
+      },
+      removeFromWatch: (id) => {
+        set({ watchlist: get().watchlist.filter(w => w.id !== id) });
+      },
+      clearWatch: () => set({ watchlist: [] }),
+
       addToCast: (c) => {
         const { cast } = get();
         if (cast.some(x => x.slug === c.slug)) return;
@@ -801,7 +859,7 @@ export const useLibrary = create<LibraryState>()(
     }),
     {
       name: 'casting-vault',
-      version: 2,
+      version: 3,
       // A persisted cast rehydrates synchronously BEFORE React hydrates the
       // SSR markup (cast=[] on the server) — every pin badge and the header
       // count would mismatch. Skip automatic hydration; library-app calls
@@ -810,16 +868,29 @@ export const useLibrary = create<LibraryState>()(
       // after (one intentional re-render, no hydration error).
       skipHydration: true,
       storage: createJSONStorage(() => castStorage),
-      // the persisted slate is the desk cast — named projects moved to the
-      // server-backed Development Room; v3 migrates old slates by stripping
-      // the abandoned local-projects payload
-      partialize: (s) => ({ cast: s.cast }) as any,
+      // the persisted shelves are the desk cast and the marathon queue —
+      // named projects moved to the server-backed Development Room (v2
+      // stripped the abandoned local-projects payload from old slates; v3
+      // adds the watchlist to the persisted shape)
+      partialize: (s) => ({ cast: s.cast, watchlist: s.watchlist }) as any,
       migrate: (persisted: any) => {
-        // malformed rows (no slug) are dropped rather than crashing the desk
+        // malformed rows (no slug / no episode id) are dropped rather than
+        // crashing the desk or the drawer; a pre-watchlist slate (v2) simply
+        // starts with an empty queue
         const cast = Array.isArray(persisted?.cast)
           ? persisted.cast.filter((c: any) => c && typeof c.slug === 'string')
           : [];
-        return { cast } as any;
+        const watchlist: WatchEntry[] = Array.isArray(persisted?.watchlist)
+          ? persisted.watchlist
+            .filter((w: any) => w && typeof w.id === 'string' && typeof w.show === 'string' && typeof w.title === 'string')
+            .map((w: any) => ({
+              id: w.id, show: w.show, title: w.title,
+              season: Number.isFinite(w.season) ? w.season : 0,
+              episode: Number.isFinite(w.episode) ? w.episode : 0,
+              rating: typeof w.rating === 'number' && Number.isFinite(w.rating) ? w.rating : 0,
+            }))
+          : [];
+        return { cast, watchlist } as any;
       },
       // rehydrate finished (mount effect or ?cast= flow) — open the write gate
       onRehydrateStorage: () => () => { castPersistReady = true; },
