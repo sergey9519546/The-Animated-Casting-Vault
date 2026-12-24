@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "private": true,
   "scripts": {
-    "dev": "bash -c 'bash scraper/boot-hook.sh; next dev -p 3000 2>&1 | tee -a dev.log; rc=${PIPESTATUS[0]}; if [ \"$rc\" -eq 0 ]; then exit 1; else exit $rc; fi'",
+    "dev": "bash -c 'export PATH=\"$PWD/node_modules/.bin:/home/z/node_modules/.bin:$PATH\"; bash scraper/boot-hook.sh; next dev -p 3000 2>&1 | tee -a dev.log; rc=${PIPESTATUS[0]}; if [ \"$rc\" -eq 0 ]; then exit 1; else exit $rc; fi'",
     "build": "next build && cp -r .next/static .next/standalone/.next/ && cp -r public .next/standalone/",
     "start": "NODE_ENV=production bun .next/standalone/server.js 2>&1 | tee server.log",
     "lint": "eslint .",

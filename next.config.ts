@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // distDir must stay INSIDE the project path: Turbopack (Next 16.1.3)
+  // hard-rejects "../.next-vault" with "Invalid distDirRoot … should not
+  // navigate out of the projectPath" and the dev server crash-loops. The old
+  // out-of-tree trick (sync-immune cache) is no longer available; a local
+  // .next just recompiles cold routes if the sandbox ever zaps it, which is
+  // slow but never fatal.
   /* config options here */
   typescript: {
     ignoreBuildErrors: true,
