@@ -34,7 +34,10 @@ export function formatEvidence(type: ConstellationEdgeType, evidence: Constellat
   return parts.join(' · ') + suffix;
 }
 
-/** "Batman / Bruce Wayne" → "Batman" — the vault's display-name convention. */
-export function shortenName(n?: string | null): string {
-  return String(n || '').split(' / ')[0];
+/** "Batman / Bruce Wayne" → "Batman" — the vault's display-name convention.
+ *  An optional max width truncates with an ellipsis for tight chips. */
+export function shortenName(n?: string | null, max?: number): string {
+  const first = String(n || '').split(' / ')[0];
+  if (!max || first.length <= max) return first;
+  return `${first.slice(0, Math.max(1, max - 1))}…`;
 }
