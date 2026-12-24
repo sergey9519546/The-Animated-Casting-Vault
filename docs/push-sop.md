@@ -12,14 +12,20 @@ issue).
    `cd /home/z/my-project && python3 scripts/push-ledger.py claim --ttl-min 10`
    — prints a JSON array of claimed paths (≤15 files, ≤250KB total; a single
    oversized file goes alone). Empty array = ledger drained, report DONE.
-   Claims expire back into pending after 10 minutes — if you crash, nothing
-   is lost. Claim exactly ONE batch at a time.
+   Claims expire back into pending after 10 minutes — if you crash, nothing is
+   lost. Claim exactly ONE batch at a time.
 2. Read each file COMPLETELY with the Read tool:
    `/home/z/my-project/<path>`. Files longer than 2000 lines need multiple
    Read calls (offset/limit) until every line is in hand. NEVER truncate,
    paraphrase, or "fix" content — byte-exact is mandatory (shard parts are
    SHA-256 verified on restore; one altered character corrupts the backup).
    Shard parts (`.b64`) are pure ASCII, wrapped at 1000 chars/line.
+   NEVER read file bytes through Bash (`cat`, `sed -n`, `head`, `grep`):
+   the Bash output pipeline silently strips `[m` and `[h` sequences
+   (e.g. `const [minVotes` displays as `const inVotes`, `grid-cols-[minmax(`
+   as `grid-cols-inmax(`) — the output LOOKS fine but the bytes you would
+   type into a push are corrupted. The Read tool is byte-trustworthy; Bash
+   output is not (verify any suspicion with `od -c`).
 3. Push the whole batch in ONE `push_files` call:
    `owner=sergey9519546`, `repo=The-Animated-Casting-Vault`,
    `branch=main`, `message="vault backup: batch (<n> files)"`.
