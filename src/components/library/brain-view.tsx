@@ -4,23 +4,27 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   BrainCircuit, Search, Loader2, Users, BookOpen, Tv, X, Crosshair,
   Minus, Plus, Route, ArrowRight, CornerDownLeft, Sparkles, Link2, Compass, Heart,
+  Maximize2, Sprout,
 } from 'lucide-react';
 import { useLibrary } from '@/store/library';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
 import type { BrainEdge, BrainEdgeKind, BrainNode, BrainNodeType } from '@/lib/brain';
+import { BrainSim, TYPE_COLORS, EDGE_META } from './brain-sim';
 import { FetchError } from './fetch-error';
 
 /**
  * The Brain — the vault's Obsidian: every character, trope and story as one
- * living knowledge graph. The canvas runs the same proven spring physics as
- * the Constellation (isotropic sky units, time-based integration, sleep when
- * quiet), with dots-and-labels bodies colored by type. Pick any node as the
- * center to grow its local graph (1 or 2 hops, type-filtered), trace the
- * shortest hop chain between any two nodes across the whole brain, and hop
- * into any node's real page — dossier, codex entry or story bible — without
- * ever leaving the app.
+ * living knowledge graph, drawn as a galaxy of faces (character portraits on
+ * the canvas) and Obsidian-style dots. The space is persistent — re-centering
+ * glides instead of scrambling — and any node can be grown in place so the
+ * map expands around what you're reading. Trace the strongest shortest chain
+ * between any two nodes, walk the graph with the keyboard, mute link kinds
+ * you don't care about, and open anything you discover without leaving.
+ *
+ * The shell owns state, panels and keyboard; the canvas engine (brain-sim)
+ * owns pixels, spring physics, pinching and portraits.
  */
 
 interface GraphPayload {
@@ -38,58 +42,17 @@ interface PathPayload {
   edges: BrainEdge[];
 }
 
-// ---- type + edge chrome ----------------------------------------------------
-
 const TYPE_META: Record<BrainNodeType, { label: string; color: string; icon: typeof Users }> = {
-  character: { label: 'Characters', color: '#f59e0b', icon: Users },
-  trope: { label: 'Tropes', color: '#8b5cf6', icon: BookOpen },
-  show: { label: 'Stories', color: '#34d399', icon: Tv },
+  character: { label: 'Characters', color: TYPE_COLORS.character, icon: Users },
+  trope: { label: 'Tropes', color: TYPE_COLORS.trope, icon: BookOpen },
+  show: { label: 'Stories', color: TYPE_COLORS.show, icon: Tv },
 };
 
-const EDGE_META: Record<BrainEdgeKind, { color: string; label: string }> = {
-  carries: { color: '#8b5cf6', label: 'carries' },
-  pairs: { color: 'rgba(139,92,246,0.35)', label: 'plays with' },
-  appears: { color: '#f59e0b', label: 'appears in' },
-  plays: { color: '#34d399', label: 'played in' },
-  bond: { color: '#fb7185', label: 'bond' },
-  duo: { color: '#f472b6', label: 'duo' },
-};
+const KIND_ORDER: BrainEdgeKind[] = ['carries', 'pairs', 'appears', 'plays', 'bond', 'duo'];
 
-const EDGE_REST: Record<BrainEdgeKind, number> = {
-  carries: 15, pairs: 19, appears: 13, plays: 13, bond: 17, duo: 14,
-};
-
-// ---- physics ---------------------------------------------------------------
-// sky units: x,y in 0-100 percent; y pre-multiplied by the canvas aspect k so
-// every distance reads the same in pixels whichever way it points.
-interface Pos { x: number; y: number }
-
-const REPEL_A = 260;        // pairwise repulsion /s²
-const SPRING_A = 0.85;      // edge rest-length pull /s²
-const CENTER_A = 0.4;       // radial pull toward (50, 50) /s²
-const FRICTION = 2.6;       // exponential velocity damping /s
-const V_MAX = 90;           // velocity clamp (sky units /s)
-const DT_MIN = 1 / 240;
-const DT_MAX = 1 / 40;
-const SLEEP_TICKS = 140;    // quiet ticks before the sim sleeps
-const ZOOM_MIN = 0.5;
-const ZOOM_MAX = 2.8;
-
-/** deterministic multi-ring initial layout — the center in the middle,
- *  everything else on concentric rings so the sim starts spread out */
-function seedLayout(ids: string[], center: string | null, k: number): Record<string, Pos> {
-  const pos: Record<string, Pos> = {};
-  const others = ids.filter(id => id !== center);
-  if (center) pos[center] = { x: 50, y: 50 / k };
-  others.forEach((id, i) => {
-    const ring = i < 18 ? 0 : i < 54 ? 1 : 2;
-    const r = 16 + ring * 13;
-    const per = ring === 0 ? 18 : ring === 1 ? 36 : others.length - 54;
-    const idx = ring === 0 ? i : ring === 1 ? i - 18 : i - 54;
-    const a = (idx / Math.max(1, per)) * Math.PI * 2 + ring * 0.4;
-    pos[id] = { x: 50 + Math.cos(a) * r, y: (50 + Math.sin(a) * r) / k };
-  });
-  return pos;
+function undirectedEdgeKey(e: BrainEdge): string {
+  const pair = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
+  return `${pair}|${e.kind}`;
 }
 
 export function BrainView() {
@@ -100,7 +63,8 @@ export function BrainView() {
   const openBible = useLibrary(s => s.openBible);
 
   // ---- data ---------------------------------------------------------------
-  const [graph, setGraph] = useState<GraphPayload | null>(null);
+  const [graph, setGraph] = useState<GraphPayload | null>(null); // the base payload
+  const [growth, setGrowth] = useState<Array<{ nodes: BrainNode[]; edges: BrainEdge[] }>>([]);
   const [loading, setLoading] = useState(false);
   const [failed, setFailed] = useState(false);
   const [retryToken, setRetryToken] = useState(0);
@@ -109,7 +73,10 @@ export function BrainView() {
   const [depth, setDepth] = useState<1 | 2>(1);
   const [types, setTypes] = useState<BrainNodeType[]>(['character', 'trope', 'show']);
   const [selected, setSelected] = useState<string | null>(null);
+  const [mutedKinds, setMutedKinds] = useState<Set<BrainEdgeKind>>(() => new Set());
   const [pathMode, setPathMode] = useState(false);
+  const [growBusy, setGrowBusy] = useState<string | null>(null);
+  const [growNote, setGrowNote] = useState<string | null>(null);
 
   const toggleType = (t: BrainNodeType) => {
     setTypes(prev => {
@@ -122,12 +89,110 @@ export function BrainView() {
     });
   };
 
+  const toggleMute = (k: BrainEdgeKind) => {
+    setMutedKinds(prev => {
+      const next = new Set(prev);
+      if (next.has(k)) next.delete(k); else next.add(k);
+      return next;
+    });
+  };
+
+  // ---- sim wiring ----------------------------------------------------------
+  const simRef = useRef<BrainSim | null>(null);
+  const displayRef = useRef<{ nodes: BrainNode[]; edges: BrainEdge[]; centerId: string | null }>({
+    nodes: [], edges: [], centerId: null,
+  });
+  const [hoverLabel, setHoverLabel] = useState<string | null>(null);
+  const recenterRef = useRef<(id: string) => void>(() => {});
+
+  const attachCanvas = useCallback((el: HTMLCanvasElement | null) => {
+    if (simRef.current) { simRef.current.destroy(); simRef.current = null; }
+    if (!el) return;
+    simRef.current = new BrainSim(el, {
+      onHover: label => setHoverLabel(label),
+      onSelect: id => setSelected(prev => (id ? (prev === id ? null : id) : null)),
+      onRecenter: id => recenterRef.current(id),
+    });
+    const d = displayRef.current;
+    if (d.nodes.length > 0) simRef.current.setGraph(d.nodes, d.edges, d.centerId, { fit: true });
+  }, []);
+
+  // the payload the DOM panels read: the traced path while it exists,
+  // otherwise the base graph merged with every in-place growth
+  const mergedGraph = useMemo(() => {
+    if (!graph) return { nodes: [] as BrainNode[], edges: [] as BrainEdge[] };
+    const byId = new Map(graph.nodes.map(n => [n.id, n]));
+    const edges = [...graph.edges];
+    const seen = new Set(graph.edges.map(undirectedEdgeKey));
+    for (const g of growth) {
+      for (const n of g.nodes) if (!byId.has(n.id)) byId.set(n.id, n);
+      for (const e of g.edges) {
+        const key = undirectedEdgeKey(e);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        edges.push(e);
+      }
+    }
+    return { nodes: [...byId.values()], edges };
+  }, [graph, growth]);
+
+  const [pathData, setPathData] = useState<PathPayload | null>(null);
+  const active = useMemo(() => {
+    if (pathData?.found) return { nodes: pathData.nodes, edges: pathData.edges };
+    return mergedGraph;
+  }, [pathData, mergedGraph]);
+
+  const shownEdges = useMemo(
+    () => active.edges.filter(e => !mutedKinds.has(e.kind)),
+    [active.edges, mutedKinds],
+  );
+  const byId = useMemo(() => new Map(active.nodes.map(n => [n.id, n])), [active.nodes]);
+  const degree = useMemo(() => {
+    const d: Record<string, number> = {};
+    for (const e of shownEdges) {
+      d[e.a] = (d[e.a] || 0) + 1;
+      d[e.b] = (d[e.b] || 0) + 1;
+    }
+    return d;
+  }, [shownEdges]);
+  const neighborsOf = useMemo(() => {
+    const m = new Map<string, Set<string>>();
+    for (const e of shownEdges) {
+      if (!m.has(e.a)) m.set(e.a, new Set());
+      if (!m.has(e.b)) m.set(e.b, new Set());
+      m.get(e.a)!.add(e.b);
+      m.get(e.b)!.add(e.a);
+    }
+    return m;
+  }, [shownEdges]);
+
+  const selectedNode = selected ? byId.get(selected) || null : null;
+  const centerNode = active.nodes.length > 0 ? byId.get(center || '') || null : null;
+
+  // keep the display mirror in sync so a canvas remount repaints exactly
+  // what was on screen (path or merged graph — whichever is showing)
+  useEffect(() => {
+    if (pathData?.found) return;
+    displayRef.current = { nodes: mergedGraph.nodes, edges: mergedGraph.edges, centerId: center };
+  }, [mergedGraph, center, pathData]);
+
+  useEffect(() => {
+    simRef.current?.setMutedKinds(mutedKinds);
+  }, [mutedKinds]);
+
+  useEffect(() => {
+    simRef.current?.setSelected(selected);
+  }, [selected]);
+
   // ---- main graph fetch (center / depth / type-filtered) -------------------
   useEffect(() => {
     let alive = true;
     setLoading(true);
     setFailed(false);
     setSelected(null);
+    setGrowth([]);
+    setGrowNote(null);
+    setPathData(null); // a fresh space replaces any traced path
     (async () => {
       try {
         const params = new URLSearchParams();
@@ -145,6 +210,7 @@ export function BrainView() {
         const d: GraphPayload = await res.json();
         if (!alive) return;
         setGraph(d);
+        simRef.current?.setGraph(d.nodes, d.edges, d.center, { fit: true });
       } catch {
         if (alive) { setFailed(true); setGraph(null); }
       } finally {
@@ -153,6 +219,41 @@ export function BrainView() {
     })();
     return () => { alive = false; };
   }, [center, depth, types, retryToken]);
+
+  // restore the merged graph whenever a traced path is cleared — positions
+  // of every surviving node are kept, so the map just settles back
+  const pathShownRef = useRef(false);
+  useEffect(() => {
+    const shown = !!pathData?.found;
+    if (pathShownRef.current && !shown && mergedGraph.nodes.length > 0) {
+      simRef.current?.setGraph(mergedGraph.nodes, mergedGraph.edges, center, { fit: true });
+    }
+    pathShownRef.current = shown;
+  }, [pathData, mergedGraph, center]);
+
+  // ---- grow-in-place -------------------------------------------------------
+  const growAround = useCallback(async (id: string) => {
+    if (growBusy) return;
+    setGrowBusy(id);
+    setGrowNote(null);
+    try {
+      const res = await fetch(`/api/brain?mode=expand&id=${encodeURIComponent(id)}&limit=12`);
+      if (!res.ok) throw new Error('grow failed');
+      const d: { nodes: BrainNode[]; edges: BrainEdge[] } = await res.json();
+      setPathData(null); // growing always returns to the live map
+      setGrowth(prev => [...prev, { nodes: d.nodes, edges: d.edges }]);
+      const r = simRef.current?.merge(d.nodes, d.edges, id);
+      simRef.current?.fitIfOversized();
+      if (r && r.fresh === 0 && r.newEdges === 0) {
+        setGrowNote('Everything around this one is already on the map.');
+      }
+    } catch {
+      setGrowNote('The neighbors could not be fetched — try again.');
+    } finally {
+      setGrowBusy(null);
+      window.setTimeout(() => setGrowNote(n => (n ? null : n)), 4200);
+    }
+  }, [growBusy]);
 
   // ---- node search (center picker) ----------------------------------------
   const [query, setQuery] = useState('');
@@ -179,7 +280,6 @@ export function BrainView() {
   // ---- path finder ---------------------------------------------------------
   const [pathFrom, setPathFrom] = useState<BrainNode | null>(null);
   const [pathTo, setPathTo] = useState<BrainNode | null>(null);
-  const [pathData, setPathData] = useState<PathPayload | null>(null);
   const [pathLoading, setPathLoading] = useState(false);
   const [pathError, setPathError] = useState<string | null>(null);
 
@@ -191,7 +291,11 @@ export function BrainView() {
       const res = await fetch(`/api/brain?mode=path&from=${encodeURIComponent(pathFrom.id)}&to=${encodeURIComponent(pathTo.id)}`);
       const d: PathPayload = await res.json();
       setPathData(d);
-      if (!d.found) setPathError('No connection exists between these two nodes.');
+      if (d.found) {
+        simRef.current?.setGraph(d.nodes, d.edges, pathFrom.id, { fit: true });
+      } else {
+        setPathError('No connection exists between these two nodes.');
+      }
     } catch {
       setPathError('The trace failed — try again in a moment.');
     } finally {
@@ -199,44 +303,57 @@ export function BrainView() {
     }
   };
 
-  // whichever payload owns the canvas: the traced path while it exists,
-  // otherwise the center's local graph
-  const active = useMemo(() => {
-    if (pathData && pathData.found) {
-      return { nodes: pathData.nodes, edges: pathData.edges };
-    }
-    return { nodes: graph?.nodes ?? [], edges: graph?.edges ?? [] };
-  }, [graph, pathData]);
+  // ---- navigation helpers ---------------------------------------------------
+  const openNode = useCallback((n: BrainNode) => {
+    if (n.type === 'character' && n.slug) openCharacterPage(n.slug);
+    else if (n.type === 'trope' && n.key) openTrope(n.key, n.label);
+    else if (n.type === 'show' && n.show) { openTrope(null); openBible(n.show); }
+  }, [openCharacterPage, openTrope, openBible]);
 
-  const byId = useMemo(() => new Map(active.nodes.map(n => [n.id, n])), [active.nodes]);
-  const degree = useMemo(() => {
-    const d: Record<string, number> = {};
-    for (const e of active.edges) {
-      d[e.a] = (d[e.a] || 0) + 1;
-      d[e.b] = (d[e.b] || 0) + 1;
+  recenterRef.current = (id: string) => {
+    if (id !== center) {
+      setBrainCenter(id);
+      setSelected(null);
+      setPathData(null);
     }
-    return d;
-  }, [active.edges]);
-  const neighborsOf = useMemo(() => {
-    const m = new Map<string, Set<string>>();
-    for (const e of active.edges) {
-      if (!m.has(e.a)) m.set(e.a, new Set());
-      if (!m.has(e.b)) m.set(e.b, new Set());
-      m.get(e.a)!.add(e.b);
-      m.get(e.b)!.add(e.a);
-    }
-    return m;
-  }, [active.edges]);
+  };
 
-  const selectedNode = selected ? byId.get(selected) || null : null;
-  const centerNode = active ? byId.get(center || '') || null : null;
+  const searchRef = useRef<HTMLInputElement | null>(null);
+  const onCanvasKeyDown = (e: React.KeyboardEvent) => {
+    const sim = simRef.current;
+    if (!sim) return;
+    const dir = e.key === 'ArrowLeft' ? { dx: -1, dy: 0 }
+      : e.key === 'ArrowRight' ? { dx: 1, dy: 0 }
+        : e.key === 'ArrowUp' ? { dx: 0, dy: -1 }
+          : e.key === 'ArrowDown' ? { dx: 0, dy: 1 } : null;
+    if (dir) {
+      e.preventDefault();
+      const next = sim.focusNearest(selected ?? center, dir.dx, dir.dy);
+      if (next) setSelected(next);
+      return;
+    }
+    if (e.key === 'Escape') { setSelected(null); return; }
+    if (e.key === '+' || e.key === '=') { e.preventDefault(); sim.zoomBy(1.25); return; }
+    if (e.key === '-' || e.key === '_') { e.preventDefault(); sim.zoomBy(0.8); return; }
+    if (e.key === '0') { e.preventDefault(); sim.resetView(); return; }
+    if (e.key === 'g' || e.key === 'G') {
+      if (selected) { e.preventDefault(); growAround(selected); }
+      return;
+    }
+    if (e.key === 'Enter' && selected && e.shiftKey) {
+      e.preventDefault();
+      const n = byId.get(selected);
+      if (n) openNode(n);
+    }
+    if (e.key === '/') { e.preventDefault(); searchRef.current?.focus(); }
+  };
 
   // the selected character's on-screen duos — the strongest 'who goes with
   // who' links visible in this subgraph, ranked by shared episodes
   const selectedDuos = useMemo(() => {
     if (!selectedNode || selectedNode.type !== 'character') return [];
     const out: Array<{ node: BrainNode; shared: number; label: string }> = [];
-    for (const e of active.edges) {
+    for (const e of shownEdges) {
       if (e.kind !== 'duo') continue;
       const otherId = e.a === selectedNode.id ? e.b : e.b === selectedNode.id ? e.a : null;
       if (!otherId) continue;
@@ -245,7 +362,7 @@ export function BrainView() {
       out.push({ node: n, shared: e.w, label: e.label || '' });
     }
     return out.sort((x, y) => y.shared - x.shared).slice(0, 8);
-  }, [selectedNode, active.edges, byId]);
+  }, [selectedNode, shownEdges, byId]);
 
   // can we run a chemistry readout against the centered character?
   const chemPartner = selectedNode && centerNode
@@ -280,407 +397,10 @@ export function BrainView() {
   // reset the readout whenever the pair changes
   useEffect(() => { setChem(null); chemSeq.current++; }, [selected, center]);
 
-  // ---- canvas physics + rendering ------------------------------------------
-  const canvasElRef = useRef<HTMLCanvasElement | null>(null);
-  const wrapRef = useRef<HTMLDivElement | null>(null);
-  const roRef = useRef<ResizeObserver | null>(null);
-  const kRef = useRef(0.625);
-  const sizeRef = useRef({ w: 800, h: 500 });
-  const dprRef = useRef(1);
-  const posRef = useRef<Record<string, Pos>>({});
-  const velRef = useRef<Record<string, Pos>>({});
-  const nodesRef = useRef<BrainNode[]>([]);
-  const edgesRef = useRef<BrainEdge[]>([]);
-  const rafRef = useRef<number | null>(null);
-  const quietRef = useRef(0);
-  const hoverRef = useRef<string | null>(null);
-  const [hoverLabel, setHoverLabel] = useState<string | null>(null);
-  const dragRef = useRef<{ id: string; dx: number; dy: number; sx: number; sy: number } | null>(null);
-  const panRef = useRef<{ sx: number; sy: number; ox: number; oy: number } | null>(null);
-  const didDragRef = useRef(false);
-  const [view, setView] = useState({ scale: 1, tx: 0, ty: 0 });
-  const viewRef = useRef(view);
-  viewRef.current = view;
-  const centerRef = useRef<string | null>(center);
-  centerRef.current = center;
-  const selectedRef = useRef<string | null>(selected);
-  selectedRef.current = selected;
-
-  const attachWrap = useCallback((el: HTMLDivElement | null) => {
-    wrapRef.current = el;
-    roRef.current?.disconnect();
-    roRef.current = null;
-    if (!el) return;
-    const upd = () => {
-      const r = el.getBoundingClientRect();
-      if (r.width > 0 && r.height > 0) {
-        kRef.current = r.height / r.width;
-        sizeRef.current = { w: r.width, h: r.height };
-        dprRef.current = Math.min(2, window.devicePixelRatio || 1);
-        wakeSim();
-      }
-    };
-    upd();
-    roRef.current = new ResizeObserver(upd);
-    roRef.current.observe(el);
-  }, []);
-
-  // (re)seed physics whenever the active payload changes
-  useEffect(() => {
-    const ids = active.nodes.map(n => n.id);
-    const effCenter = pathData?.found ? (ids[0] ?? null) : center;
-    posRef.current = seedLayout(ids, effCenter, kRef.current);
-    velRef.current = {};
-    nodesRef.current = active.nodes;
-    edgesRef.current = active.edges;
-    quietRef.current = 0;
-    setView({ scale: 1, tx: 0, ty: 0 });
-    wakeSim();
-  }, [active, center, pathData]);
-
-  const wakeSim = () => {
-    if (rafRef.current !== null) return;
-    quietRef.current = 0;
-    let last = performance.now();
-    const tick = (now: number) => {
-      const nodes = nodesRef.current;
-      const edges = edgesRef.current;
-      const pos = posRef.current;
-      const vel = velRef.current;
-      const k = kRef.current || 0.625;
-      if (nodes.length === 0) { rafRef.current = null; return; }
-      const dt = Math.min(DT_MAX, Math.max(DT_MIN, (now - last) / 1000));
-      last = now;
-      let energy = 0;
-      const dragged = dragRef.current?.id ?? null;
-      const pinned = centerRef.current;
-
-      // pairwise repulsion (O(n²), n ≤ ~140 — a few ms per tick)
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i].id;
-        const pa = pos[a];
-        if (!pa) continue;
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j].id;
-          const pb = pos[b];
-          if (!pb) continue;
-          let dx = pa.x - pb.x;
-          let dy = (pa.y - pb.y) * k;
-          let d2 = dx * dx + dy * dy;
-          if (d2 < 0.01) { dx = 0.5 - Math.random(); dy = (0.5 - Math.random()) * k; d2 = dx * dx + dy * dy; }
-          const d = Math.sqrt(d2);
-          const minSep = 5.5; // dot + label personal space (sky units)
-          const core = d < minSep ? REPEL_A * 2 * (minSep - d) / minSep : 0;
-          const f = ((REPEL_A / d2) + core) * dt;
-          const fx = (dx / d) * f;
-          const fy = (dy / d) * f / k;
-          if (a !== dragged) { vel[a] = vel[a] || { x: 0, y: 0 }; vel[a].x += fx; vel[a].y += fy; }
-          if (b !== dragged) { vel[b] = vel[b] || { x: 0, y: 0 }; vel[b].x -= fx; vel[b].y -= fy; }
-        }
-      }
-
-      // springs — each edge pulls toward its rest length by kind
-      for (const e of edges) {
-        const pa = pos[e.a], pb = pos[e.b];
-        if (!pa || !pb) continue;
-        const dx = pa.x - pb.x;
-        const dy = (pa.y - pb.y) * k;
-        const d = Math.max(0.01, Math.sqrt(dx * dx + dy * dy));
-        const rest = EDGE_REST[e.kind] || 16;
-        const f = SPRING_A * (d - rest) * dt;
-        const fx = (dx / d) * f;
-        const fy = (dy / d) * f / k;
-        if (e.a !== dragged) { vel[e.a] = vel[e.a] || { x: 0, y: 0 }; vel[e.a].x -= fx; vel[e.a].y -= fy; energy += Math.abs(f); }
-        if (e.b !== dragged) { vel[e.b] = vel[e.b] || { x: 0, y: 0 }; vel[e.b].x += fx; vel[e.b].y += fy; }
-      }
-
-      // center gravity + integration + damping
-      const fr = Math.exp(-FRICTION * dt);
-      for (const n of nodes) {
-        const id = n.id;
-        if (id === dragged) continue;
-        const p = pos[id]; const v = vel[id] || (vel[id] = { x: 0, y: 0 });
-        if (id === pinned) { v.x = 0; v.y = 0; p.x = 50; p.y = 50 / k; continue; }
-        v.x += (50 - p.x) * CENTER_A * dt;
-        v.y += ((50 / k) - p.y) * CENTER_A * dt;
-        v.x *= fr; v.y *= fr;
-        const sp = Math.hypot(v.x, v.y);
-        if (sp > V_MAX) { v.x = v.x / sp * V_MAX; v.y = v.y / sp * V_MAX; }
-        energy += sp;
-        p.x = Math.max(2, Math.min(98, p.x + v.x * dt));
-        p.y = Math.max(2 / k, Math.min(98 / k, p.y + v.y * dt));
-      }
-
-      draw();
-      quietRef.current = energy < 0.6 ? quietRef.current + 1 : 0;
-      if (quietRef.current >= SLEEP_TICKS) { rafRef.current = null; return; }
-      rafRef.current = requestAnimationFrame(tick);
-    };
-    rafRef.current = requestAnimationFrame(tick);
-  };
-
-  // ---- render pass ---------------------------------------------------------
-  const draw = () => {
-    const canvas = canvasElRef.current;
-    const wrap = wrapRef.current;
-    if (!canvas || !wrap) return;
-    const { w, h } = sizeRef.current;
-    const dpr = dprRef.current;
-    if (w < 10 || h < 10) return;
-    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
-      canvas.width = Math.round(w * dpr);
-      canvas.height = Math.round(h * dpr);
-    }
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-    const { scale, tx, ty } = viewRef.current;
-    const pos = posRef.current;
-    const nodes = nodesRef.current;
-    const edges = edgesRef.current;
-    const k = kRef.current;
-    const hovered = hoverRef.current;
-    const sel = selectedRef.current;
-    const cId = centerRef.current;
-    const isPath = !!pathData?.found;
-    const hoverSet = hovered ? neighborsOf.get(hovered) : undefined;
-
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, w, h);
-
-    // canvas space transform: percent -> px (with aspect), then pan/zoom
-    const px = (p: Pos) => ({
-      x: (p.x * (w / 100)) * scale + tx,
-      y: (p.y * k * (h / 100)) * scale + ty,
-    });
-
-    // vignette backdrop
-    const bg = ctx.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, Math.max(w, h) * 0.7);
-    bg.addColorStop(0, 'rgba(24,24,27,0.55)');
-    bg.addColorStop(1, 'rgba(9,9,11,0)');
-    ctx.fillStyle = '#09090b';
-    ctx.fillRect(0, 0, w, h);
-    ctx.fillStyle = bg;
-    ctx.fillRect(0, 0, w, h);
-
-    // edges
-    for (const e of edges) {
-      const pa = pos[e.a], pb = pos[e.b];
-      if (!pa || !pb) continue;
-      const A = px(pa), B = px(pb);
-      const meta = EDGE_META[e.kind] || EDGE_META.carries;
-      const dim = (hoverSet && hovered !== e.a && hovered !== e.b && !hoverSet.has(e.a) && !hoverSet.has(e.b)) ? 0.18 : 1;
-      const alphaBase = e.kind === 'pairs' ? 0.16 : e.kind === 'bond' ? 0.5 : e.kind === 'duo' ? 0.55 : 0.34;
-      const alpha = Math.min(0.75, alphaBase + Math.min(0.3, e.w * 0.02)) * dim;
-      ctx.strokeStyle = meta.color;
-      ctx.globalAlpha = alpha;
-      ctx.lineWidth = (isPath || sel === e.a || sel === e.b) ? 1.8 : 1.1;
-      ctx.beginPath();
-      ctx.moveTo(A.x, A.y);
-      ctx.lineTo(B.x, B.y);
-      ctx.stroke();
-    }
-    ctx.globalAlpha = 1;
-
-    // nodes
-    for (const n of nodes) {
-      const p = pos[n.id];
-      if (!p) continue;
-      const P = px(p);
-      const deg = degree[n.id] || 0;
-      const r = n.id === cId ? 12
-        : Math.max(4.5, Math.min(10, 4.5 + deg * 0.55)) * (n.type === 'show' ? 1.15 : 1);
-      const meta = TYPE_META[n.type];
-      const dim = hoverSet && hovered !== n.id && !hoverSet.has(n.id) ? 0.3 : 1;
-      ctx.globalAlpha = dim;
-
-      // glow for the center / selected / hovered
-      if (n.id === cId || n.id === sel || n.id === hovered) {
-        const g = ctx.createRadialGradient(P.x, P.y, 0, P.x, P.y, r * 3.2);
-        g.addColorStop(0, meta.color + '55');
-        g.addColorStop(1, meta.color + '00');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(P.x, P.y, r * 3.2, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.fillStyle = meta.color;
-      ctx.beginPath();
-      ctx.arc(P.x, P.y, r, 0, Math.PI * 2);
-      ctx.fill();
-      // hollow core — Obsidian-style dot
-      ctx.fillStyle = '#09090b';
-      ctx.beginPath();
-      ctx.arc(P.x, P.y, Math.max(1.5, r * 0.42), 0, Math.PI * 2);
-      ctx.fill();
-      // rings: center (amber halo) + selected (white)
-      if (n.id === cId) {
-        ctx.strokeStyle = '#fbbf24';
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.arc(P.x, P.y, r + 4, 0, Math.PI * 2);
-        ctx.stroke();
-      }
-      if (n.id === sel) {
-        ctx.strokeStyle = '#fafafa';
-        ctx.lineWidth = 1.6;
-        ctx.beginPath();
-        ctx.arc(P.x, P.y, r + 3, 0, Math.PI * 2);
-        ctx.stroke();
-      }
-      ctx.globalAlpha = 1;
-
-      // labels — always for center/selected/hovered/deg>=4 hubs at any zoom;
-      // the rest fade in above 0.8 zoom
-      const major = n.id === cId || n.id === sel || n.id === hovered || deg >= 4;
-      if (major || scale > 0.82) {
-        const fs = Math.max(9.5, Math.min(12, 10 * scale));
-        ctx.font = `${n.id === cId ? '700' : '500'} ${fs}px ui-sans-serif, system-ui, sans-serif`;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'top';
-        const label = n.label.length > 22 ? n.label.slice(0, 21) + '…' : n.label;
-        const ly = P.y + r + 4;
-        ctx.fillStyle = 'rgba(9,9,11,0.72)';
-        const tw = ctx.measureText(label).width;
-        ctx.fillRect(P.x - tw / 2 - 3, ly, tw + 6, fs + 3);
-        ctx.fillStyle = n.id === cId ? '#fde68a' : dim < 1 ? '#71717a' : '#d4d4d8';
-        ctx.fillText(label, P.x, ly + 1.5);
-      }
-    }
-  };
-
-  // redraw on view transform changes (pan/zoom while asleep)
-  useEffect(() => { draw(); });
-
-  // ---- pointer interaction -------------------------------------------------
-  const toSky = (cx: number, cy: number): Pos => {
-    const { w, h } = sizeRef.current;
-    const { scale, tx, ty } = viewRef.current;
-    return {
-      x: (cx - tx) / scale / (w / 100),
-      y: (cy - ty) / scale / (kRef.current * (h / 100)),
-    };
-  };
-  const hit = (cx: number, cy: number): string | null => {
-    const { w, h } = sizeRef.current;
-    const { scale, tx, ty } = viewRef.current;
-    let best: string | null = null;
-    let bestD2 = Infinity;
-    for (const n of nodesRef.current) {
-      const p = posRef.current[n.id];
-      if (!p) continue;
-      const nx = p.x * (w / 100) * scale + tx;
-      const ny = p.y * kRef.current * (h / 100) * scale + ty;
-      const d2 = (nx - cx) ** 2 + (ny - cy) ** 2;
-      const deg = degree[n.id] || 0;
-      const r = n.id === centerRef.current ? 12 : Math.min(10, 4.5 + deg * 0.55) + 8;
-      if (d2 < r * r && d2 < bestD2) { best = n.id; bestD2 = d2; }
-    }
-    return best;
-  };
-  const localPt = (e: { currentTarget: EventTarget & Element; clientX: number; clientY: number }) => {
-    const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
-    return { x: e.clientX - r.left, y: e.clientY - r.top };
-  };
-
-  const onPointerDown = (e: React.PointerEvent) => {
-    try {
-      (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-    } catch {
-      // capture is an optimization — a stale pointer id must never break the
-      // drag itself (synthetic events, released pointers, Safari edge cases)
-    }
-    const { x, y } = localPt(e);
-    const id = hit(x, y);
-    didDragRef.current = false;
-    if (id) {
-      const p = posRef.current[id];
-      const sky = toSky(x, y);
-      dragRef.current = { id, dx: sky.x - p.x, dy: sky.y - p.y, sx: e.clientX, sy: e.clientY };
-      wakeSim();
-    } else {
-      panRef.current = { sx: e.clientX, sy: e.clientY, ox: viewRef.current.tx, oy: viewRef.current.ty };
-    }
-  };
-  const onPointerMove = (e: React.PointerEvent) => {
-    const { x, y } = localPt(e);
-    if (dragRef.current) {
-      const d = dragRef.current;
-      const sky = toSky(x, y);
-      const p = posRef.current[d.id];
-      if (!p) return;
-      const k = kRef.current;
-      p.x = Math.max(2, Math.min(98, sky.x - d.dx));
-      p.y = Math.max(2 / k, Math.min(98 / k, sky.y - d.dy));
-      if (Math.hypot(e.clientX - d.sx, e.clientY - d.sy) > 3) didDragRef.current = true;
-      wakeSim();
-      return;
-    }
-    if (panRef.current) {
-      const p = panRef.current;
-      setView(v => ({ ...v, tx: p.ox + (e.clientX - p.sx), ty: p.oy + (e.clientY - p.sy) }));
-      return;
-    }
-    const id = hit(x, y);
-    if (id !== hoverRef.current) {
-      hoverRef.current = id;
-      setHoverLabel(id ? byId.get(id)?.label ?? null : null);
-      wakeSim();
-    }
-  };
-  const onPointerUp = (e: React.PointerEvent) => {
-    const wasDrag = didDragRef.current;
-    const { x, y } = localPt(e);
-    const id = dragRef.current && wasDrag ? null : hit(x, y);
-    dragRef.current = null;
-    panRef.current = null;
-    if (!wasDrag) {
-      if (id) setSelected(id === selectedRef.current ? null : id);
-      else setSelected(null);
-    }
-  };
-  const onDoubleClick = (e: React.MouseEvent) => {
-    const { x, y } = localPt(e);
-    const id = hit(x, y);
-    if (id && id !== centerRef.current) {
-      setBrainCenter(id);
-      setPathData(null);
-      setSelected(null);
-    }
-  };
-
-  const onWheel = (e: React.WheelEvent) => {
-    e.preventDefault();
-    const { x, y } = localPt(e);
-    const factor = Math.exp(-e.deltaY * 0.0016);
-    setView(v => {
-      const scale = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, v.scale * factor));
-      const kx = 1 - scale / v.scale; // zoom anchored at cursor
-      return {
-        scale,
-        tx: v.tx + (x - v.tx) * kx,
-        ty: v.ty + (y - v.ty) * kx,
-      };
-    });
-  };
-  const zoomBy = (f: number) => {
-    setView(v => {
-      const scale = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, v.scale * f));
-      const kx = 1 - scale / v.scale;
-      const { w, h } = sizeRef.current;
-      return { scale, tx: v.tx + (w / 2 - v.tx) * kx, ty: v.ty + (h / 2 - v.ty) * kx };
-    });
-  };
-  const resetView = () => setView({ scale: 1, tx: 0, ty: 0 });
-
-  const openNode = (n: BrainNode) => {
-    if (n.type === 'character' && n.slug) openCharacterPage(n.slug);
-    else if (n.type === 'trope' && n.key) openTrope(n.key, n.label);
-    else if (n.type === 'show' && n.show) { openTrope(null); openBible(n.show); }
-  };
-
   const census = graph?.census;
   const hubs = graph?.topHubs ?? [];
   const hasCenter = !!center;
+  const tracing = !!pathData?.found;
   const typedCounts: Record<BrainNodeType, number> = useMemo(() => {
     const c: Record<BrainNodeType, number> = { character: 0, trope: 0, show: 0 };
     for (const n of active.nodes) c[n.type] += 1;
@@ -697,10 +417,11 @@ export function BrainView() {
             <BrainCircuit className="h-5 w-5 text-violet-400" aria-hidden /> The Brain
           </h2>
           <p className="mt-1 max-w-2xl text-[12.5px] leading-relaxed text-zinc-400">
-            One connected mind-map of the whole vault — every character, every trope and every
-            story, wired by the patterns they share. Pink links are proven duos: the pairs the
-            archive keeps casting together — who goes with who. Pick a node to grow its local
-            graph, trace how any two things connect, and open anything you discover.
+            One connected mind-map of the whole vault — every character (drawn with their
+            portrait), every trope and every story, wired by the patterns they share. Pink
+            links are proven duos: the pairs the archive keeps casting together. Pick a node
+            to re-center the graph, grow any node in place to explore, or trace how any two
+            things connect.
           </p>
         </div>
         {census && (
@@ -728,12 +449,13 @@ export function BrainView() {
         <div className="relative min-w-0 flex-1 sm:max-w-xs">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500" aria-hidden />
           <Input
+            ref={searchRef}
             type="search"
             value={query}
             onChange={e => { setQuery(e.target.value); setSuggestOpen(true); }}
             onFocus={() => setSuggestOpen(true)}
             onBlur={() => setTimeout(() => setSuggestOpen(false), 160)}
-            placeholder="Search the brain…  (character, trope, story)"
+            placeholder="Search the brain…  (character, trope, story, franchise)"
             aria-label="Pick a node to center the graph on"
             className="h-9 border-zinc-800 bg-zinc-900/70 pl-9 text-[13px] text-zinc-200 placeholder:text-zinc-500 focus-visible:border-violet-500/50 focus-visible:ring-violet-500/30"
           />
@@ -751,6 +473,7 @@ export function BrainView() {
                     >
                       <Icon className="h-3.5 w-3.5 shrink-0" style={{ color: M.color }} aria-hidden />
                       <span className="min-w-0 flex-1 truncate text-[12.5px] text-zinc-200">{s.label}</span>
+                      {s.sub && <span className="hidden shrink-0 truncate text-[10px] text-zinc-500 sm:inline">{s.sub}</span>}
                       <span className="shrink-0 text-[10px] uppercase tracking-wider text-zinc-500">{s.type}</span>
                     </button>
                   </li>
@@ -767,7 +490,7 @@ export function BrainView() {
             type="button"
             aria-pressed={!hasCenter}
             disabled={!hasCenter}
-            onClick={() => setBrainCenter(null)}
+            onClick={() => { setBrainCenter(null); setPathData(null); }}
             className={cn('rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors disabled:opacity-40', !hasCenter ? 'bg-violet-500/20 text-violet-200' : 'text-zinc-500 hover:text-zinc-300')}
           >
             Overview
@@ -816,43 +539,48 @@ export function BrainView() {
         </div>
 
         <span className="ml-auto text-[11px] tabular-nums text-zinc-500" role="status">
-          {loading ? 'Growing…' : `${active.nodes.length} nodes · ${active.edges.length} links`}
+          {loading ? 'Growing…' : `${active.nodes.length} nodes · ${shownEdges.length} links`}
         </span>
       </div>
 
       {/* canvas + overlays */}
       <div className="relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
         <div
-          ref={attachWrap}
-          className="h-[58vh] min-h-[420px] w-full touch-none select-none sm:h-[560px]"
-          onPointerDown={onPointerDown}
-          onPointerMove={onPointerMove}
-          onPointerUp={onPointerUp}
-          onPointerCancel={onPointerUp}
-          onDoubleClick={onDoubleClick}
-          onWheel={onWheel}
+          className="h-[58vh] min-h-[420px] w-full touch-none select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500/40 sm:h-[560px]"
+          tabIndex={0}
+          onKeyDown={onCanvasKeyDown}
           role="application"
-          aria-label={`The vault brain graph${centerNode ? ` centered on ${centerNode.label}` : ' overview'} — ${active.nodes.length} nodes, ${active.edges.length} links. Use the search field to pick a center.`}
+          aria-label={`The vault brain graph${tracing ? ' showing the traced connection' : centerNode ? ` centered on ${centerNode.label}` : ' overview'} — ${active.nodes.length} nodes, ${shownEdges.length} links. Arrow keys walk the graph, Enter inspects, G grows, Escape clears, slash focuses search.`}
         >
-          <canvas ref={canvasElRef} className="block h-full w-full cursor-grab active:cursor-grabbing" />
+          <canvas ref={attachCanvas} className="block h-full w-full cursor-grab active:cursor-grabbing" />
+        </div>
+
+        {/* selection announcements for screen readers */}
+        <div className="sr-only" role="status" aria-live="polite">
+          {selectedNode
+            ? `Selected ${selectedNode.label}, ${selectedNode.type}, ${degree[selectedNode.id] || 0} links shown.`
+            : ''}
         </div>
 
         {/* hover tooltip */}
-        {hoverLabel && !dragRef.current && (
+        {hoverLabel && (
           <div className="pointer-events-none absolute left-1/2 top-2 -translate-x-1/2 rounded-full border border-zinc-700 bg-zinc-900/90 px-3 py-1 text-[11px] text-zinc-200 shadow-lg">
             {hoverLabel} <span className="text-zinc-500">— click to inspect, double-click to re-center</span>
           </div>
         )}
 
-        {/* zoom + reset controls */}
+        {/* zoom + fit + reset controls */}
         <div className="absolute bottom-3 right-3 flex flex-col gap-1">
-          <Button size="icon" variant="outline" onClick={() => zoomBy(1.25)} aria-label="Zoom in" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
+          <Button size="icon" variant="outline" onClick={() => simRef.current?.zoomBy(1.25)} aria-label="Zoom in" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
             <Plus className="h-4 w-4" aria-hidden />
           </Button>
-          <Button size="icon" variant="outline" onClick={() => zoomBy(0.8)} aria-label="Zoom out" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
+          <Button size="icon" variant="outline" onClick={() => simRef.current?.zoomBy(0.8)} aria-label="Zoom out" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
             <Minus className="h-4 w-4" aria-hidden />
           </Button>
-          <Button size="icon" variant="outline" onClick={resetView} aria-label="Reset the view" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
+          <Button size="icon" variant="outline" onClick={() => simRef.current?.fit()} aria-label="Fit the whole graph in view" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
+            <Maximize2 className="h-4 w-4" aria-hidden />
+          </Button>
+          <Button size="icon" variant="outline" onClick={() => simRef.current?.resetView()} aria-label="Reset the view" className="h-8 w-8 border-zinc-700 bg-zinc-900/80 text-zinc-300 hover:border-violet-500/50">
             <Crosshair className="h-4 w-4" aria-hidden />
           </Button>
         </div>
@@ -869,6 +597,7 @@ export function BrainView() {
                 <X className="h-3.5 w-3.5" aria-hidden />
               </button>
             </div>
+            <NodePortrait node={selectedNode} />
             <h3 className="mt-1 font-serif text-[15px] font-semibold leading-snug text-zinc-100">{selectedNode.label}</h3>
             {selectedNode.sub && <p className="text-[11px] text-zinc-500">{selectedNode.sub}</p>}
             <p className="mt-1.5 text-[10.5px] text-zinc-500">
@@ -892,6 +621,19 @@ export function BrainView() {
                 Open
               </Button>
             </div>
+            <Button
+              size="sm"
+              onClick={() => growAround(selectedNode.id)}
+              disabled={growBusy === selectedNode.id}
+              className="mt-1.5 h-7 w-full border border-emerald-500/30 bg-emerald-500/10 text-[11px] font-semibold text-emerald-300 hover:border-emerald-400/50 hover:bg-emerald-500/20 disabled:opacity-50"
+              variant="outline"
+            >
+              {growBusy === selectedNode.id
+                ? <Loader2 className="mr-1 h-3 w-3 animate-spin" aria-hidden />
+                : <Sprout className="mr-1 h-3 w-3" aria-hidden />}
+              {growBusy === selectedNode.id ? 'Sprouting neighbors…' : 'Grow its neighbors in place'}
+            </Button>
+            {growNote && <p className="mt-1.5 text-[10.5px] leading-relaxed text-zinc-500">{growNote}</p>}
 
             {/* proven duos — who this character goes with on screen */}
             {selectedDuos.length > 0 && (
@@ -961,20 +703,41 @@ export function BrainView() {
           </div>
         )}
 
-        {/* legend */}
-        <div className="absolute bottom-3 left-3 flex flex-col gap-1 rounded-lg border border-zinc-800 bg-zinc-900/80 px-2.5 py-2 backdrop-blur">
-          {(Object.keys(TYPE_META) as BrainNodeType[]).map(t => (
-            <span key={t} className="flex items-center gap-1.5 text-[10px] text-zinc-400">
-              <span className="h-2 w-2 rounded-full" style={{ background: TYPE_META[t].color }} aria-hidden />
-              {TYPE_META[t].label.slice(0, -1)}
-            </span>
-          ))}
-          <span className="mt-0.5 flex flex-wrap gap-x-2 gap-y-0.5 text-[9px] text-zinc-500">
-            <span className="flex items-center gap-1"><span className="inline-block h-px w-3" style={{ background: EDGE_META.duo.color }} aria-hidden />duo</span>
-            <span className="flex items-center gap-1"><span className="inline-block h-px w-3" style={{ background: EDGE_META.bond.color }} aria-hidden />bond</span>
-            <span className="flex items-center gap-1"><span className="inline-block h-px w-3" style={{ background: EDGE_META.carries.color }} aria-hidden />carries</span>
-            <span className="flex items-center gap-1"><span className="inline-block h-px w-3" style={{ background: EDGE_META.appears.color }} aria-hidden />appears</span>
-          </span>
+        {/* legend — node types + clickable link-kind mutes */}
+        <div className="absolute bottom-3 left-3 flex max-w-[calc(100%-3.5rem)] flex-col gap-1 rounded-lg border border-zinc-800 bg-zinc-900/80 px-2.5 py-2 backdrop-blur">
+          <div className="flex flex-wrap gap-x-2.5">
+            {(Object.keys(TYPE_META) as BrainNodeType[]).map(t => (
+              <span key={t} className="flex items-center gap-1 text-[10px] text-zinc-400">
+                <span className="h-2 w-2 rounded-full" style={{ background: TYPE_META[t].color }} aria-hidden />
+                {TYPE_META[t].label.slice(0, -1)}
+              </span>
+            ))}
+          </div>
+          <div className="mt-0.5 flex flex-wrap gap-x-1.5 gap-y-0.5">
+            {KIND_ORDER.map(k => {
+              const muted = mutedKinds.has(k);
+              return (
+                <button
+                  key={k}
+                  type="button"
+                  aria-pressed={!muted}
+                  onClick={() => toggleMute(k)}
+                  title={muted ? `Show ${EDGE_META[k].label} links again` : `Hide ${EDGE_META[k].label} links`}
+                  className={cn(
+                    'flex items-center gap-1 rounded px-0.5 text-[9px] transition-colors',
+                    muted ? 'text-zinc-600 line-through decoration-zinc-700' : 'text-zinc-400 hover:text-zinc-200',
+                  )}
+                >
+                  <span
+                    className="inline-block h-px w-3"
+                    style={{ background: EDGE_META[k].color, opacity: muted ? 0.25 : 1 }}
+                    aria-hidden
+                  />
+                  {EDGE_META[k].label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {loading && (
@@ -1051,7 +814,7 @@ export function BrainView() {
                       type="button"
                       onClick={() => {
                         const n = pathData.nodes.find(x => x.id === h.id);
-                        if (n) { setBrainCenter(n.id); setSelected(null); }
+                        if (n) { setBrainCenter(n.id); setSelected(null); setPathData(null); }
                       }}
                       className="rounded-full border px-2.5 py-1 text-[11px] font-medium transition-transform hover:scale-105"
                       style={{
@@ -1095,13 +858,32 @@ export function BrainView() {
         />
       )}
 
-      {/* keyboard hints */}
+      {/* keyboard + gesture hints */}
       <p className="text-[11px] leading-relaxed text-zinc-600">
-        Drag dots to pull them out of the weave, drag empty space to pan, scroll to zoom. Click a node to
-        inspect it; double-click the canvas empty space to deselect. The URL shares the graph —{' '}
-        <span className="text-zinc-500">?brain=character:joker</span> re-opens this exact view.
+        Drag dots to pull them out of the weave, drag empty space to pan, scroll or pinch to zoom. Click
+        a node to inspect it, double-click any node to re-center on it, and press{' '}
+        <span className="text-zinc-500">Grow</span> (or G) to sprout its neighbors right where they
+        belong. Keyboard: arrows walk the graph, Shift+Enter opens the selection, Esc clears,{' '}
+        <span className="text-zinc-500">/</span> focuses search. The URL shares the view —{' '}
+        <span className="text-zinc-500">?brain=character:joker</span> re-opens this exact graph.
       </p>
     </div>
+  );
+}
+
+/** The inspector card's portrait chip — the character's vault art when it
+ *  exists, nothing otherwise (the canvas already shows a dot fallback). */
+function NodePortrait({ node }: { node: BrainNode }) {
+  const [broken, setBroken] = useState(false);
+  const src = node.imagePath || node.btvaImage || null;
+  if (!src || broken || node.type !== 'character') return null;
+  return (
+    <img
+      src={src}
+      alt={`Portrait of ${node.label}`}
+      onError={() => setBroken(true)}
+      className="mt-2 h-12 w-12 rounded-full border border-zinc-700 object-cover"
+    />
   );
 }
 

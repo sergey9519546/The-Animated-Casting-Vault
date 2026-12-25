@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import {
-  brainNeighborhood, brainOverview, brainPath, brainStats, brainSuggest,
+  brainNeighborhood, brainOverview, brainPath, brainStats, brainSuggest, brainExpand,
   type BrainEdge, type BrainEdgeKind, type BrainNode, type BrainNodeType,
   type BrainSubgraph,
 } from '@/lib/brain';
@@ -41,8 +41,10 @@ function parseTypes(raw: string | null): BrainNodeType[] | undefined {
  *   ?mode=overview                  the curated hub graph (no center yet)
  *   ?mode=graph&id=character:batman[&depth=1|2][&types=character,trope,show]
  *                                   the local graph around one node
- *   ?mode=path&from=<id>&to=<id>    shortest hop chain across the brain
- *   ?mode=suggest&q=<substring>     node picker results
+ *   ?mode=expand&id=<id>[&limit=12] a node's strongest neighbors + the edges
+ *                                   among them (grow-in-place on the canvas)
+ *   ?mode=path&from=<id>&to=<id>    strongest shortest hop chain across the brain
+ *   ?mode=suggest&q=<substring>     node picker results (labels + franchises)
  */
 export async function GET(req: NextRequest) {
   try {
@@ -78,6 +80,15 @@ export async function GET(req: NextRequest) {
         edges: p.edges,
       };
       return NextResponse.json(body);
+    }
+
+    if (mode === 'expand') {
+      const id = sp.get('id') || '';
+      if (!id) return NextResponse.json({ error: 'provide a node id' }, { status: 400 });
+      const limit = Math.min(24, Math.max(4, Number(sp.get('limit')) || 12));
+      const sub = await brainExpand(id, limit);
+      if (!sub) return NextResponse.json({ error: 'node not found in the brain' }, { status: 404 });
+      return NextResponse.json({ nodes: sub.nodes, edges: sub.edges, center: sub.center });
     }
 
     // overview or graph — both return a canvas-ready subgraph + census

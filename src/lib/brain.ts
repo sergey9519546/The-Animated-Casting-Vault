@@ -21,8 +21,10 @@
  *   overview()       — curated hub subgraph (the brain at a glance)
  *   neighborhood(id) — the local graph around one node (1 or 2 hops,
  *                      type-filtered, budgeted so hubs stay readable)
- *   path(a, b)       — shortest hop chain across the whole brain
- *   suggest(q)        — node search for the graph's picker
+ *   expand(id)       — a node's strongest neighbors (grow-in-place on the
+ *                      canvas: the client merges them into its graph)
+ *   path(a, b)       — the strongest shortest hop chain across the brain
+ *   suggest(q)        — node search (labels + franchises) for the picker
  *   stats()           — node/edge census for the header
  */
 import { db } from '@/lib/db';
@@ -71,7 +73,7 @@ interface BrainState {
   nodes: Map<string, BrainNode>;
   adjacency: Map<string, Array<{ to: string; kind: BrainEdgeKind; w: number; label?: string }>>;
   edgeCount: number;
-  suggestIndex: Array<{ id: string; labelLower: string; type: BrainNodeType; weight: number }>;
+  suggestIndex: Array<{ id: string; labelLower: string; subLower: string; type: BrainNodeType; weight: number }>;
   census: { characters: number; tropes: number; shows: number; edges: number };
 }
 
@@ -191,10 +193,12 @@ async function build(): Promise<void> {
     select: { show: true, tropes: true, characters: true },
   });
   const showsSeen = new Set<string>();
+  const epPerShow = new Map<string, number>();   // show -> episodes in the archive
   const playCount = new Map<string, number>();      // `${tropeKey}|${show}` -> episodes
   const epAppear = new Map<string, number>();        // `${slug}|${show}` -> episodes
   for (const e of epRows) {
     showsSeen.add(e.show);
+    epPerShow.set(e.show, (epPerShow.get(e.show) || 0) + 1);
     const tropeTitles = parseJson<string[]>(e.tropes, []);
     const seenT = new Set<string>();
     for (const raw of tropeTitles) {
@@ -220,7 +224,7 @@ async function build(): Promise<void> {
       id: `show:${show}`, type: 'show',
       label: meta?.name || show,
       sub: meta?.year || undefined,
-      weight: epRows.filter(e => e.show === show).length,
+      weight: epPerShow.get(show) || 1,
       show,
     });
   }
@@ -336,7 +340,9 @@ async function build(): Promise<void> {
 
   // ---- search index -------------------------------------------------------
   s.suggestIndex = [...nodes.values()].map(n => ({
-    id: n.id, labelLower: n.label.toLowerCase(), type: n.type, weight: n.weight,
+    id: n.id, labelLower: n.label.toLowerCase(),
+    subLower: (n.sub ?? '').toLowerCase(),
+    type: n.type, weight: n.weight,
   }));
 
   s.census = {
@@ -446,6 +452,37 @@ export async function brainNeighborhood(
   return { nodes, edges: induced(s, picked, 300), center: centerId };
 }
 
+/** A node's strongest neighbors plus every edge among them — the payload
+ *  behind "grow this node in place" on the canvas. The client merges it
+ *  into the graph it already holds, so exploring never scrambles the
+ *  user's mental map (nodes keep their positions, new ones sprout around
+ *  the seed). */
+export async function brainExpand(
+  centerId: string, limit = 12,
+): Promise<BrainSubgraph | null> {
+  const s = await ensureBrain();
+  const center = s.nodes.get(centerId);
+  if (!center) return null;
+  const cap = Math.max(4, Math.min(24, limit));
+  const neighbors = (s.adjacency.get(centerId) || [])
+    .map(e => ({ e, n: s.nodes.get(e.to) }))
+    .filter(x => !!x.n)
+    .sort((x, y) => y.e.w - x.e.w)
+    .slice(0, cap)
+    .map(x => x.n!);
+  const ids = new Set<string>([centerId, ...neighbors.map(n => n.id)]);
+  const edges: BrainEdge[] = [];
+  for (const id of ids) {
+    for (const e of s.adjacency.get(id) || []) {
+      if (!ids.has(e.to)) continue;
+      // undirected dedupe — keep when id < to (string order)
+      if (id < e.to) edges.push({ a: id, b: e.to, kind: e.kind, w: e.w, label: e.label });
+    }
+  }
+  edges.sort((x, y) => y.w - x.w);
+  return { nodes: [center, ...neighbors], edges, center: centerId };
+}
+
 export interface BrainPath {
   found: boolean;
   hops: Array<{ node: BrainNode; via?: BrainEdgeKind; label?: string }>;
@@ -453,9 +490,14 @@ export interface BrainPath {
   edges: BrainEdge[];
 }
 
-/** Shortest hop chain between any two nodes — BFS over the full graph.
- *  The Obsidian "how is X connected to Y" answer: Batman → carries →
- *  Anti-Villain → pairs → Knight Templar → carried by → Doctor Doom. */
+/** The strongest shortest chain between any two nodes. One BFS from the
+ *  target maps the hop distance for the whole graph; the walk back from
+ *  the source then always takes the heaviest edge that stays on a
+ *  shortest chain (ties broken by node weight). Same cost as a plain BFS
+ *  — but the answer is the most meaningful route, not whichever neighbor
+ *  a scan happened to meet first. The Obsidian "how is X connected to Y"
+ *  readout: Batman → carries → Anti-Villain → pairs → Knight Templar →
+ *  carried by → Doctor Doom. */
 export async function brainPath(fromId: string, toId: string): Promise<BrainPath> {
   const s = await ensureBrain();
   const from = s.nodes.get(fromId);
@@ -465,35 +507,48 @@ export async function brainPath(fromId: string, toId: string): Promise<BrainPath
     return { found: true, hops: [{ node: from }], nodes: [from], edges: [] };
   }
 
-  const prev = new Map<string, { from: string; kind: BrainEdgeKind; w: number; label?: string }>();
-  const seen = new Set<string>([fromId]);
-  let queue = [fromId];
-  let found = false;
-  while (queue.length > 0 && !found) {
+  // 1) BFS from the TARGET — hop distance for every node (early exit at source)
+  const dist = new Map<string, number>([[toId, 0]]);
+  let frontier = [toId];
+  let d = 0;
+  while (frontier.length > 0 && !dist.has(fromId)) {
+    d++;
     const next: string[] = [];
-    for (const cur of queue) {
+    for (const cur of frontier) {
       for (const e of s.adjacency.get(cur) || []) {
-        if (seen.has(e.to)) continue;
-        seen.add(e.to);
-        prev.set(e.to, { from: cur, kind: e.kind, w: e.w, label: e.label });
-        if (e.to === toId) { found = true; break; }
+        if (dist.has(e.to)) continue;
+        dist.set(e.to, d);
+        if (e.to === fromId) break;
         next.push(e.to);
       }
-      if (found) break;
     }
-    queue = next;
+    frontier = next;
   }
-  if (!found) return { found: false, hops: [], nodes: [], edges: [] };
+  if (!dist.has(fromId)) return { found: false, hops: [], nodes: [], edges: [] };
 
-  // reconstruct the chain
-  const chain: string[] = [toId];
-  let cursor = toId;
-  while (cursor !== fromId) {
-    const p = prev.get(cursor);
-    if (!p) break;
-    cursor = p.from;
-    chain.unshift(cursor);
+  // 2) greedy walk from the SOURCE — strongest edge among the neighbors
+  //    that stay one hop closer to the target
+  const prev = new Map<string, { from: string; kind: BrainEdgeKind; w: number; label?: string }>();
+  const chain: string[] = [fromId];
+  let cursor = fromId;
+  while (cursor !== toId) {
+    const want = (dist.get(cursor) ?? 0) - 1;
+    let best: { to: string; kind: BrainEdgeKind; w: number; label?: string } | null = null;
+    let bestNodeW = -1;
+    for (const e of s.adjacency.get(cursor) || []) {
+      if ((dist.get(e.to) ?? Infinity) !== want) continue;
+      const nw = s.nodes.get(e.to)?.weight ?? 0;
+      if (!best || e.w > best.w || (e.w === best.w && nw > bestNodeW)) {
+        best = { to: e.to, kind: e.kind, w: e.w, label: e.label };
+        bestNodeW = nw;
+      }
+    }
+    if (!best) return { found: false, hops: [], nodes: [], edges: [] }; // unreachable
+    prev.set(best.to, { from: cursor, kind: best.kind, w: best.w, label: best.label });
+    chain.push(best.to);
+    cursor = best.to;
   }
+
   const hops: BrainPath['hops'] = [];
   for (let i = 0; i < chain.length; i++) {
     const node = s.nodes.get(chain[i])!;
@@ -510,8 +565,9 @@ export async function brainPath(fromId: string, toId: string): Promise<BrainPath
   return { found: true, hops, nodes, edges };
 }
 
-/** Node search for the graph picker — substring over labels, ranked by
- *  weight so the most-connected vault faces surface first. */
+/** Node search for the graph picker — substring over labels and
+ *  franchises, ranked by weight so the most-connected vault faces surface
+ *  first. */
 export async function brainSuggest(q: string, limit = 8): Promise<BrainNode[]> {
   const s = await ensureBrain();
   const needle = q.trim().toLowerCase();
@@ -519,10 +575,13 @@ export async function brainSuggest(q: string, limit = 8): Promise<BrainNode[]> {
   const starts: BrainNode[] = [];
   const contains: BrainNode[] = [];
   for (const rec of s.suggestIndex) {
+    // subLower is ??-guarded: a memo built by an older build of this module
+    // can survive hot reloads in dev and lack the field
+    const subLower = rec.subLower ?? '';
     if (rec.labelLower.startsWith(needle)) {
       const n = s.nodes.get(rec.id)!;
       if (n) starts.push(n);
-    } else if (rec.labelLower.includes(needle)) {
+    } else if (rec.labelLower.includes(needle) || subLower.includes(needle)) {
       const n = s.nodes.get(rec.id)!;
       if (n) contains.push(n);
     }
