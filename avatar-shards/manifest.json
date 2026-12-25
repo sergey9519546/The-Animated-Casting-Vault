@@ -30,15 +30,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/50s-joker-s-henchmen.jpg",
-   "sha256": "742e1df1fc0f5720beab959817e8bea0d1443ce2c699366d3f063b97e2828bb1",
-   "size": 67914,
-   "parts": [
-    "avatar-shards/50s-joker-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/50s-joker.jpg",
    "sha256": "c7270ec50410c291a810f705a0d2d85cac02cbcef440a63685b79f7c7e4c44e2",
    "size": 66421,
@@ -62,16 +53,6 @@
    "size": 106841,
    "parts": [
     "avatar-shards/80s-batman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/80s-robin.jpg",
-   "sha256": "ddc3ce3042c0d577a1c0f2d31b8409a2fc145998e08696449354d029f653615b",
-   "size": 256625,
-   "parts": [
-    "avatar-shards/80s-robin.jpg.000.b64",
-    "avatar-shards/80s-robin.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -145,15 +126,6 @@
    "size": 3342,
    "parts": [
     "avatar-shards/ace.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/achilles-milo.jpg",
-   "sha256": "a49cc9eba752ff7f7a412fe7672286fb639ab6465d3705492d18e26b62b3024e",
-   "size": 63872,
-   "parts": [
-    "avatar-shards/achilles-milo.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -294,15 +266,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/alaskan-timberwolves.jpg",
-   "sha256": "b31a186321103a49639b570872297d14cbb95694650b0fba95512109aac76c09",
-   "size": 30579,
-   "parts": [
-    "avatar-shards/alaskan-timberwolves.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/albino.jpg",
    "sha256": "55291a3aa77c758f4203756314bc821133fbd1e1b5c768dd9e8751c6b76dadf8",
    "size": 4561,
@@ -321,15 +284,6 @@
    "kind": "file",
    "note": "optimized re-encode of 1,496,156-byte original (original stays in the sandbox bundle)",
    "optimizedBytes": 46649
-  },
-  {
-   "target": "public/characters/alfred-pennyworth-tnba.jpg",
-   "sha256": "aba95e7a67eb443222c7865e865e58efd8787a61895a8696401683d14db3ed6b",
-   "size": 38954,
-   "parts": [
-    "avatar-shards/alfred-pennyworth-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
   },
   {
    "target": "public/characters/alfred-pennyworth.jpg",
@@ -584,17 +538,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/angelo-s-patrons.jpg",
-   "sha256": "a8babde532af5ac827f42b6f7803fc83cb6a7f14227cf4b2a46e9f27b56ab931",
-   "size": 382501,
-   "parts": [
-    "avatar-shards/angelo-s-patrons.jpg.000.b64",
-    "avatar-shards/angelo-s-patrons.jpg.001.b64",
-    "avatar-shards/angelo-s-patrons.jpg.002.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/angle-man.jpg",
    "sha256": "b48db049dceec5fe3f6489df119ae72841ea9a21ae8c0c642468200aadcc247e",
    "size": 4128,
@@ -620,17 +563,6 @@
     "avatar-shards/anna-watson.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/anne-luitina.jpg",
-   "sha256": "bab58f7ec9bd72f165e15e7b9da07c82238145d564cfcf65b7e510506b72f515",
-   "size": 424346,
-   "parts": [
-    "avatar-shards/anne-luitina.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 424,346-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 18297
   },
   {
    "target": "public/characters/annie.jpg",
@@ -674,15 +606,6 @@
    "size": 4327,
    "parts": [
     "avatar-shards/antiope.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/antoine.jpg",
-   "sha256": "902f5f25e7dca01933f22dd03e31c2143420c37677621da79f316078ff6b3206",
-   "size": 77650,
-   "parts": [
-    "avatar-shards/antoine.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -759,36 +682,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/arkham-guard-fear-of-victory.jpg",
-   "sha256": "dc719752a4c7d00484d7f0fed2dc4f5ec1a33b131f11208b1994356bd1ff63cb",
-   "size": 205406,
-   "parts": [
-    "avatar-shards/arkham-guard-fear-of-victory.jpg.000.b64",
-    "avatar-shards/arkham-guard-fear-of-victory.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/arkham-nurse-fear-of-victory.jpg",
-   "sha256": "f00a45a645eab3e2f4f94b58c6b3a04fd77264553a5eb5393b43f7a3ff21261c",
-   "size": 939663,
-   "parts": [
-    "avatar-shards/arkham-nurse-fear-of-victory.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 939,663-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 67983
-  },
-  {
-   "target": "public/characters/armored-car-driver.jpg",
-   "sha256": "ebf4a67d89759173ef5c74f0ff73678d42def3c95b3cd4091d62dd0d8801d504",
-   "size": 163091,
-   "parts": [
-    "avatar-shards/armored-car-driver.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/armored-spider-man.jpg",
    "sha256": "4229db8f2425a62e1ce92d8999742b6ba0ac57493f851787d14c6a950dfd9f1d",
    "size": 6911,
@@ -807,24 +700,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/arnold-rundle.jpg",
-   "sha256": "076c78db09ca7a94a4ecacc4580c54839118d7e6ce39ade98d5ff554d14cb14f",
-   "size": 175316,
-   "parts": [
-    "avatar-shards/arnold-rundle.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/arnold-stromwell-s-thugs-robin-s-reckoning.jpg",
-   "sha256": "abaf9cadfd64c085f9331d58a6c7f0007c7629af3db5e0c6a6b66b9722ef3774",
-   "size": 126970,
-   "parts": [
-    "avatar-shards/arnold-stromwell-s-thugs-robin-s-reckoning.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/arnold-stromwell.jpg",
    "sha256": "140e4d03b68182e626652291c9e4a6a1767573903a6890495c4dd963781c2c90",
    "size": 3653,
@@ -832,17 +707,6 @@
     "avatar-shards/arnold-stromwell.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/art-museum-owner-birds-of-a-feather.jpg",
-   "sha256": "db3b452925465d1ab4de945f0ce177ffd52397172ee5298e81358575430018a8",
-   "size": 450866,
-   "parts": [
-    "avatar-shards/art-museum-owner-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 450,866-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 129309
   },
   {
    "target": "public/characters/artemis-crock.jpg",
@@ -944,24 +808,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/auctioneer-the-cat-and-the-claw.jpg",
-   "sha256": "6f5cd87ec97293deffa874eeb5ee0208f8aa5c18bf21d780cf56663b53e59f3e",
-   "size": 35228,
-   "parts": [
-    "avatar-shards/auctioneer-the-cat-and-the-claw.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/auctioneer-time-out-of-joint.jpg",
-   "sha256": "8e56c549ad5ea8986449b7db461b32f17e66d67b7c51886e89e03539a902ae11",
-   "size": 29855,
-   "parts": [
-    "avatar-shards/auctioneer-time-out-of-joint.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/auctioneer.jpg",
    "sha256": "da436ab06b0d51999a59671907fb804ab8c66bc9be5eaaa7b7cbaec80ba28a91",
    "size": 2940,
@@ -1022,25 +868,6 @@
    "size": 4556,
    "parts": [
     "avatar-shards/aztek.jpg.pre-upgrade.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/baby-doll-s-henchmen.jpg",
-   "sha256": "c0ea345d282a041ac7c9130b9f36fcf8fcc3fcd8da264ca251d61afc86220618",
-   "size": 183503,
-   "parts": [
-    "avatar-shards/baby-doll-s-henchmen.jpg.000.b64",
-    "avatar-shards/baby-doll-s-henchmen.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/baby-doll-tnba.jpg",
-   "sha256": "e626862d0a9a6bca516119c8d06f217b9dfa2bf98c7d597c252368d9f2c02e11",
-   "size": 52513,
-   "parts": [
-    "avatar-shards/baby-doll-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -1108,24 +935,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/bambi.jpg",
-   "sha256": "f57aee577aa920484659e6105b53c31fb0cc16404644d3a77968ba8cfb96ea3b",
-   "size": 122296,
-   "parts": [
-    "avatar-shards/bambi.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/bane-tnba.jpg",
-   "sha256": "212b5928c90e25bc09416d6fd6ed5e37cf3c4187f1590d1d5b99f1186c4376b3",
-   "size": 31933,
-   "parts": [
-    "avatar-shards/bane-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/bane.jpg",
    "sha256": "6e20565c530f0c25eb1c35da0ac9ce9faab52556bdde1dc9aa34197c01d7216a",
    "size": 3397,
@@ -1152,17 +961,6 @@
     "avatar-shards/barbara-eileen-gordon.jpg.001.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/barbara-gordon-s-friends-batgirl-returns.jpg",
-   "sha256": "eadd7a3801bc758e42dd7426500c2604e4bebf0e63924cadd3d291e5b939f2e7",
-   "size": 3168174,
-   "parts": [
-    "avatar-shards/barbara-gordon-s-friends-batgirl-returns.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 3,168,174-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 80118
   },
   {
    "target": "public/characters/barge-captain.jpg",
@@ -1199,17 +997,6 @@
     "avatar-shards/baron-mordo.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/bartender-the-man-who-killed-batman.jpg",
-   "sha256": "73c485d362f3077d2246108233fe73188fa43d42f8d3fb3068e6c5e765473a04",
-   "size": 1292400,
-   "parts": [
-    "avatar-shards/bartender-the-man-who-killed-batman.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 1,292,400-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 50948
   },
   {
    "target": "public/characters/bat-lash.jpg",
@@ -1257,29 +1044,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/batgirl-tnba.jpg",
-   "sha256": "f206dc611200b16e593280a7629d27317d67924a77197d53ebbacfe27a6ac9a1",
-   "size": 37835,
-   "parts": [
-    "avatar-shards/batgirl-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/batman-bruce-wayne.jpg",
    "sha256": "fe00cc5445b228b329b25d4565263eb804cf62665ddaca8d9ba2e22af6e2da70",
    "size": 2102,
    "parts": [
     "avatar-shards/batman-bruce-wayne.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/batman-duplicant.jpg",
-   "sha256": "eab30ecd39e649451e2dcf05f11fb6c7b7de5933a5ed180fcaaa36ae5ef0b984",
-   "size": 76413,
-   "parts": [
-    "avatar-shards/batman-duplicant.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -1307,15 +1076,6 @@
    "size": 5798,
    "parts": [
     "avatar-shards/batman-terry-mcginnis.jpg.pre-upgrade.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/batman-tnba.jpg",
-   "sha256": "23fce97512af92193cc355b70ded0138a2a5b3b77401ea4d102cf30f26fb8fff",
-   "size": 29379,
-   "parts": [
-    "avatar-shards/batman-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -1419,15 +1179,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/bernie-benson.jpg",
-   "sha256": "adb30c5bafafe631e35296627bd800037bb6c23c5b7245092c51ec1daac2e1d7",
-   "size": 214461,
-   "parts": [
-    "avatar-shards/bernie-benson.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/bert.jpg",
    "sha256": "30cf25fbeb6837615c797efb3325a9f23162e17ae596edf39b56f1cca5fdde2c",
    "size": 2679,
@@ -1509,15 +1260,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/biker-thugs-mask-of-the-phantasm.jpg",
-   "sha256": "6d27084943a0b364a0f552648c8455ae1e950c8c2abd58e15563a2d2557650a3",
-   "size": 61478,
-   "parts": [
-    "avatar-shards/biker-thugs-mask-of-the-phantasm.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/bill-wallace.jpg",
    "sha256": "fdcc93d321995e396de6467f6fc2915fea7a2da9478895d97016745503bb2515",
    "size": 3265,
@@ -1572,26 +1314,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/billy-security-guard.jpg",
-   "sha256": "9f777117fa1f4512b4f1cf5b850a2efb14ff79a845e5064e738506b8fea246fa",
-   "size": 31801,
-   "parts": [
-    "avatar-shards/billy-security-guard.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/billy-the-seal-boy.jpg",
-   "sha256": "9778c48bf19c7860c354ec5a4b92b65b08a8246212d76c41b150f841d5cbd9e6",
-   "size": 492430,
-   "parts": [
-    "avatar-shards/billy-the-seal-boy.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 492,430-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 125870
-  },
-  {
    "target": "public/characters/billy.jpg",
    "sha256": "e96cab75cade7371a7bae33f5504ba9bc67d81bda5e223bc1233baeecc427463",
    "size": 19417,
@@ -1606,16 +1328,6 @@
    "size": 2675,
    "parts": [
     "avatar-shards/binko.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/binky.jpg",
-   "sha256": "e3389eeb3c727c506b984c12aa5b161c9ee3736891b0850310cbf3cbac849056",
-   "size": 240436,
-   "parts": [
-    "avatar-shards/binky.jpg.000.b64",
-    "avatar-shards/binky.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -1717,15 +1429,6 @@
    "size": 45143,
    "parts": [
     "avatar-shards/black-spider.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/blackbeard.jpg",
-   "sha256": "1554bed9e9d429dfa0a1f63d9384de7cda4dbaa1ac324471d4f8ae44147a94e1",
-   "size": 161833,
-   "parts": [
-    "avatar-shards/blackbeard.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -1883,15 +1586,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/bonnie-collins.jpg",
-   "sha256": "1b485e4d90715cb415a185f0c838b3b299f177ae3d0c8faed0a8e570d410d7e1",
-   "size": 166832,
-   "parts": [
-    "avatar-shards/bonnie-collins.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/booster-gold.jpg",
    "sha256": "c2293ed5f6a750390f7569728964b2b8a6b2719be579a3b59c682d053bab9579",
    "size": 3812,
@@ -1915,15 +1609,6 @@
    "size": 3830,
    "parts": [
     "avatar-shards/boseman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/boss-biggis-henchmen.jpg",
-   "sha256": "60a53ffd10d2f6fd533e5559a2457e863065e65fcd222cab084ce37b0b2ea778",
-   "size": 160711,
-   "parts": [
-    "avatar-shards/boss-biggis-henchmen.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -1960,15 +1645,6 @@
    "size": 2891,
    "parts": [
     "avatar-shards/bouncing-boy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/boxy-bennett-s-henchmen.jpg",
-   "sha256": "2f064385be2089008f1f9320b6cdfb4fc04a0bf8e0046907b73f61c853cceea3",
-   "size": 106283,
-   "parts": [
-    "avatar-shards/boxy-bennett-s-henchmen.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -2108,25 +1784,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/brian-daly.jpg",
-   "sha256": "74bc7ef272890fda813da830e229393d969eae48799c562844a5719ad4ae0f4b",
-   "size": 169188,
-   "parts": [
-    "avatar-shards/brian-daly.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/brian-rogers.jpg",
-   "sha256": "2cefc0f20045c91b95ebba53b343e77cbf5922ce628972db6bf48ca2784b40ba",
-   "size": 245497,
-   "parts": [
-    "avatar-shards/brian-rogers.jpg.000.b64",
-    "avatar-shards/brian-rogers.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/brian.jpg",
    "sha256": "671c44d4548f76a7b34473542a0bda274ff22b79b993519cd3d4b86404ff7474",
    "size": 3040,
@@ -2165,24 +1822,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/bruce-timm-photographer.jpg",
-   "sha256": "751611f9edbe0ff1ac69248ea841fda9fcf1f8ebdd52b50d57c7f804295e1af6",
-   "size": 130924,
-   "parts": [
-    "avatar-shards/bruce-timm-photographer.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/bruce-wayne-s-lawyer-feat-of-clay.jpg",
-   "sha256": "2c8ab02cf32c938b0b5977d59cf71f8d70157a1b06e212a3f3584891f859102b",
-   "size": 62417,
-   "parts": [
-    "avatar-shards/bruce-wayne-s-lawyer-feat-of-clay.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/bruiser.jpg",
    "sha256": "6bd56bfe08521fa3f1a3a00de741d2b2e2fcc5425bd5f35731dd8f9324d854da",
    "size": 2560,
@@ -2201,62 +1840,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/bruno.jpg",
-   "sha256": "7be7003b583fc1fe568028c90390224b5edc033bb332123f2e8570b6db340b84",
-   "size": 739965,
-   "parts": [
-    "avatar-shards/bruno.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 739,965-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 88037
-  },
-  {
-   "target": "public/characters/bud-and-lou.jpg",
-   "sha256": "e016e34dd905c2e0e9bbdd3d120fbce62d069566261114a5e7ac98263a8a4272",
-   "size": 666949,
-   "parts": [
-    "avatar-shards/bud-and-lou.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 666,949-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 72362
-  },
-  {
    "target": "public/characters/bud.jpg",
    "sha256": "a20c8617fc9604283b6dfe67cb725e5e74219afe3e6e65e6e14a960a170cf551",
    "size": 3994,
    "parts": [
     "avatar-shards/bud.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/buddy-s-agent.jpg",
-   "sha256": "cc55f366b2b92584c872221fde4d94c9fba66f779540770dfefb5fc7860354f6",
-   "size": 109322,
-   "parts": [
-    "avatar-shards/buddy-s-agent.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/buffy.jpg",
-   "sha256": "7d00abd0e49528e8390fdde8460c406c28a63872f41aeec32719ea867e35d819",
-   "size": 417486,
-   "parts": [
-    "avatar-shards/buffy.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 417,486-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 81657
-  },
-  {
-   "target": "public/characters/bugs-bunny.jpg",
-   "sha256": "5bba9e6b67d004e3c6c3cca54e5d4964d274452d6b4330e2e9d63815f33edb30",
-   "size": 141298,
-   "parts": [
-    "avatar-shards/bugs-bunny.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -2275,15 +1863,6 @@
    "size": 3011,
    "parts": [
     "avatar-shards/bulldozer.jpg.pre-upgrade.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/bullock-duplicant.jpg",
-   "sha256": "5994f508386a631e54f7301221992c7ca7bb3481dc9f25d02165933b968da9ea",
-   "size": 97177,
-   "parts": [
-    "avatar-shards/bullock-duplicant.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -2333,33 +1912,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/burton-earny.jpg",
-   "sha256": "7d1092e35131f232d29295d71513480b9fb4296ccc301431673f92d18e46a422",
-   "size": 112498,
-   "parts": [
-    "avatar-shards/burton-earny.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/bus-driver-birds-of-a-feather.jpg",
-   "sha256": "6208ef20dfeb1de6c35f8a6a1530e25bd196ab33142c537c9c777beea4626387",
-   "size": 40886,
-   "parts": [
-    "avatar-shards/bus-driver-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/bus-driver-robins-reckoning.jpg",
-   "sha256": "ed909e742fd527fbc5bbb7d13e0a343defe1edc5250de69ae37178779daa0e6a",
-   "size": 25487,
-   "parts": [
-    "avatar-shards/bus-driver-robins-reckoning.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/bus-driver.jpg",
    "sha256": "f912ce0a4e76cbbedfc9df70a5dda30693c50b300c15340b3dffa55771dbb8b6",
    "size": 2756,
@@ -2367,17 +1919,6 @@
     "avatar-shards/bus-driver.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/bus-passengers-birds-of-a-feather.jpg",
-   "sha256": "52e51c73f5add6b0baccc8d745fc7a0f956e925c87f7afd0807837b05c738d53",
-   "size": 2776655,
-   "parts": [
-    "avatar-shards/bus-passengers-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 2,776,655-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 60030
   },
   {
    "target": "public/characters/busybody.jpg",
@@ -2394,28 +1935,6 @@
    "size": 4793,
    "parts": [
     "avatar-shards/butler.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/buyer-moon-of-the-wolf.jpg",
-   "sha256": "a16558e77219f41ea14299f9a97c0a8fed536abcb6a6bb9f23144324ea936e30",
-   "size": 7016485,
-   "parts": [
-    "avatar-shards/buyer-moon-of-the-wolf.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 7,016,485-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 104042
-  },
-  {
-   "target": "public/characters/buyer-s-wife-moon-of-the-wolf.jpg",
-   "sha256": "d9a317b70c6c36f929554e815ef1fa249f82261fbc83e139b632f4cc4cd97a53",
-   "size": 371190,
-   "parts": [
-    "avatar-shards/buyer-s-wife-moon-of-the-wolf.jpg.000.b64",
-    "avatar-shards/buyer-s-wife-moon-of-the-wolf.jpg.001.b64",
-    "avatar-shards/buyer-s-wife-moon-of-the-wolf.jpg.002.b64"
    ],
    "kind": "file"
   },
@@ -2445,17 +1964,6 @@
     "avatar-shards/bwana-beast.jpg.pre-upgrade.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/cab-driver-the-clock-king.jpg",
-   "sha256": "c90c1119ae8044f04a756f756cae609ba2ce5910dd2659aa99b98008a6bca127",
-   "size": 455636,
-   "parts": [
-    "avatar-shards/cab-driver-the-clock-king.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 455,636-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 111608
   },
   {
    "target": "public/characters/caitlin-oshaugnessy-ruiz.jpg",
@@ -2836,15 +2344,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/catwoman-tnba.jpg",
-   "sha256": "92ea0c2198cd0a1767f6495ba53c77369ca49f4cc6cfc18b63652bc430b5092c",
-   "size": 43779,
-   "parts": [
-    "avatar-shards/catwoman-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/cavalier.jpg",
    "sha256": "772cd16680fa9044876c3361ce0dbd8f543414f4eb402a2b8815a0704387e0e1",
    "size": 61904,
@@ -2877,15 +2376,6 @@
    "size": 3825,
    "parts": [
     "avatar-shards/cetea.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/chairman-harley-and-ivy.jpg",
-   "sha256": "83612a2762d3adfbdda9b5640773a4a61a98d169c494b0f1cc2125d44c9fc6c6",
-   "size": 34999,
-   "parts": [
-    "avatar-shards/chairman-harley-and-ivy.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -2962,17 +2452,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/charles-chuckie-sol.jpg",
-   "sha256": "444a69088c348d7f86235e5919810a6fcfe01e53d6822fc30d82e2b99c231230",
-   "size": 2324592,
-   "parts": [
-    "avatar-shards/charles-chuckie-sol.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 2,324,592-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 53649
-  },
-  {
    "target": "public/characters/charlie-collins.jpg",
    "sha256": "45e1d0a8e8cc8056ba92acb047bae7e3c39c607a987f439c21a305f02ceeec63",
    "size": 3128,
@@ -2996,15 +2475,6 @@
    "size": 3250,
    "parts": [
     "avatar-shards/chauffeur.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/chaz.jpg",
-   "sha256": "1c3d71bcd6bf2556747b0aa12650a9724e136ea130cb56537c7c286adf26951e",
-   "size": 67645,
-   "parts": [
-    "avatar-shards/chaz.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -3034,17 +2504,6 @@
     "avatar-shards/cheetah.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/chef-pretty-poison.jpg",
-   "sha256": "572420aa20c3a5be613364a5b5e25d0dc26897e5ad4c3d516c5f1f2a31c14436",
-   "size": 1086309,
-   "parts": [
-    "avatar-shards/chef-pretty-poison.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 1,086,309-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 65847
   },
   {
    "target": "public/characters/chelsea-cunningham.jpg",
@@ -3122,40 +2581,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/children-the-underdwellers.jpg",
-   "sha256": "54c30f984618d383c3052e37661ec334a040e6d9f5bbb890dbbd52fea67912fb",
-   "size": 93239,
-   "parts": [
-    "avatar-shards/children-the-underdwellers.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/chris-adams.jpg",
-   "sha256": "f9de6828771c5abf7a97a7595f18fa5e3e0c1a872b8d0485716d94352b2b085d",
-   "size": 130130,
-   "parts": [
-    "avatar-shards/chris-adams.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/chris-carlyle.jpg",
    "sha256": "1a6e64c3e83aa1c677c0087813d1fca9f18d03523d102b2e40484fd57500b43b",
    "size": 2843,
    "parts": [
     "avatar-shards/chris-carlyle.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/christine.jpg",
-   "sha256": "a0c0d422e85e7dc93ea1b3fb112bda0ac5324794c9c5dd12bada0b4d21616b28",
-   "size": 370076,
-   "parts": [
-    "avatar-shards/christine.jpg.000.b64",
-    "avatar-shards/christine.jpg.001.b64",
-    "avatar-shards/christine.jpg.002.b64"
    ],
    "kind": "file"
   },
@@ -3192,15 +2622,6 @@
    "size": 2849,
    "parts": [
     "avatar-shards/chuck.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/chuckie-sol-s-henchmen.jpg",
-   "sha256": "33a2528232284d35b388c163668a0b179a3b2f223cf0a762eade829d029e71a6",
-   "size": 81551,
-   "parts": [
-    "avatar-shards/chuckie-sol-s-henchmen.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -3295,15 +2716,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/clayface-tnba.jpg",
-   "sha256": "ea757593e59e5a7706feff53e66d1a7fd7ee3e42b6d95695028249c877925e2f",
-   "size": 49311,
-   "parts": [
-    "avatar-shards/clayface-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/clayface.jpg",
    "sha256": "c6b8d4345d054557158d63fec1685a90730b09cb1ddbda6a5c62729f4edc1bb6",
    "size": 3270,
@@ -3322,29 +2734,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/clerk-what-is-reality.jpg",
-   "sha256": "d66874db2fc19ca61f6494938d853e553d4855fb657f6ed59d35e8c3126fd47b",
-   "size": 45907,
-   "parts": [
-    "avatar-shards/clerk-what-is-reality.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/clerk.jpg",
    "sha256": "4e54dc807b9098698fda45c1b36b8059b50c521876d3ae4e32c7b1767e334187",
    "size": 3991,
    "parts": [
     "avatar-shards/clerk.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/clio.jpg",
-   "sha256": "d8f943346ea134bc4eddd5f80cd512fb89cf966421443e425dea17fd3715cf8f",
-   "size": 58382,
-   "parts": [
-    "avatar-shards/clio.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -3459,24 +2853,6 @@
    "optimizedBytes": 77337
   },
   {
-   "target": "public/characters/commissioner-gordon-tnba.jpg",
-   "sha256": "3e5000bb59b6796fe52af017c004d74e62c171b9e9f79b839fef04c1688dc940",
-   "size": 39052,
-   "parts": [
-    "avatar-shards/commissioner-gordon-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/commissioner-gordon.jpg",
-   "sha256": "e77c59a362cf60333e72eb91b559825aaf2444cc6f8a5c45475cabcb03ef669b",
-   "size": 39756,
-   "parts": [
-    "avatar-shards/commissioner-gordon.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/commissioner-henderson.jpg",
    "sha256": "496947ae860314b604b025cc80ba3c64010a282786fa4922130f849f4925abdd",
    "size": 3925,
@@ -3522,15 +2898,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/connie-stromwell.jpg",
-   "sha256": "ad65cf52c25bbbb027fc9cc9c1889f0a6612e4cdcb860d622acadb2cfe4713e7",
-   "size": 86468,
-   "parts": [
-    "avatar-shards/connie-stromwell.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/connie.jpg",
    "sha256": "199284325e21219105b7d04451db46097b834a765d62712d56d174bf912c1ee3",
    "size": 3396,
@@ -3538,17 +2905,6 @@
     "avatar-shards/connie.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/connor-and-geena-s-son.jpg",
-   "sha256": "cfb092e2cc22391b86c4c8df284dd9834b9aa262996dd37ee417fc5fbec12ece",
-   "size": 780171,
-   "parts": [
-    "avatar-shards/connor-and-geena-s-son.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 780,171-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 93474
   },
   {
    "target": "public/characters/connor.jpg",
@@ -3619,15 +2975,6 @@
    "size": 4247,
    "parts": [
     "avatar-shards/cosmic-boy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/councilman-frye.jpg",
-   "sha256": "ec9208330b795100df0b5d0571899d48885146d4fe7e0682cecda88131ac40df",
-   "size": 114187,
-   "parts": [
-    "avatar-shards/councilman-frye.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -3722,16 +3069,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/criminals-intro.jpg",
-   "sha256": "6a6bc2b60d9dd1c397468942264db0821a7f7f5eaa53ff9a9e93594875eb43e0",
-   "size": 253410,
-   "parts": [
-    "avatar-shards/criminals-intro.jpg.000.b64",
-    "avatar-shards/criminals-intro.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/crimson-avenger.jpg",
    "sha256": "cb45aeefc993ad1def55c37fe587cfc2e3cdd5ad72a9495a719b639f08401ba0",
    "size": 3746,
@@ -3755,35 +3092,6 @@
    "size": 3098,
    "parts": [
     "avatar-shards/crocker.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/crooks-a-bullet-for-bullock.jpg",
-   "sha256": "8f9f14ab2547f8390f0fc1c17c4baeadc961b22ae4eacae08d7d4f9dea8391a2",
-   "size": 381883,
-   "parts": [
-    "avatar-shards/crooks-a-bullet-for-bullock.jpg.000.b64",
-    "avatar-shards/crooks-a-bullet-for-bullock.jpg.001.b64",
-    "avatar-shards/crooks-a-bullet-for-bullock.jpg.002.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/crooks-robin-s-reckoning.jpg",
-   "sha256": "2a8f56f9bfabb5376ee28c7d657cd74d8828fad06ffd91dfb8891ba2e3d87ddc",
-   "size": 66081,
-   "parts": [
-    "avatar-shards/crooks-robin-s-reckoning.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/crooks-subzero.jpg",
-   "sha256": "ee07694d3b873317b911c90ecc67799b75da58da2323aeb0d1b6d1eadc94024c",
-   "size": 157905,
-   "parts": [
-    "avatar-shards/crooks-subzero.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -3865,24 +3173,6 @@
    "size": 3314,
    "parts": [
     "avatar-shards/dad.jpg.pre-upgrade.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/daggett-clerk.jpg",
-   "sha256": "47f3954f1ad3d6fa99d8847df3ad98c89d4790e67fdf7b0bd8b7446016b4e12f",
-   "size": 89716,
-   "parts": [
-    "avatar-shards/daggett-clerk.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/daggett-s-clear-out-henchmen.jpg",
-   "sha256": "e18bd5f8a156056290565b478e69c3821a386e262143a22d87f87063a7276c8c",
-   "size": 121689,
-   "parts": [
-    "avatar-shards/daggett-s-clear-out-henchmen.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -4022,15 +3312,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/dealer-harlequinade.jpg",
-   "sha256": "16cc968cd58f11364eebd420a2cd2a974f1a25a28ebb80c6e311ce91100a8ec8",
-   "size": 45709,
-   "parts": [
-    "avatar-shards/dealer-harlequinade.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/dealer.jpg",
    "sha256": "3d2a06f9f09f9a3f41860724bbf0d5ed4a376c56c29336de289f21c52c02e4da",
    "size": 3474,
@@ -4076,15 +3357,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/debra.jpg",
-   "sha256": "6ef52dfc8f9f7e8a20de4655033bced4d848a3c0d91ba87bcbb0fcfadf9ec8a2",
-   "size": 109442,
-   "parts": [
-    "avatar-shards/debra.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/dee-dee.jpg",
    "sha256": "cf519c06fe068f820e9cc21ebeb54371c57fdca578554c49916e6d4aab349f6a",
    "size": 4105,
@@ -4119,26 +3391,6 @@
     "avatar-shards/dempsey.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/dennis.jpg",
-   "sha256": "92175b006cd0d83da962dcba6adad22abf87c21e7d5af73521fbe6d8feea598c",
-   "size": 69102,
-   "parts": [
-    "avatar-shards/dennis.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/department-store-manager-harley-s-holiday.jpg",
-   "sha256": "6f3bd272fb23feb728eecea2daad7ecac2320968cc3df190fa05c326a9d411da",
-   "size": 1391530,
-   "parts": [
-    "avatar-shards/department-store-manager-harley-s-holiday.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 1,391,530-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 53669
   },
   {
    "target": "public/characters/deraegis.jpg",
@@ -4285,15 +3537,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/dishwasher-pretty-poison.jpg",
-   "sha256": "880d515b269901b2a019a793d1215a38b6ebb304acfe40c7301cb4a79af97a2d",
-   "size": 34372,
-   "parts": [
-    "avatar-shards/dishwasher-pretty-poison.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/dishwasher.jpg",
    "sha256": "a664825afa8f3faa8a4f03915eb68856f789c284545ecf9bcf4e91b774318a04",
    "size": 2786,
@@ -4317,15 +3560,6 @@
    "size": 3823,
    "parts": [
     "avatar-shards/dispatch-operator.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/dockworkers-terror-in-the-sky.jpg",
-   "sha256": "be92cb6590320b414923fc3ca5f83e59c20af2cfeefda116a260dc8687fb39e4",
-   "size": 71462,
-   "parts": [
-    "avatar-shards/dockworkers-terror-in-the-sky.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -4411,29 +3645,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/doctor-mask-of-the-phantasm.jpg",
-   "sha256": "4f6c726f87e883eb53f7709c60c0e6e941b0e7aec0663d4f7990d024c8465c4a",
-   "size": 50463,
-   "parts": [
-    "avatar-shards/doctor-mask-of-the-phantasm.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/doctor-octopus-dr-otto-octavius.jpg",
    "sha256": "be6efedca937944162531e4f820afb7edff87c4fd138285c2769ae61549d19a9",
    "size": 5661,
    "parts": [
     "avatar-shards/doctor-octopus-dr-otto-octavius.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/doctor-pretty-poison.jpg",
-   "sha256": "be6730a76ba83ee4d4bcc576982a434dbc6e2b0026d4cdfedb2a3585111490e6",
-   "size": 44358,
-   "parts": [
-    "avatar-shards/doctor-pretty-poison.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -4456,29 +3672,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/doctor-two-face.jpg",
-   "sha256": "a95466b5468faa811133b1d47310c27eaf446d65a70ade413426aa768236a8fe",
-   "size": 37463,
-   "parts": [
-    "avatar-shards/doctor-two-face.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/doctor.jpg",
    "sha256": "4649ffccbcfd65ae86052d855df71adff2897fb4bb55deb52c8a343dff53444d",
    "size": 3127,
    "parts": [
     "avatar-shards/doctor.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/doctors-cold-comfort.jpg",
-   "sha256": "df260964472a50ebc93b9c67e233ef672a2d83fa221ed89721b28dfa0bb2f53a",
-   "size": 52449,
-   "parts": [
-    "avatar-shards/doctors-cold-comfort.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -4497,17 +3695,6 @@
    "size": 23806,
    "parts": [
     "avatar-shards/dollman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/dolly-and-polly.jpg",
-   "sha256": "8b7f679bd2c9d0dfbeb1e9f777e0f21a7abca672ebe0cfc1747884b63924faf0",
-   "size": 372185,
-   "parts": [
-    "avatar-shards/dolly-and-polly.jpg.000.b64",
-    "avatar-shards/dolly-and-polly.jpg.001.b64",
-    "avatar-shards/dolly-and-polly.jpg.002.b64"
    ],
    "kind": "file"
   },
@@ -4535,16 +3722,6 @@
    "size": 3657,
    "parts": [
     "avatar-shards/donna-day.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/donner-blitzen.jpg",
-   "sha256": "de3d4ca2684d847acd3600664eb87d3d2488e46f2e163770a87428053b3287f2",
-   "size": 195595,
-   "parts": [
-    "avatar-shards/donner-blitzen.jpg.000.b64",
-    "avatar-shards/donner-blitzen.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -5064,17 +4241,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/dr-wakati.jpg",
-   "sha256": "027f7349d1dff3c1d3d08d450e3a8f19636403a6d3bbc3183dd338cf8b1ca145",
-   "size": 550896,
-   "parts": [
-    "avatar-shards/dr-wakati.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 550,896-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 75154
-  },
-  {
    "target": "public/characters/dr-wataki.jpg",
    "sha256": "1e48ae066f924234f2b9152e02548397d2228bef93c8f0401cf5da21514ae202",
    "size": 3245,
@@ -5201,15 +4367,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/dynamo-dave.jpg",
-   "sha256": "076c78db09ca7a94a4ecacc4580c54839118d7e6ce39ade98d5ff554d14cb14f",
-   "size": 175316,
-   "parts": [
-    "avatar-shards/dynamo-dave.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/eagleton.jpg",
    "sha256": "8a4ca4d58ca6966f69c773501405b471a54c1f8d40e14fb54e13eda318d49325",
    "size": 2936,
@@ -5251,25 +4408,6 @@
    "size": 4752,
    "parts": [
     "avatar-shards/ed-reiss.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/eddie-g-s-henchmen.jpg",
-   "sha256": "10ab79cb3026d6d4714d0dc977ad30087f74a2edddc1a0a4f9c93b9e6b961d01",
-   "size": 252891,
-   "parts": [
-    "avatar-shards/eddie-g-s-henchmen.jpg.000.b64",
-    "avatar-shards/eddie-g-s-henchmen.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/eddie-g.jpg",
-   "sha256": "ba9e2ba26343d79edf03b1c1412d0fb32bcd3f6e8f51521f418aaddbc5725526",
-   "size": 129424,
-   "parts": [
-    "avatar-shards/eddie-g.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -5402,15 +4540,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/emile-dorian.jpg",
-   "sha256": "217e20af7ee8d697e9e7de32f7648a306b6ca353b9f068911dcf2bbd87b8d156",
-   "size": 31219,
-   "parts": [
-    "avatar-shards/emile-dorian.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/emmylou-brown.jpg",
    "sha256": "daba4e142315f3fc4fcfee781da96759d8b3f3b54dda162239b8236a8c9fcae2",
    "size": 11035,
@@ -5457,15 +4586,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/enrique-el-gancho-s-henchmen.jpg",
-   "sha256": "adb30c5bafafe631e35296627bd800037bb6c23c5b7245092c51ec1daac2e1d7",
-   "size": 214461,
-   "parts": [
-    "avatar-shards/enrique-el-gancho-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/enrique-el-gancho.jpg",
    "sha256": "087751a1a9d9fe906589130419b4602c2c694e6cf2a8baa9d2113ca33613eaa1",
    "size": 4531,
@@ -5489,15 +4609,6 @@
    "size": 92380,
    "parts": [
     "avatar-shards/eraser.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/ernie-jokers-aide.jpg",
-   "sha256": "56a5569ce3881949435e89d563b423cb660235a9a726f849a2a5f8fdca0d3440",
-   "size": 36330,
-   "parts": [
-    "avatar-shards/ernie-jokers-aide.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -5534,15 +4645,6 @@
    "size": 3632,
    "parts": [
     "avatar-shards/ethan-bennett.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/ethan-clark.jpg",
-   "sha256": "fa5cb94d85740378dcd1b93cbeb18b64dd44d4080a48a9f4338a12be5bc1f9bd",
-   "size": 145297,
-   "parts": [
-    "avatar-shards/ethan-clark.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -5664,17 +4766,6 @@
     "avatar-shards/factory-worker.jpg.pre-upgrade.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/fake-harley.jpg",
-   "sha256": "0c97cbe604ff82316afd42c4d4ee1a3181c4202b1a8fc612a9319d3ec2ab0bb1",
-   "size": 482197,
-   "parts": [
-    "avatar-shards/fake-harley.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 482,197-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 73886
   },
   {
    "target": "public/characters/falcone.jpg",
@@ -5812,15 +4903,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/female-coroner.jpg",
-   "sha256": "12a4e7adbf31be1cd3ccd0acbde02709b7cbb79e9c1b01f6d8ab66e2d6fb0a95",
-   "size": 87864,
-   "parts": [
-    "avatar-shards/female-coroner.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/female-correspondent.jpg",
    "sha256": "2ebf7e0c5c6ffff736578cbb2e82ba3f19051c6c746fa4174f7c18b16af411f4",
    "size": 3790,
@@ -5835,15 +4917,6 @@
    "size": 2900,
    "parts": [
     "avatar-shards/female-cultist.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/female-jogger-subzero.jpg",
-   "sha256": "1bbcb08a0f0b7817810031dd1ef177b4a4f3079f9113202d4d5ec73fa78fcd86",
-   "size": 60444,
-   "parts": [
-    "avatar-shards/female-jogger-subzero.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -5866,30 +4939,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/female-scientist-mudslide.jpg",
-   "sha256": "c64e8147058e1d1f06bf8b3b4e8ec1cee30c7f74d88550d769826896df450f9b",
-   "size": 88281,
-   "parts": [
-    "avatar-shards/female-scientist-mudslide.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/female-singer.jpg",
    "sha256": "6f2e226581af8ecebaf4f6d61695179da9d579b1fcf83b934f47e192759a45ef",
    "size": 3036,
    "parts": [
     "avatar-shards/female-singer.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/female-socialites-mask-of-the-phantasm.jpg",
-   "sha256": "dcf1e769a4b81bf05f51cda28f232c7b72ef013f7be632a3b312520a9540b882",
-   "size": 198161,
-   "parts": [
-    "avatar-shards/female-socialites-mask-of-the-phantasm.jpg.000.b64",
-    "avatar-shards/female-socialites-mask-of-the-phantasm.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -5948,38 +5002,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/ferris-dolan.jpg",
-   "sha256": "8d6d91d282a463557137a02eee7eaffcf7f36944f9d4bf1f965a58a8773333b7",
-   "size": 34989,
-   "parts": [
-    "avatar-shards/ferris-dolan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/fianc-e-mudslide.jpg",
-   "sha256": "0c5f076214d198b03d87e43e1eeec775fa1abca84b50758b0945f0556d8a6b7e",
-   "size": 30824,
-   "parts": [
-    "avatar-shards/fianc-e-mudslide.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/fiancee.jpg",
    "sha256": "064c9c327b89f502c44b85c79056ecf68a4d14b6632636aec3a8ab22a75db3e3",
    "size": 3398,
    "parts": [
     "avatar-shards/fiancee.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/film-crew-feat-of-clay.jpg",
-   "sha256": "26659d442ecb7ac8540c77a6e466497abddba40fdb076784eedc6bff663aeb44",
-   "size": 88631,
-   "parts": [
-    "avatar-shards/film-crew-feat-of-clay.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -6038,15 +5065,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/fishermen-the-laughing-fish.jpg",
-   "sha256": "dd1c7b41421892f73f20bd49faca4f46b67a9411f60e584d59e34e1cb142d648",
-   "size": 172680,
-   "parts": [
-    "avatar-shards/fishermen-the-laughing-fish.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/flash-barry-allen.jpg",
    "sha256": "3e9bc55325bca9a5285f3432a7abe78e4f11cbf5bd6e7fc44ec89cd41328a9a9",
    "size": 3817,
@@ -6101,15 +5119,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/forklifter-cat-scratch-fever.jpg",
-   "sha256": "e159fc104c05e7cb401b38039c49ca11506dbb497a474266a5af0de4d6056870",
-   "size": 150732,
-   "parts": [
-    "avatar-shards/forklifter-cat-scratch-fever.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/fox-2.jpg",
    "sha256": "e53707297d60ec3937db93dcb43f2ae519292c949a7cf1461a777439243d09f3",
    "size": 3060,
@@ -6126,17 +5135,6 @@
     "avatar-shards/fox.jpg.000.b64"
    ],
    "kind": "file"
-  },
-  {
-   "target": "public/characters/francine-langstrom.jpg",
-   "sha256": "e9a7f6f568652a236755a2c270b2bbdd4e355e137bd9b9406ec34b42821f4572",
-   "size": 793509,
-   "parts": [
-    "avatar-shards/francine-langstrom.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 793,509-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 58130
   },
   {
    "target": "public/characters/francine.jpg",
@@ -6175,15 +5173,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/frank-manager.jpg",
-   "sha256": "7f9f6c912934c0c8e4d248c375a5cc91aeee81d76d3e82ca44eb1daaaa3720f5",
-   "size": 31845,
-   "parts": [
-    "avatar-shards/frank-manager.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/frank-watt.jpg",
    "sha256": "298d0b15ab5ee64956a17ff64138f6980e0b96aa2a16d6b194f39c183b9cc180",
    "size": 3628,
@@ -6211,15 +5200,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/frankie-agent.jpg",
-   "sha256": "a062f4404b549468f92c36e1bf8f34784d2147750f9b1a5af8c219f675b62edd",
-   "size": 48813,
-   "parts": [
-    "avatar-shards/frankie-agent.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/frankie.jpg",
    "sha256": "e9d9adbe8f1e8637d129431c1ac2c30d3b176d2250c12790eda01274add9c04d",
    "size": 3647,
@@ -6229,29 +5209,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/franklin.jpg",
-   "sha256": "914209a0b0b0e1c0aa5f8a190a184cdfe99c8575ba3bb927cb74438200b45dc1",
-   "size": 100647,
-   "parts": [
-    "avatar-shards/franklin.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/freddy.jpg",
    "sha256": "acd9b65ef80152b59d2cac2515c27616eb5d4dc9cd0a3ec565850fb2fa52ebfc",
    "size": 3285,
    "parts": [
     "avatar-shards/freddy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/frederick-fournier.jpg",
-   "sha256": "afe4e7b76d761bb87e1ce9f6de2cdc161826dd3f18b5c47f423121c6231b7fc9",
-   "size": 60393,
-   "parts": [
-    "avatar-shards/frederick-fournier.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -6279,16 +5241,6 @@
    "size": 4137,
    "parts": [
     "avatar-shards/freon.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/frog.jpg",
-   "sha256": "d8c83ee8f8d82b56216cd03a480e1d4d592d39b5e59fc7cc3e5d2787c796dfdf",
-   "size": 199923,
-   "parts": [
-    "avatar-shards/frog.jpg.000.b64",
-    "avatar-shards/frog.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -6370,26 +5322,6 @@
    "size": 20995,
    "parts": [
     "avatar-shards/gang-member.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/garth.jpg",
-   "sha256": "f893c111683ba91f3e06a573accdaafe353add7b98e0bdf20b5b2cd2b2f3675f",
-   "size": 588826,
-   "parts": [
-    "avatar-shards/garth.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 588,826-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 46377
-  },
-  {
-   "target": "public/characters/gcpd-doctor.jpg",
-   "sha256": "d3dd49bb7a667930c3dec6112ea9adf6abc59cd819481303a105bbbc6aefa120",
-   "size": 119891,
-   "parts": [
-    "avatar-shards/gcpd-doctor.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -6603,27 +5535,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/getaway-car-thugs-perchance-to-dream.jpg",
-   "sha256": "f47d1ce16897945df0aef81cf36eb63ef59fa19b2243405903c4c2675eea01fd",
-   "size": 1019490,
-   "parts": [
-    "avatar-shards/getaway-car-thugs-perchance-to-dream.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 1,019,490-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 78318
-  },
-  {
-   "target": "public/characters/getaway-pilot.jpg",
-   "sha256": "086288722cf779d1ad3349e8e4056ba6ce45994d6d3f0ec3664b967e5568593b",
-   "size": 203990,
-   "parts": [
-    "avatar-shards/getaway-pilot.jpg.000.b64",
-    "avatar-shards/getaway-pilot.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/ghoul.jpg",
    "sha256": "ac6d5f6cd164ad2104daaa92249d7447bce30bdaaacae2ff202844326f5d2822",
    "size": 3796,
@@ -6678,15 +5589,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/gilbert.jpg",
-   "sha256": "3651d99a3205cd42fc5272ec6f5a0782ae742b01681293653db22e6a03ce8d11",
-   "size": 61998,
-   "parts": [
-    "avatar-shards/gilbert.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/gilda-dent.jpg",
    "sha256": "2293796ff25ff5e64c5bade5f7ce61ba270ee399ede20e1eb9294133e58a980f",
    "size": 36107,
@@ -6710,27 +5612,6 @@
    "size": 3792,
    "parts": [
     "avatar-shards/girl.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/global-motors-ceo-s-aides.jpg",
-   "sha256": "0d3c133084f856fbbe7aa8c18dfcff6ef16ecdbe5469f358e16237386411d29d",
-   "size": 2529054,
-   "parts": [
-    "avatar-shards/global-motors-ceo-s-aides.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 2,529,054-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 99085
-  },
-  {
-   "target": "public/characters/global-motors-ceo.jpg",
-   "sha256": "2d32b75eab0b574bd0cde3c2c9b02924d798479274dd3547e618e4705f87b0ab",
-   "size": 262502,
-   "parts": [
-    "avatar-shards/global-motors-ceo.jpg.000.b64",
-    "avatar-shards/global-motors-ceo.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -6789,17 +5670,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/gordon-duplicant.jpg",
-   "sha256": "10402c61524b55158b5752e7b1117739ce47a94c39fce3db6e3c474cf111409d",
-   "size": 393850,
-   "parts": [
-    "avatar-shards/gordon-duplicant.jpg.000.b64",
-    "avatar-shards/gordon-duplicant.jpg.001.b64",
-    "avatar-shards/gordon-duplicant.jpg.002.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/gordon.jpg",
    "sha256": "e6cf970bb977b5c1ea02d55b2be01c45d5e099f8499074db40fce49d2d36448f",
    "size": 31851,
@@ -6814,15 +5684,6 @@
    "size": 2896,
    "parts": [
     "avatar-shards/gorgon.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/gorilla-boss.jpg",
-   "sha256": "904453f315aca9d5c2c7b3cc1adf3492d12cb429b23c969303d4dee0248ee28d",
-   "size": 169056,
-   "parts": [
-    "avatar-shards/gorilla-boss.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -6845,49 +5706,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/gotham-angels-biker.jpg",
-   "sha256": "1274168d33b16919d6de10c71edbbdfdeb810b8614c919c4b8f315e44d8988c8",
-   "size": 85065,
-   "parts": [
-    "avatar-shards/gotham-angels-biker.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/gotham-city-police-officers.jpg",
-   "sha256": "21ba885a642c93ed5c2f6871ed3a215bbd28c5d2546fa89f2a406a860673ae0e",
-   "size": 246333,
-   "parts": [
-    "avatar-shards/gotham-city-police-officers.jpg.000.b64",
-    "avatar-shards/gotham-city-police-officers.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/gothcorp-security-guards.jpg",
-   "sha256": "7abb4b853a6785920cb0a676ba6fa06684364b16aad7ec48ddabd8a046e9295a",
-   "size": 120283,
-   "parts": [
-    "avatar-shards/gothcorp-security-guards.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/governor.jpg",
    "sha256": "4583acb440ec53fb233a81a605f4963c9234adf15d6ec2e160c5b88213b73a4c",
    "size": 3894,
    "parts": [
     "avatar-shards/governor.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/grace-lamont.jpg",
-   "sha256": "6baf967092467cb951f78c822f3bebc36246b4d1e724f0b1f1242b7135637126",
-   "size": 308675,
-   "parts": [
-    "avatar-shards/grace-lamont.jpg.000.b64",
-    "avatar-shards/grace-lamont.jpg.001.b64"
    ],
    "kind": "file"
   },
@@ -6906,26 +5729,6 @@
    "size": 4716,
    "parts": [
     "avatar-shards/granny-goodness.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/grant-walker-s-followers.jpg",
-   "sha256": "610f9e033aa6563a877957a061e4fa77302750e3fbb1a6e1be492fdc5ad4144f",
-   "size": 94626,
-   "parts": [
-    "avatar-shards/grant-walker-s-followers.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/grant-walker-s-robots-deep-freeze.jpg",
-   "sha256": "1c36bfcea8c43ca4d607c3178672c9b9a0e4a38b5f1b52a906dc7f23d4d14454",
-   "size": 390558,
-   "parts": [
-    "avatar-shards/grant-walker-s-robots-deep-freeze.jpg.000.b64",
-    "avatar-shards/grant-walker-s-robots-deep-freeze.jpg.001.b64",
-    "avatar-shards/grant-walker-s-robots-deep-freeze.jpg.002.b64"
    ],
    "kind": "file"
   },
@@ -7121,15 +5924,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/guard-sideshow.jpg",
-   "sha256": "11fc703116bfff6ea5d03db085d9bbd417d4dea8e6b158d368da5cc51604b8d7",
-   "size": 33252,
-   "parts": [
-    "avatar-shards/guard-sideshow.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/guard.jpg",
    "sha256": "49aaad78be2e8b3ad43fae145ef9c68e759d4db9c215295f04802e6f71b87501",
    "size": 3836,
@@ -7244,15 +6038,6 @@
    "parts": [
     "avatar-shards/halo.jpg.000.b64",
     "avatar-shards/halo.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/hamilton-hill-tnba.jpg",
-   "sha256": "491b53017383e0cde3b18eb004c2ba75a6c53d7d0904152b00f925a009a0f03a",
-   "size": 34674,
-   "parts": [
-    "avatar-shards/hamilton-hill-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -7383,26 +6168,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/harry-s-wife.jpg",
-   "sha256": "cd758ae0a6c0d78e141c79212479113b45a0c4105e5c41bfa620e7750817bef5",
-   "size": 380431,
-   "parts": [
-    "avatar-shards/harry-s-wife.jpg.000.b64",
-    "avatar-shards/harry-s-wife.jpg.001.b64",
-    "avatar-shards/harry-s-wife.jpg.002.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/harry-tourist.jpg",
-   "sha256": "566b29a1e4aa631fa17193ddccfe1da0f3f2af8612e2a15cf31a6cba5f2fdf23",
-   "size": 53149,
-   "parts": [
-    "avatar-shards/harry-tourist.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/harry-tully.jpg",
    "sha256": "3a123aef0b19d25b3c2af494aae868271ea00aecdcb8af7dbaeae3383339053b",
    "size": 4164,
@@ -7435,24 +6200,6 @@
    "size": 3727,
    "parts": [
     "avatar-shards/harv-hickman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/harvey-bullock-tnba.jpg",
-   "sha256": "273858aa7e3e081e6fd01e14ea16f78348f2327c2aaab77314c2b2629adf1bb8",
-   "size": 50704,
-   "parts": [
-    "avatar-shards/harvey-bullock-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/harvey-bullock.jpg",
-   "sha256": "35731be2f66ce211937ca38013dab59c0322311767375866ac486e21e36c44cb",
-   "size": 41746,
-   "parts": [
-    "avatar-shards/harvey-bullock.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -7493,29 +6240,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/hayden-sloan.jpg",
-   "sha256": "5234168bcc7443705bfaa4488998303b1de5b2d1961417bf0fa67206f5309d31",
-   "size": 78873,
-   "parts": [
-    "avatar-shards/hayden-sloan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/hayden-sloane.jpg",
    "sha256": "9fbd0ce864e7b09e0b6a529a8e925911a599f413958772096ab242278b4b9e6d",
    "size": 2868,
    "parts": [
     "avatar-shards/hayden-sloane.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/hazel.jpg",
-   "sha256": "1044533c5f99a08d6d0aad25ed02da18164a7a567ddb4df6a4a47429358d9f64",
-   "size": 83194,
-   "parts": [
-    "avatar-shards/hazel.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -7529,30 +6258,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/helen-ventrix.jpg",
-   "sha256": "8bd66da4b92348a38d0fe72c21e96cf9e09103fd9bcf83554327ab1c99dbb8f4",
-   "size": 205792,
-   "parts": [
-    "avatar-shards/helen-ventrix.jpg.000.b64",
-    "avatar-shards/helen-ventrix.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/helen.jpg",
    "sha256": "3965424a8c5333e982c98fe06d81de8a2542aa46ff7518bf3f2b2ae24e11bfba",
    "size": 3322,
    "parts": [
     "avatar-shards/helen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/helicopter-crew-blind-as-a-bat.jpg",
-   "sha256": "6d63318fd0aeae1c7c958ceba4e9937a2f50ad2964c1c53e66fb2e1ad3a1b35c",
-   "size": 145599,
-   "parts": [
-    "avatar-shards/helicopter-crew-blind-as-a-bat.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -7656,15 +6366,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/hill-duplicant.jpg",
-   "sha256": "ac1035774355aeb8631c4978930c9788cf946157b64844e019d204582f16834a",
-   "size": 152309,
-   "parts": [
-    "avatar-shards/hill-duplicant.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/hippolyta.jpg",
    "sha256": "f6686320109968728009293dc2fac9e33701f028a4b5ad5921b1f9879d1226db",
    "size": 4894,
@@ -7706,37 +6407,6 @@
    "size": 142978,
    "parts": [
     "avatar-shards/holly-robinson.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/homeless-man-appointment-in-crime-alley.jpg",
-   "sha256": "ae67fa5419771bd07d197629a3b3e8c7189c5ec5ffbbae6037a0182256c343b3",
-   "size": 419403,
-   "parts": [
-    "avatar-shards/homeless-man-appointment-in-crime-alley.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 419,403-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 137829
-  },
-  {
-   "target": "public/characters/hoskins.jpg",
-   "sha256": "81b4e4b83325acc5c57d655b0aa1c041ee4da3a5b5153addbc81616503d1963c",
-   "size": 492891,
-   "parts": [
-    "avatar-shards/hoskins.jpg.000.b64"
-   ],
-   "kind": "file",
-   "note": "optimized re-encode of 492,891-byte original (original stays in the sandbox bundle)",
-   "optimizedBytes": 136168
-  },
-  {
-   "target": "public/characters/host-make-em-laugh.jpg",
-   "sha256": "386891a5181e205166a13dc7c744a6da6fb5db77743fbd1108ac10fc2e55e641",
-   "size": 33615,
-   "parts": [
-    "avatar-shards/host-make-em-laugh.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -7882,17 +6552,6 @@
    "size": 4652,
    "parts": [
     "avatar-shards/ice-maiden-3.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/ice-maidens.jpg",
-   "sha256": "601928cf131b54a009f13a18a9b8f145adf1cd62bee11aa448433338b47049a9",
-   "size": 389667,
-   "parts": [
-    "avatar-shards/ice-maidens.jpg.000.b64",
-    "avatar-shards/ice-maidens.jpg.001.b64",
-    "avatar-shards/ice-maidens.jpg.002.b64"
    ],
    "kind": "file"
   },
@@ -8050,15 +6709,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/irving-faucewater.jpg",
-   "sha256": "da3fab5b55a6957b03a1f688fbd0e331eaf8f4d7d62fa79288e86742e37655bc",
-   "size": 28720,
-   "parts": [
-    "avatar-shards/irving-faucewater.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/irving.jpg",
    "sha256": "e145ecb00c7ae612aada88233f0c60aa149bdf00156ba817e31cea3710fb069c",
    "size": 2592,
@@ -8140,30 +6790,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jack-haley.jpg",
-   "sha256": "b517a4a921ac9cb9929aaa1e43ebf87ab9bd6835c8ff8f01f0cffc8e5a3ad067",
-   "size": 221120,
-   "parts": [
-    "avatar-shards/jack-haley.jpg.000.b64",
-    "avatar-shards/jack-haley.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jack-murodck.jpg",
    "sha256": "0f59d4a4418755080622b27d846ee6df275b3b183b9cc9c3805f8c12180c0b2a",
    "size": 5353,
    "parts": [
     "avatar-shards/jack-murodck.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jack-napier.jpg",
-   "sha256": "6c83ba5d5a49353bf22eb9dc7a5899f2e06aabda2fade9198ecc181b12abdff7",
-   "size": 117834,
-   "parts": [
-    "avatar-shards/jack-napier.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8231,24 +6862,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jake-and-dougan.jpg",
-   "sha256": "f7c48b512d30ab4db938ea24933241519052d8b8b676a44a6d62fd5e3e57cf63",
-   "size": 29059,
-   "parts": [
-    "avatar-shards/jake-and-dougan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jake-birds-of-a-feather.jpg",
-   "sha256": "0afa59e9a9ec5de5b294c912312cc492aa6a8a0e1a6983bbb7a793f62ca301f6",
-   "size": 29121,
-   "parts": [
-    "avatar-shards/jake-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jake.jpg",
    "sha256": "15f80ba49e65d5eee3772cff46a5a18b674a59b1ab86caec65bdffc9a3dbb64f",
    "size": 3542,
@@ -8281,15 +6894,6 @@
    "size": 4216,
    "parts": [
     "avatar-shards/janitor-2.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/janitor-if-youre-so-smart-why-arent-you-rich.jpg",
-   "sha256": "5daeaba9ffaa32aa3f10a979a61ba28b8dfbfd0da8490252da01e03141d94aa9",
-   "size": 30991,
-   "parts": [
-    "avatar-shards/janitor-if-youre-so-smart-why-arent-you-rich.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8357,15 +6961,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jazzman-s-henchmen.jpg",
-   "sha256": "1d74c4cae37b8ca094909f01064c8894192832e1a9c1e30fb601f08ef5da850d",
-   "size": 101426,
-   "parts": [
-    "avatar-shards/jazzman-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jazzman.jpg",
    "sha256": "c5f99fe0322f90c60dbf8fced23c0ae86ac28b2f10c503e8ddb7d0ec74d8eab1",
    "size": 2395,
@@ -8384,29 +6979,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jekko-the-clown.jpg",
-   "sha256": "c3f11b25f8805d5ccc58d9ab34a8cbb74293cf23e411ca82450a84ac7cbc1af0",
-   "size": 52203,
-   "parts": [
-    "avatar-shards/jekko-the-clown.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jennifer-morgan.jpg",
    "sha256": "4753bb4d7d08be392a73e297a94ee6c0dce62d88a4fe42dd7042d3522e640930",
    "size": 5242,
    "parts": [
     "avatar-shards/jennifer-morgan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jenny.jpg",
-   "sha256": "a7abd79583ebce88ab0fc0522f004c208fb3d59fa524a37ec6632ce27bebae9c",
-   "size": 39691,
-   "parts": [
-    "avatar-shards/jenny.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8438,38 +7015,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jest-s-partner.jpg",
-   "sha256": "17b60c3f44118edb8b9d4207e2ea7ffac3d10e3f20fcf37b4765065ae4b8a896",
-   "size": 42804,
-   "parts": [
-    "avatar-shards/jest-s-partner.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jest.jpg",
    "sha256": "88e1c7c18ba6e12dba9473445e9991e63c44eda475c9cca256007382163a3a98",
    "size": 3434,
    "parts": [
     "avatar-shards/jest.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jewel-thieves-fear-of-victory.jpg",
-   "sha256": "1bf8ac12fa9b113d032c0398560ba2340006314e30246299db21ed1a7838dfaf",
-   "size": 32352,
-   "parts": [
-    "avatar-shards/jewel-thieves-fear-of-victory.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jewel-thieves-subzero.jpg",
-   "sha256": "bebada5c24eb3c3a370dcfc688032fb5dbbb5f658aaf3718bc74f5fc925e4608",
-   "size": 43137,
-   "parts": [
-    "avatar-shards/jewel-thieves-subzero.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8519,15 +7069,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/joan-leland.jpg",
-   "sha256": "bf4fd33b8c6aa75b5bdf1269124e64336840bd65953e8d2b283d20ef30e0b18d",
-   "size": 41295,
-   "parts": [
-    "avatar-shards/joan-leland.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jody.jpg",
    "sha256": "4b2758b5edd404be717856c5e3f296bc50d01c4e431121d6b07324c61ebb91fa",
    "size": 3472,
@@ -8564,15 +7105,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/joey-martin.jpg",
-   "sha256": "239409ceb7193a60e3239759aad33238e92ddd859933aedb4f9890c5781d3313",
-   "size": 32929,
-   "parts": [
-    "avatar-shards/joey-martin.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/joey-nails.jpg",
    "sha256": "dad7ad6c4929590ffdfde68411f3c9c693d53acb1d8b71cb8f48e301c8bde5e6",
    "size": 6132,
@@ -8582,29 +7114,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/joey-stromwell.jpg",
-   "sha256": "6f90ed466503833e9031faeaafc4236ef7339ab8c1d442f96cb101bf19688ba0",
-   "size": 32827,
-   "parts": [
-    "avatar-shards/joey-stromwell.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/joey.jpg",
    "sha256": "f9f5ce808147413a54054faefceefc4db9924ac01e89351c1972bbd6b2c6800b",
    "size": 2350,
    "parts": [
     "avatar-shards/joey.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jogger-what-is-reality.jpg",
-   "sha256": "01ef70cf0d66e0d40dd72885072afb77165b642fa93499bcbc84e604ea208f82",
-   "size": 52688,
-   "parts": [
-    "avatar-shards/jogger-what-is-reality.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8627,29 +7141,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/john-hamner.jpg",
-   "sha256": "acbc2613f0431017b4709b0968c08eea45e40f0bef70d1d526d9f795720abe35",
-   "size": 35742,
-   "parts": [
-    "avatar-shards/john-hamner.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/john-jameson.jpg",
    "sha256": "5669de08a1e21d78c514c34f09b73ca8067e2fb23ce7002075cc82937a03fc92",
    "size": 4925,
    "parts": [
     "avatar-shards/john-jameson.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/john.jpg",
-   "sha256": "cce7388d40f233242d0f6717f79a6a75189da64cbeba5aace07ca28fcaa2f670",
-   "size": 33020,
-   "parts": [
-    "avatar-shards/john.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8672,56 +7168,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/joker-fish.jpg",
-   "sha256": "5647c2b73893882ee125abb3c199280975d5bd2f1c0c9ff5a474f1df7626e91e",
-   "size": 54149,
-   "parts": [
-    "avatar-shards/joker-fish.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/joker-s-henchmen-almost-got-im.jpg",
-   "sha256": "da5dc97e40cf0ad7b38b6d8e519bead84e22a9d0582555cf9b37adddaf12d1d9",
-   "size": 29224,
-   "parts": [
-    "avatar-shards/joker-s-henchmen-almost-got-im.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/joker-s-henchmen-the-man-who-killed-batman.jpg",
-   "sha256": "8b39ab142a7986587230822f911cbcf23e35688195b28c13cad55b056e25e2b0",
-   "size": 51340,
-   "parts": [
-    "avatar-shards/joker-s-henchmen-the-man-who-killed-batman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/joker-s-lawyer.jpg",
    "sha256": "d2662e4139ec814af37a3d43440daa0782394b24b4e7f9995d5356a05b8db60b",
    "size": 3522,
    "parts": [
     "avatar-shards/joker-s-lawyer.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/joker-s-two-thugs-the-laughing-fish.jpg",
-   "sha256": "7d102e2f917ba4e7e476528f09be838ac9a88fbac407d0c374f7bae5426c2722",
-   "size": 39698,
-   "parts": [
-    "avatar-shards/joker-s-two-thugs-the-laughing-fish.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/joker-tnba.jpg",
-   "sha256": "9219a9e878327ca179868a831d56566a55397e555d6262b5189d40cd0320d71c",
-   "size": 68471,
-   "parts": [
-    "avatar-shards/joker-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8753,29 +7204,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/jonesy.jpg",
-   "sha256": "34a408e2b8c6c87ae5be1a2d1fa97805712fe1361e384079f7279bcc6e126b83",
-   "size": 43917,
-   "parts": [
-    "avatar-shards/jonesy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/jor-el.jpg",
    "sha256": "542c0cc963b82aa2d7dd13615841dbeb328347f58925c7c90fc020b650e7359f",
    "size": 2559,
    "parts": [
     "avatar-shards/jor-el.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/jordan-hill.jpg",
-   "sha256": "949ed200e43a87a16df4df2eddcf0a920dbc17bfe6cfd4b48ee8e5812f5f9a33",
-   "size": 47731,
-   "parts": [
-    "avatar-shards/jordan-hill.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8852,15 +7285,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/judge-cat-scratch-fever.jpg",
-   "sha256": "f9a2d8a206dd04ab45c4aec17d6fc01391bfeb68c8e28600a4a4050c984a0170",
-   "size": 33678,
-   "parts": [
-    "avatar-shards/judge-cat-scratch-fever.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/judge-horace-wigzell.jpg",
    "sha256": "47396d1cb2d45341a9345d742baf1f64d52c56012e1ecdd5c7c4e4a2c5df2f72",
    "size": 4008,
@@ -8870,38 +7294,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/judge-love-is-a-croc.jpg",
-   "sha256": "9d6bab02b20ccfe6f0060ef04754f9fc6c1b57796d4afc64ac80340ef24eae01",
-   "size": 36107,
-   "parts": [
-    "avatar-shards/judge-love-is-a-croc.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/judge-maria-vargas.jpg",
    "sha256": "d6d7e0ce9c6765043c022d1e6aa755e52d723ceb5477bceb73a26d7b3cc523f3",
    "size": 2891,
    "parts": [
     "avatar-shards/judge-maria-vargas.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/judge-the-clock-king.jpg",
-   "sha256": "902178866353020099133a61a66dafcfc4ba011aaf4d43d398e3732b9f6f0e82",
-   "size": 26488,
-   "parts": [
-    "avatar-shards/judge-the-clock-king.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/judge-vargas.jpg",
-   "sha256": "1967dc116c3ad0b90923c366d54d5e126e23834c1fc999700aaacb7323510244",
-   "size": 31084,
-   "parts": [
-    "avatar-shards/judge-vargas.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -8942,15 +7339,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/june-winthrop.jpg",
-   "sha256": "6f8f9ac7141d59ebf2ce0b4b1ba3efc60e93087bb750944efc5fa3af9c220be8",
-   "size": 49999,
-   "parts": [
-    "avatar-shards/june-winthrop.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/kairi-tanaga.jpg",
    "sha256": "1c2ea80403581002f6c7dadbfb61b5e844ac1bd4b1b691053186d5a52fa3f2d2",
    "size": 3865,
@@ -8974,15 +7362,6 @@
    "size": 2661,
    "parts": [
     "avatar-shards/kaiser.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/kaitlin.jpg",
-   "sha256": "454c06ff3473d62b790f75d367265a0c3b8767ecbb5ec40b7c8608db51c59c12",
-   "size": 31982,
-   "parts": [
-    "avatar-shards/kaitlin.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9048,15 +7427,6 @@
    "size": 3289,
    "parts": [
     "avatar-shards/karkull.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/karl-rossum.jpg",
-   "sha256": "18fa9ddb5a2d9d1a79cba095a4e3b668d3f89917d8755239083e38168e693298",
-   "size": 36506,
-   "parts": [
-    "avatar-shards/karl-rossum.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9142,38 +7512,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/kenny-collins.jpg",
-   "sha256": "6662a48d5f0361893f4c59b6da1159033d1245fdb7e631bbfe59dc903759d095",
-   "size": 56605,
-   "parts": [
-    "avatar-shards/kenny-collins.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/kenny-stanton.jpg",
    "sha256": "483eae860dd72cc021031f15ebcc1037cc28d6eab68903f67b35afc0611fb4c2",
    "size": 4958,
    "parts": [
     "avatar-shards/kenny-stanton.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/kevin-mystery-of-the-batwoman.jpg",
-   "sha256": "be92ab85fce8234d1954a8576bbbde3a989e9c9c414fc413ec7f00cccce906fe",
-   "size": 60030,
-   "parts": [
-    "avatar-shards/kevin-mystery-of-the-batwoman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/kevin.jpg",
-   "sha256": "25df52308603cc6e8cdc8100addae51233c70184bb460a267e6e356b7e5c7a0e",
-   "size": 38331,
-   "parts": [
-    "avatar-shards/kevin.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9250,24 +7593,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/killer-croc-s-henchmen-bane.jpg",
-   "sha256": "521919922e07b5f5f3e4318273fad5b8ea0d9971c741d9355a342866ca246a6e",
-   "size": 24989,
-   "parts": [
-    "avatar-shards/killer-croc-s-henchmen-bane.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/killer-croc-tnba.jpg",
-   "sha256": "fd2834d3eb6182201e1dbd88ba3d191d2b4a11c30ef3233e0fcb14eb378c7492",
-   "size": 33789,
-   "parts": [
-    "avatar-shards/killer-croc-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/killer-croc-waylon-jones.jpg",
    "sha256": "96eeb12dabe7560248245c680a4ef80c08ebcd77e0e1c261161a2432d0bb4adb",
    "size": 2838,
@@ -9300,15 +7625,6 @@
    "size": 4023,
    "parts": [
     "avatar-shards/kilowog.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/kimberly-ventrix.jpg",
-   "sha256": "ac6880a99c51bf2ded565c17f17738e27f3697068b8aa844a39005260791dc6d",
-   "size": 31194,
-   "parts": [
-    "avatar-shards/kimberly-ventrix.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9459,15 +7775,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/knuckles-vinnie-and-kowalski.jpg",
-   "sha256": "7cd980b95cef799fb4a83185f06f2f7d2cbfdb736a3dc80ff3ebd40bb3c1356c",
-   "size": 31262,
-   "parts": [
-    "avatar-shards/knuckles-vinnie-and-kowalski.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/knux.jpg",
    "sha256": "6fcc65cfa58f64b891c9e31588b26b2bbd077cc965317c2dbef1d3e6fb8e46ae",
    "size": 5309,
@@ -9522,15 +7829,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/koonak.jpg",
-   "sha256": "49d9d229a5e32e0099bc55c5304e440dfd607a21b18c76b5d48d3c3bfb297ff9",
-   "size": 36508,
-   "parts": [
-    "avatar-shards/koonak.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/kragger.jpg",
    "sha256": "ae7ea426bbdf9dc6d79412432b5c04f31ac1c16b4ac2d4ac8dab61bdf8f7f606",
    "size": 4883,
@@ -9563,15 +7861,6 @@
    "size": 2712,
    "parts": [
     "avatar-shards/kurt.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/lady-cold-comfort.jpg",
-   "sha256": "02862f16cae593e3911f13920ba796f036fba8b2674be0c638684591540129f2",
-   "size": 39299,
-   "parts": [
-    "avatar-shards/lady-cold-comfort.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9618,15 +7907,6 @@
    "size": 3967,
    "parts": [
     "avatar-shards/lana-lang.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/landlord-beware-the-gray-ghost.jpg",
-   "sha256": "dbd475e273a7ca1cc1709f96bf274300e699418f1d74adb5d6848b2de4f763bb",
-   "size": 28991,
-   "parts": [
-    "avatar-shards/landlord-beware-the-gray-ghost.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9713,33 +7993,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/leon-s-henchman.jpg",
-   "sha256": "911a93217ee4031c18cffa48b4227e05edea6c00d2531c82e202158df8e4e963",
-   "size": 27716,
-   "parts": [
-    "avatar-shards/leon-s-henchman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/leon-the-bookie.jpg",
-   "sha256": "41c1a382411c472d82864e55c6edcedb842b46d0acb5ebe803bd78b7b090619e",
-   "size": 36148,
-   "parts": [
-    "avatar-shards/leon-the-bookie.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/leslie-thompkins.jpg",
-   "sha256": "1084e403de3df01583c8ce3ab7a3b08db39a5d386104875298619a0853b49c63",
-   "size": 36326,
-   "parts": [
-    "avatar-shards/leslie-thompkins.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/lewald.jpg",
    "sha256": "90128c3bfb41cf9a6bd430b03e028310bbb5e7fbaaeaa8806bb4a6c7fcc47793",
    "size": 5237,
@@ -9812,15 +8065,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/lisa-clark.jpg",
-   "sha256": "4c88a86289363df182f821b00cb34851f64a94c274dfb973ca7d30bcef60cc8c",
-   "size": 35971,
-   "parts": [
-    "avatar-shards/lisa-clark.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/lisa.jpg",
    "sha256": "4ef570b18da162234a4ab2a088fb322457fe6f5577e299d28ceed475e65da91d",
    "size": 4214,
@@ -9853,24 +8097,6 @@
    "size": 2646,
    "parts": [
     "avatar-shards/little-girl-2.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/little-girl-appointment-in-crime-alley.jpg",
-   "sha256": "527648439eceaa1002e3dacfbb28dd3ee792857216644f4f98aa94c5a4edc59e",
-   "size": 45335,
-   "parts": [
-    "avatar-shards/little-girl-appointment-in-crime-alley.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/little-girl-mudslide.jpg",
-   "sha256": "5c583ef0f82bdccda0434e3c6dd1b89939c79450e5397b9578f3f1a8802ddcbc",
-   "size": 29675,
-   "parts": [
-    "avatar-shards/little-girl-mudslide.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -9992,15 +8218,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/long.jpg",
-   "sha256": "7534be3f08084ba1531ac458267255c69d13b03241bffe3fc999a3919e61f439",
-   "size": 30275,
-   "parts": [
-    "avatar-shards/long.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/lord-havok.jpg",
    "sha256": "f5224fe9b0b987754791f6b209d4f7aa443a692eee266355f8b79e1502e07231",
    "size": 4350,
@@ -10055,15 +8272,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/lucius-fox-tnba.jpg",
-   "sha256": "124f83ebdf0b0130820e47bb32bd53872fa0def0ed27600a1c247b650d30662a",
-   "size": 24717,
-   "parts": [
-    "avatar-shards/lucius-fox-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/lucius-fox.jpg",
    "sha256": "436e385545b865ba39d29c540286b48234ec78a4a125f1a0d1264e6b1155e896",
    "size": 4191,
@@ -10105,15 +8313,6 @@
    "size": 77352,
    "parts": [
     "avatar-shards/lyla-michaels.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/m1.jpg",
-   "sha256": "b77006b80905bb719d7c91b4a4155bb7735384b98d72e35b427f0989e90d3387",
-   "size": 19613,
-   "parts": [
-    "avatar-shards/m1.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10165,15 +8364,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mad-dog-ted.jpg",
-   "sha256": "cfbf144c22e2600bdeea8f772a7d762fd30dfa3d20b79817932ab8b25b37c463",
-   "size": 22703,
-   "parts": [
-    "avatar-shards/mad-dog-ted.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mad-dog.jpg",
    "sha256": "4212a7bedc62b151fa74b7082be1e69c3ac9598c33f5faf4267cbeb352e6fb6f",
    "size": 2896,
@@ -10197,24 +8387,6 @@
    "size": 3709,
    "parts": [
     "avatar-shards/mad-hatter-jervis-tetch.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mad-hatter-s-first-henchmen.jpg",
-   "sha256": "6b5f3805a184e007fd22119fa4974898344d0458a3010838ea2589e32ff1c5cd",
-   "size": 41325,
-   "parts": [
-    "avatar-shards/mad-hatter-s-first-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mad-hatter-s-henchmen-the-worry-men.jpg",
-   "sha256": "d1d0e000ebf0e5b9ada61e05bba1c3275f7bcc13e6a82752e1f172d0b64ce984",
-   "size": 28564,
-   "parts": [
-    "avatar-shards/mad-hatter-s-henchmen-the-worry-men.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10274,29 +8446,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/maggie-page.jpg",
-   "sha256": "670fa1adf838742f967144ae90f1c471c6fda94dd63f59d3c39ec80fc0360e00",
-   "size": 48742,
-   "parts": [
-    "avatar-shards/maggie-page.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/maggie-pie.jpg",
    "sha256": "8c96b636fa9a1f4882a2081eba6e8bd5ec523c67c3e6f7a21e16446e8c0fc7df",
    "size": 3869,
    "parts": [
     "avatar-shards/maggie-pie.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/maggie.jpg",
-   "sha256": "71a8c7cef49b7ec2a98b57a16120f344157d6933230cab21ac116d947a2a4eb7",
-   "size": 30703,
-   "parts": [
-    "avatar-shards/maggie.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10391,15 +8545,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/male-lab-technician.jpg",
-   "sha256": "779d31042781402f3fd61cbcc315cd34d46d2d0f64d2006838996c3d54a84e75",
-   "size": 28747,
-   "parts": [
-    "avatar-shards/male-lab-technician.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/male-terrorist.jpg",
    "sha256": "a1d3ceccfe803236995695575162de7e32c401ce8a1d1a10f4def374bd345e09",
    "size": 3372,
@@ -10436,24 +8581,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/manager-birds-of-a-feather.jpg",
-   "sha256": "d220b464e82cd65e9538e64bbde099701f2308df78d590748a9260442591c615",
-   "size": 42138,
-   "parts": [
-    "avatar-shards/manager-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/manager-read-my-lips.jpg",
-   "sha256": "839524e1b162d0199dde748a772129789ccc033de886b299d4d097256c41493a",
-   "size": 34645,
-   "parts": [
-    "avatar-shards/manager-read-my-lips.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/manager.jpg",
    "sha256": "dafd1a6e149290786d0dff22296560cfa3cb9c676705277cb30b8139784cd2dd",
    "size": 3506,
@@ -10477,15 +8604,6 @@
    "size": 3954,
    "parts": [
     "avatar-shards/manhunter.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/manny-two-faces-henchman.jpg",
-   "sha256": "11657879f8850294c095b044d2980c574921a17ff4e668f4f2066a8b9f394ec4",
-   "size": 29633,
-   "parts": [
-    "avatar-shards/manny-two-faces-henchman.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10558,42 +8676,6 @@
    "size": 3215,
    "parts": [
     "avatar-shards/mariam.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/marie.jpg",
-   "sha256": "6e2840b19deab5367c4a383581f1fcac34a30cf65fd3bfd4299cae1275a1b6a0",
-   "size": 30420,
-   "parts": [
-    "avatar-shards/marie.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mariko.jpg",
-   "sha256": "7528943f8c5b89df7ff6a0c8548f808ed2012166ad7d19bc20640257c7fcc799",
-   "size": 35714,
-   "parts": [
-    "avatar-shards/mariko.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/marion.jpg",
-   "sha256": "3de8529dca839f8ee1275596191c226cc941e7f47c2785a0f1af426df54fc45c",
-   "size": 30320,
-   "parts": [
-    "avatar-shards/marion.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/marlot-benson.jpg",
-   "sha256": "b740101211bf7b8ba4638a95077bed3779763c94874427dd70210678274955cc",
-   "size": 41065,
-   "parts": [
-    "avatar-shards/marlot-benson.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10671,15 +8753,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/marva-cooper.jpg",
-   "sha256": "b65d6fa98410366f2edf8f12ae0407a2013e7db5df8221521396eb35cd34bdda",
-   "size": 31077,
-   "parts": [
-    "avatar-shards/marva-cooper.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/marva.jpg",
    "sha256": "97ed68abffc5f25d3792c67319b1336761354db1de6fb1ddb7df6be2ae762e2b",
    "size": 2467,
@@ -10743,15 +8816,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mask-of-the-phantasm-characters.jpg",
-   "sha256": "40de9a2ceefb351575ac8dbd3a2bab2008ee65657787403a90bf7ea0ee061476",
-   "size": 45208,
-   "parts": [
-    "avatar-shards/mask-of-the-phantasm-characters.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/masked-kingpin-goons.jpg",
    "sha256": "5a7a0fb9054e379a8a2d6843c42978c3b668d73cfd5560857ced6259c9668c1a",
    "size": 5255,
@@ -10797,15 +8861,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mastermind.jpg",
-   "sha256": "8180382dc49491a77723aea69ca1e0c395da9025840029be1fae61775d1d2170",
-   "size": 71279,
-   "parts": [
-    "avatar-shards/mastermind.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/matches-malone.jpg",
    "sha256": "7452e8b6174d137ad5c8f682598625cc0445738f2f374c47cc2012a4d04399f5",
    "size": 142950,
@@ -10824,24 +8879,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/matron-the-cape-and-cowl-conspiracy.jpg",
-   "sha256": "05a294c260648e74d4624363ab8e6a25c779cb1db2173b3ac5a77e3de0768616",
-   "size": 35049,
-   "parts": [
-    "avatar-shards/matron-the-cape-and-cowl-conspiracy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/matron-the-underdwellers.jpg",
-   "sha256": "4f18d5f38310f0e5befeadc363d4baf04c0fe2baa8b62b640655fc4c4c9cca7d",
-   "size": 33315,
-   "parts": [
-    "avatar-shards/matron-the-underdwellers.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/matron.jpg",
    "sha256": "7076a37c949c619ac5757f365d0d7a404e9f53479cf78b906ec607d3ce45bff7",
    "size": 3773,
@@ -10856,15 +8893,6 @@
    "size": 3598,
    "parts": [
     "avatar-shards/matt-mcginnis.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/matt-thorne.jpg",
-   "sha256": "21dda8aefca38ccc92012de52aa7832ef6be3b63fb09c8068ffb36877839d36b",
-   "size": 29198,
-   "parts": [
-    "avatar-shards/matt-thorne.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -10919,15 +8947,6 @@
    "size": 3673,
    "parts": [
     "avatar-shards/max-s-mother.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/maxie-zeus-second-henchman.jpg",
-   "sha256": "c1d7d23ecf1b691760a3d6527fba8faf8529416d66da2b3139df16b658b46528",
-   "size": 41189,
-   "parts": [
-    "avatar-shards/maxie-zeus-second-henchman.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -11168,15 +9187,6 @@
    "optimizedBytes": 89718
   },
   {
-   "target": "public/characters/mick.jpg",
-   "sha256": "a3518e93264f8c04f5df14ce71780d931548a5b6e16f2b9c3e44c6a37b725f14",
-   "size": 39497,
-   "parts": [
-    "avatar-shards/mick.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/microchip.jpg",
    "sha256": "fadfc4f00c2e4e583737cc98156a6853d5e47aa1322849ddbb8b14f3702307c5",
    "size": 5720,
@@ -11285,75 +9295,12 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/miss-perkins.jpg",
-   "sha256": "06e6591cadf5c6a39d8aa1df36db4927e38ac7fadbc8c2a0507e91679dfaac6a",
-   "size": 34811,
-   "parts": [
-    "avatar-shards/miss-perkins.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/miss-solstice.jpg",
-   "sha256": "c0cce57f742b3ed51e1d0353dd38b0fc1cc1b5a450ab9a15a0c05df066a089a8",
-   "size": 46447,
-   "parts": [
-    "avatar-shards/miss-solstice.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mister-freeze-s-first-henchmen.jpg",
-   "sha256": "2acc1b962febb7910bde1ba2574c3dde9c132b730c0249fc704d0a74d83d1c3c",
-   "size": 34426,
-   "parts": [
-    "avatar-shards/mister-freeze-s-first-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mister-freeze-tnba.jpg",
-   "sha256": "1c520fe5f477cba26bb8a2f78f5254b8ce99a971a56aa40b9a4ab45e45cc222d",
-   "size": 52816,
-   "parts": [
-    "avatar-shards/mister-freeze-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mister-freeze.jpg",
-   "sha256": "54b54f0434cf1ac09a629f63b0d0625981e06f13d9f42f8b407e6925669a774d",
-   "size": 45766,
-   "parts": [
-    "avatar-shards/mister-freeze.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mister-nice.jpg",
-   "sha256": "ff5c53074e2031bcd35cefe77b0a8fa503a14a4d39111ed947025b2264dcaf5a",
-   "size": 98430,
-   "parts": [
-    "avatar-shards/mister-nice.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mister-toad.jpg",
    "sha256": "1ed481d08547684fb7af7a000c039c28af766df09a0a22a3a15c58cb6b25b015",
    "size": 233752,
    "parts": [
     "avatar-shards/mister-toad.jpg.000.b64",
     "avatar-shards/mister-toad.jpg.001.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mitch-nole.jpg",
-   "sha256": "731c66f487d3aeee0811984ebd2aea3ef3b3885bdb14e590f0b8c51a7d3de56f",
-   "size": 27814,
-   "parts": [
-    "avatar-shards/mitch-nole.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -11367,47 +9314,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mo-lar-and-cur.jpg",
-   "sha256": "364098855282b602d635068e18fe08068590330fcffaf3906818ee9ed47d18dc",
-   "size": 36338,
-   "parts": [
-    "avatar-shards/mo-lar-and-cur.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mo.jpg",
    "sha256": "09ce4b0130f007d3fbd0a9410ef715933dfc8c9b5fbef5d4ff6ef2b610354b7a",
    "size": 3086,
    "parts": [
     "avatar-shards/mo.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mob-boss-the-cat-and-the-claw.jpg",
-   "sha256": "5534a403f4b9f9324e63e9884361805531adb1cfda66e1a7b552a8bd9f27f885",
-   "size": 26399,
-   "parts": [
-    "avatar-shards/mob-boss-the-cat-and-the-claw.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mob-gang-the-cat-and-the-claw.jpg",
-   "sha256": "9c585980924e202a856175cbed1cb0860fb8b6b4ce02e479e77414c4b261e51f",
-   "size": 34008,
-   "parts": [
-    "avatar-shards/mob-gang-the-cat-and-the-claw.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/model-pretty-poison.jpg",
-   "sha256": "a957ae03dff99f7165bf718efd41ac3308c3bc30bfc72d0a2c2fb942343d97f3",
-   "size": 36954,
-   "parts": [
-    "avatar-shards/model-pretty-poison.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -11549,15 +9460,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mother-appointment-in-crime-alley.jpg",
-   "sha256": "bf974cd64c1705b9bb982b97bc17d723b28d5e4c41a62cea0bc81da8080731b1",
-   "size": 37966,
-   "parts": [
-    "avatar-shards/mother-appointment-in-crime-alley.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mother-box.jpg",
    "sha256": "2c4894793c3534fec19e64118432727f17834cad5ba0480b990039b6480a4a8d",
    "size": 3079,
@@ -11684,15 +9586,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mr-johnson.jpg",
-   "sha256": "6886014d65a0bc3b9b23e4a42420592b905de3a89c31fb36e2d80932ac5c20d5",
-   "size": 31857,
-   "parts": [
-    "avatar-shards/mr-johnson.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mr-lenz.jpg",
    "sha256": "8ca5cbd2d5884b8008ae65c826454c317fb6a93fb7299e850253819b3cc078bf",
    "size": 6385,
@@ -11738,29 +9631,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mr-stern.jpg",
-   "sha256": "3d7ad356864f2cf91f38b645f5d5c9f698cf3ca7c39a0305a963f00b7f0867fb",
-   "size": 31876,
-   "parts": [
-    "avatar-shards/mr-stern.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mr-tan.jpg",
    "sha256": "92099fd7ae89956f99e6af483677bd8ba666b5d63982187fd58e2826e3b1e66e",
    "size": 3030,
    "parts": [
     "avatar-shards/mr-tan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mr-tarnower.jpg",
-   "sha256": "39368b64aa86b2dc2ff3974b728ad3a391d8b4bc084c2443db4031012253fa6b",
-   "size": 29523,
-   "parts": [
-    "avatar-shards/mr-tarnower.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -11843,15 +9718,6 @@
    "size": 4451,
    "parts": [
     "avatar-shards/mrs-segar.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/mrs-thomas.jpg",
-   "sha256": "b557bc5d6d49987dc58ab386314bfc9fa6a98fb31d1e317ad9ce94ad198ca9ce",
-   "size": 35677,
-   "parts": [
-    "avatar-shards/mrs-thomas.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -11975,15 +9841,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/mutants.jpg",
-   "sha256": "6ff4c34468780b04954d05c4e0719b904a8124b1f31ad9c8c36b30240c2d4ed6",
-   "size": 48230,
-   "parts": [
-    "avatar-shards/mutants.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/mutro-botha.jpg",
    "sha256": "8ffa4981c029a0ea5416522630575395de7da1cbab398a91c9a53f1854e50ec9",
    "size": 3076,
@@ -11998,15 +9855,6 @@
    "size": 3109,
    "parts": [
     "avatar-shards/my-ria-h.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/myron.jpg",
-   "sha256": "05fe406633f45ac30eb570f68020d884aebeb78acd2b02ec7531506ba909fd3f",
-   "size": 29125,
-   "parts": [
-    "avatar-shards/myron.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12137,15 +9985,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/nick-legends-of-the-dark-knight.jpg",
-   "sha256": "03e27e25b7323b42f4dd2c2acb2d407921a8c5bfd3a7ba9264bf8307a7711628",
-   "size": 28273,
-   "parts": [
-    "avatar-shards/nick-legends-of-the-dark-knight.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/nick.jpg",
    "sha256": "eaa844f19c8c558fe29e85e9eb3e79d624aff56982fc5a183955735ce0aaae17",
    "size": 3735,
@@ -12160,24 +9999,6 @@
    "size": 4154,
    "parts": [
     "avatar-shards/nicole.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/nigel.jpg",
-   "sha256": "e5eec10c8a048e7f8e5ada43219722ea61a3698bb5001cf903ffb611a00be605",
-   "size": 29758,
-   "parts": [
-    "avatar-shards/nigel.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/night-manager-night-of-the-ninja.jpg",
-   "sha256": "0a90546c5eabc023ece4fe0da1b403a0e9353c5ac89252fced778059dfa6226d",
-   "size": 40672,
-   "parts": [
-    "avatar-shards/night-manager-night-of-the-ninja.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12229,33 +10050,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/nocturna.jpg",
-   "sha256": "61cf38cdfa8fe5ea500df2953abb346fb3678ad5222093976bcdb7dc5eb8af3e",
-   "size": 27168,
-   "parts": [
-    "avatar-shards/nocturna.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/nora-crest.jpg",
-   "sha256": "41f0b2ef844737fc4c58689651ea2c2a454e7a17d1af5a437b1d8b0af5d814d7",
-   "size": 34035,
-   "parts": [
-    "avatar-shards/nora-crest.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/nora-fries.jpg",
-   "sha256": "690e148e627469d329843a946dc89d9159bed6c29620996548060e7f28a781a4",
-   "size": 48856,
-   "parts": [
-    "avatar-shards/nora-fries.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/nora.jpg",
    "sha256": "6180427148f3c6ae042b0d5df969098e5b743e34b14f159029d5c0f572c416db",
    "size": 6789,
@@ -12265,29 +10059,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/norman.jpg",
-   "sha256": "35e652c75e7158f685996aab08619f80f82b2fec8dfa664a4f22388e321867b9",
-   "size": 35136,
-   "parts": [
-    "avatar-shards/norman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/nostromos.jpg",
    "sha256": "dfc1bc313bbe17e27b7a1340dca0aa257f2524939533a052c7c15dd47ac367b9",
    "size": 3593,
    "parts": [
     "avatar-shards/nostromos.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/notchka-and-shaka.jpg",
-   "sha256": "a11f80aa1ed640f1887d7f30beb9d7d01fe72dfb906e64a3d4b2ac4ea9dc042a",
-   "size": 42291,
-   "parts": [
-    "avatar-shards/notchka-and-shaka.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12315,15 +10091,6 @@
    "size": 4643,
    "parts": [
     "avatar-shards/number-one.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/numbers.jpg",
-   "sha256": "ded0f4cbbd8dd15771957a5bf0233d0a385a75d7ae052c18ffcc6bdcebabfcee",
-   "size": 35283,
-   "parts": [
-    "avatar-shards/numbers.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12364,15 +10131,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/office-boy-the-clock-king.jpg",
-   "sha256": "51849861f21e7a2c70cf8062e0081718123ce158d709f7ca1196663ec6fa20b2",
-   "size": 42706,
-   "parts": [
-    "avatar-shards/office-boy-the-clock-king.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/office-boy.jpg",
    "sha256": "917a761956af30784db9feafcd23bc0f7d29e55f5ae8d1e24cfb892b4ab26c31",
    "size": 3676,
@@ -12387,15 +10145,6 @@
    "size": 3102,
    "parts": [
     "avatar-shards/officer-renee-montoya.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/officer-wilkes.jpg",
-   "sha256": "0996987a03fc218ecf5e986108d271e323814dc7254afba1085c8801f2880b76",
-   "size": 21399,
-   "parts": [
-    "avatar-shards/officer-wilkes.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12553,15 +10302,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/palmer.jpg",
-   "sha256": "c36fafec0dc2bb8f5c330a5990a66f429f87da7f0ee633eb3bfc830b4ff00c8b",
-   "size": 29627,
-   "parts": [
-    "avatar-shards/palmer.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/papa-midnite.jpg",
    "sha256": "9157016cc082c4c72e7997eb46acd891d46be0fd48c8713dfda33e7668e683a6",
    "size": 44654,
@@ -12643,15 +10383,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/paunch.jpg",
-   "sha256": "b546eee038412537e5e8f2ae32e3d725c2688489da1069dd85b34a7c3613053d",
-   "size": 30356,
-   "parts": [
-    "avatar-shards/paunch.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/paxton-powers.jpg",
    "sha256": "437c8f222590faa23dfbb851001cd635ce1eaeb55e850babcd42d4c63756d767",
    "size": 3467,
@@ -12679,29 +10410,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/peaches.jpg",
-   "sha256": "51e261afb1840820c9df386c0ec0277f5b79a4f479bf13c8dedba98a744c2426",
-   "size": 25789,
-   "parts": [
-    "avatar-shards/peaches.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/penguin-oswald-cobblepot.jpg",
    "sha256": "ce40b1414f8a168d6d757f115e25ef6e5adfb0d20b74f2d4ea27b677e90ea442",
    "size": 3401,
    "parts": [
     "avatar-shards/penguin-oswald-cobblepot.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/penguin-tnba.jpg",
-   "sha256": "f752554673914378b9e48ab0111c0926bb43a2356434589680253eae4eaa51e1",
-   "size": 42139,
-   "parts": [
-    "avatar-shards/penguin-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12715,24 +10428,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/percival.jpg",
-   "sha256": "286a842d50f22097a74056e6c6ffc6c151850b66b840a9d0d27c224cf9819375",
-   "size": 30056,
-   "parts": [
-    "avatar-shards/percival.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/perfesser.jpg",
-   "sha256": "70579c51951c33535a6b2829c9b5005c3c75f5325bf07860542d51c33cc02f84",
-   "size": 53572,
-   "parts": [
-    "avatar-shards/perfesser.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/perry-white.jpg",
    "sha256": "ad0102875e604825cb1560e0124e06853f0e82b2f6e592b37d85b6fb3cdfb5ad",
    "size": 3368,
@@ -12742,38 +10437,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/perry.jpg",
-   "sha256": "0452957e6a06343088c4c47535f36c60d17b60ce95f4f2d9898fdccae1023328",
-   "size": 49888,
-   "parts": [
-    "avatar-shards/perry.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/persuader.jpg",
    "sha256": "44d79c1283cbbeea3003684eeccfbc954aefeed4e917fc6b7a15d96e15b2f0c3",
    "size": 2960,
    "parts": [
     "avatar-shards/persuader.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/pete-boss-biggis-henchman.jpg",
-   "sha256": "496ef2cf4f0e5a6b8840903a61e0a41a5eaea3022ebdea87342772a5b1785308",
-   "size": 18323,
-   "parts": [
-    "avatar-shards/pete-boss-biggis-henchman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/pete-the-knife-thrower.jpg",
-   "sha256": "59cf01c3d10c4b7c4d57ca1a8d395ea1890d4675ec61a12bb986ad78e8727abf",
-   "size": 45572,
-   "parts": [
-    "avatar-shards/pete-the-knife-thrower.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12868,24 +10536,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/piedmont-police-chief.jpg",
-   "sha256": "91da06b11a065a2b472ff3228c79ad1759c60617a89e76a6f58a6c934d3a3fd7",
-   "size": 38759,
-   "parts": [
-    "avatar-shards/piedmont-police-chief.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/pierce-chapman.jpg",
-   "sha256": "2b265e3d780fa00a4630611da4b06dedc8b0ec84c7c564034a58cbff7a33c0ef",
-   "size": 30995,
-   "parts": [
-    "avatar-shards/pierce-chapman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/pierce.jpg",
    "sha256": "8872f4522574eac14c0f3ca82c098fb9b674b8ea4cb9d512daf1d1836e34c825",
    "size": 3210,
@@ -12918,15 +10568,6 @@
    "size": 4989,
    "parts": [
     "avatar-shards/pilot.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/plant-creatures.jpg",
-   "sha256": "5618b61fa8038e67e9b6284249749aee2703a09e62db5d935338b867ad509c33",
-   "size": 44811,
-   "parts": [
-    "avatar-shards/plant-creatures.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -12967,15 +10608,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/poison-ivy-tnba.jpg",
-   "sha256": "0090d73cc1d4a32095e57a13d5032a470f90ed6e53a4fd0c9f5606e75d48f333",
-   "size": 32379,
-   "parts": [
-    "avatar-shards/poison-ivy-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/poker-player.jpg",
    "sha256": "6ff99ce787b2428283c6d04aa97ed836a9456f10e40381aefa59391f8ce3fdda",
    "size": 2908,
@@ -12990,24 +10622,6 @@
    "size": 37439,
    "parts": [
     "avatar-shards/polecat-perkins.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/police-blimp-co-pilot.jpg",
-   "sha256": "6f381d125ae099c270bf4cd6908672cb1c8f60ab03a421579024efd675f14df5",
-   "size": 35079,
-   "parts": [
-    "avatar-shards/police-blimp-co-pilot.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/police-blimp-pilot.jpg",
-   "sha256": "199ca0d3ae09037f78193ea28c625d1aac6f5b068dd39f967b39f56c3969dc82",
-   "size": 34287,
-   "parts": [
-    "avatar-shards/police-blimp-pilot.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13089,15 +10703,6 @@
    "size": 3685,
    "parts": [
     "avatar-shards/principal-nakamura.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/prison-guard-birds-of-a-feather.jpg",
-   "sha256": "2c403b26f4d8346f6a649afae3f48dab88c5ffbe84619519baa62a9ec0f2ec0e",
-   "size": 39728,
-   "parts": [
-    "avatar-shards/prison-guard-birds-of-a-feather.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13332,24 +10937,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/r-newman.jpg",
-   "sha256": "77463e1ed145c18902be716dcfc3977844761040ad7a147a2493f422e48e5018",
-   "size": 36852,
-   "parts": [
-    "avatar-shards/r-newman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/ra-s-al-ghul-s-henchmen-showdown.jpg",
-   "sha256": "3ae41c1e28b896d46820581af859d4f7f7174e50cc19ea3772fe820e5b9f7e11",
-   "size": 59285,
-   "parts": [
-    "avatar-shards/ra-s-al-ghul-s-henchmen-showdown.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/ra-s-al-ghul.jpg",
    "sha256": "ade56f5ec2696b74daf92e3175af9c77f50c972827d2f7507719ec91b8fd6af7",
    "size": 3841,
@@ -13422,15 +11009,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/randa-duane.jpg",
-   "sha256": "0e29db0963975811957ce01ddb18ad8bcf7aa8e7dd46b9ea2db8fa93f8231d71",
-   "size": 40933,
-   "parts": [
-    "avatar-shards/randa-duane.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/randa.jpg",
    "sha256": "8cd9dcac8161bfdf7b19ee2f1d851e4751e180ce8c3a386b472fdca40325008a",
    "size": 3125,
@@ -13485,15 +11063,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/real-estate-agent-moon-of-the-wolf.jpg",
-   "sha256": "0bfd56cda93c5bee2aecc153675efa023a4eda6f81747fe1061f3159965d5056",
-   "size": 46624,
-   "parts": [
-    "avatar-shards/real-estate-agent-moon-of-the-wolf.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/real-jekko.jpg",
    "sha256": "aad84cb5c384b14cd512917d7d8e28e45635f7f698cd0311d5794ba021a498d6",
    "size": 4745,
@@ -13517,24 +11086,6 @@
    "size": 3742,
    "parts": [
     "avatar-shards/receptionist.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/red-claw-s-first-henchmen.jpg",
-   "sha256": "de68dffd8b3266a477bb22b30d9f7e4981a284d19b90ee2a165fad910f13b376",
-   "size": 33238,
-   "parts": [
-    "avatar-shards/red-claw-s-first-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/red-claw-s-london-gang-the-lion-and-the-unicorn.jpg",
-   "sha256": "a94b5b9c6feb5891b3a4726d1b8cdfda10d1208d7f017e6cd5687f922061376a",
-   "size": 54970,
-   "parts": [
-    "avatar-shards/red-claw-s-london-gang-the-lion-and-the-unicorn.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13593,24 +11144,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/ren-e-montoya-tnba.jpg",
-   "sha256": "e523e202e5a3c3e2cfd72e22a4527b0a793ab291d5546f49ff716a9c7a7ee33d",
-   "size": 64703,
-   "parts": [
-    "avatar-shards/ren-e-montoya-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/ren-e-montoya.jpg",
-   "sha256": "52cdfe40839c4aaebb4dbc94bb87faf357a6583b01ff365590a474516fb1dec1",
-   "size": 59746,
-   "parts": [
-    "avatar-shards/ren-e-montoya.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/renee-montoya.jpg",
    "sha256": "b39373c51664ac03955c9cdddf6d6ab0179a71326480e84d3832f3edb5bbe4c9",
    "size": 32801,
@@ -13656,15 +11189,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/reporter-appointment-in-crime-alley.jpg",
-   "sha256": "f7db6c6fcd44106b9d41ee94c2ad014a877f9608ad32277b491193a3d8d1bfb7",
-   "size": 52797,
-   "parts": [
-    "avatar-shards/reporter-appointment-in-crime-alley.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/reporter-latonya-choi.jpg",
    "sha256": "da16d1fc238f85da6f676ffd7c7bb6c2588016eac74682d2d4a5a396de2b3645",
    "size": 3369,
@@ -13674,29 +11198,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/reporter-perchance-to-dream.jpg",
-   "sha256": "60378b7f45dc4a1fb88f81a768432abbd272b279acfb104fc1d692a71b6b6c0d",
-   "size": 41494,
-   "parts": [
-    "avatar-shards/reporter-perchance-to-dream.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/reporter.jpg",
    "sha256": "cad1b72f5b0795652a54d2ed2752943dfa17460fa862ab297249f08e12976728",
    "size": 4203,
    "parts": [
     "avatar-shards/reporter.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/reporters-mask-of-the-phantasm.jpg",
-   "sha256": "d205531a9ac12822eef55b99b33e0ca2fbab4d56e0d59ba906d59c13625df705",
-   "size": 60826,
-   "parts": [
-    "avatar-shards/reporters-mask-of-the-phantasm.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13733,15 +11239,6 @@
    "size": 2673,
    "parts": [
     "avatar-shards/rhino.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/rich-woman-christmas-with-the-joker.jpg",
-   "sha256": "f907f16f0edc16ad67dc1d92133fdb07e85997fc38425d3dcbe917e6864a06fa",
-   "size": 51263,
-   "parts": [
-    "avatar-shards/rich-woman-christmas-with-the-joker.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13810,15 +11307,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/rick-gale.jpg",
-   "sha256": "84fe7b55783afa18c1cc1364e7e34c8e9bf6a540babe374b5ed25230bb79c50b",
-   "size": 39142,
-   "parts": [
-    "avatar-shards/rick-gale.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/rick-wilson.jpg",
    "sha256": "54823975619e6bfc23afd9abc21e96df1896f1f0e9b8f8a7bb1280bebbac726c",
    "size": 4363,
@@ -13851,15 +11339,6 @@
    "size": 3570,
    "parts": [
     "avatar-shards/riddler-edward-nigma.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/riddler-s-first-henchmen.jpg",
-   "sha256": "49b554ebbe1282d9ea386b8ab68d36ca0e92184fcbb5a44f5bc6f636d9d1d4f7",
-   "size": 41379,
-   "parts": [
-    "avatar-shards/riddler-s-first-henchmen.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -13914,33 +11393,6 @@
    "size": 3042,
    "parts": [
     "avatar-shards/robber.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/robbers-a-bullet-for-bullock.jpg",
-   "sha256": "ed35041dfe336b6735953d9e40c3dc375043e12de92844712b3898b030e4d14a",
-   "size": 45121,
-   "parts": [
-    "avatar-shards/robbers-a-bullet-for-bullock.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/robbers-his-silicon-soul.jpg",
-   "sha256": "cb6c61ac4ad9fdbadb83cdea5f01da97bca8743ce4b5aae649e92b6b2aacb072",
-   "size": 24722,
-   "parts": [
-    "avatar-shards/robbers-his-silicon-soul.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/robbers-mask-of-the-phantasm.jpg",
-   "sha256": "5310563cd1d559aa58ae824409cfbd9b02df6f463e48a4727efb562de7c31e6c",
-   "size": 34705,
-   "parts": [
-    "avatar-shards/robbers-mask-of-the-phantasm.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14004,15 +11456,6 @@
    "size": 3265,
    "parts": [
     "avatar-shards/robin-tim-drake.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/robin-tnba.jpg",
-   "sha256": "45e4e35c3ef191496e5dd0f09a39c25e7cd50c0895c06aa75d4787308677acd9",
-   "size": 35798,
-   "parts": [
-    "avatar-shards/robin-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14098,47 +11541,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/rocky-ballantine.jpg",
-   "sha256": "3cf806aee35bfa28a0c00453b8523a0256fd49ea6f827b21b462acdd2c1dc742",
-   "size": 66333,
-   "parts": [
-    "avatar-shards/rocky-ballantine.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/rogue.jpg",
    "sha256": "0b2a3d343bf6f1c31d2069abc3c826ac25b08bd66d35a6ba44ccdef03181e279",
    "size": 7491,
    "parts": [
     "avatar-shards/rogue.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/roland-daggett-s-henchmen-batgirl-returns.jpg",
-   "sha256": "868cc50761d1f20557169acff7077f0ce5e2ff3515cf6118dc11c5ba87277e69",
-   "size": 36147,
-   "parts": [
-    "avatar-shards/roland-daggett-s-henchmen-batgirl-returns.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/roland-daggett-s-henchmen.jpg",
-   "sha256": "2a997d8132af71e6d4c7118e2727d8d63ae2da9221ba9165a8ecdf05c39aafde",
-   "size": 35961,
-   "parts": [
-    "avatar-shards/roland-daggett-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/roland-daggett-s-third-henchman.jpg",
-   "sha256": "59d71c26fea5e0c075b932c0c663cee09e18b9d3b5c97740c29a7bdcf091fb42",
-   "size": 32993,
-   "parts": [
-    "avatar-shards/roland-daggett-s-third-henchman.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14170,29 +11577,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/rosie.jpg",
-   "sha256": "7ff7a25add11267f91f16fa1d1a135953b686798e70db648bfd4c7c80818c794",
-   "size": 25554,
-   "parts": [
-    "avatar-shards/rosie.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/ross-darren.jpg",
    "sha256": "12b959ba49bbdccdcc1dd6bc6e6dc215789715bc0e24421d021bd142cc329c27",
    "size": 4773,
    "parts": [
     "avatar-shards/ross-darren.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/rossum-duplicant.jpg",
-   "sha256": "ea2c2882172fcdb56f67244b7915b3e0cf3c8a7bbf0a6ce2addbbb0f2b3287f6",
-   "size": 57291,
-   "parts": [
-    "avatar-shards/rossum-duplicant.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14224,15 +11613,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/rudy-lovell.jpg",
-   "sha256": "b8d582ea13855dcced698c06bb8cf02092d58859b3f243f459f2e498569f0ccb",
-   "size": 40577,
-   "parts": [
-    "avatar-shards/rudy-lovell.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/rumor.jpg",
    "sha256": "ac50e10291dc58f988b5b1d4877ea760b0aee64d9650e04c29c9f8e3cc157a0b",
    "size": 2728,
@@ -14251,47 +11631,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/rupert-thorne-s-first-henchmen.jpg",
-   "sha256": "d95ae34ba708e65019dc0ef7ec1ed42b5867bb412b4a5193a873e34430e9954c",
-   "size": 41996,
-   "parts": [
-    "avatar-shards/rupert-thorne-s-first-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/rupert-thorne-s-henchmen-shadow-of-the-bat.jpg",
-   "sha256": "5de41155106c690ca17b6b8e4895a6a7b947c09abf078c70bf9566b0e714da06",
-   "size": 28832,
-   "parts": [
-    "avatar-shards/rupert-thorne-s-henchmen-shadow-of-the-bat.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/rupert-thorne-s-henchmen-vendetta.jpg",
-   "sha256": "d633fac6e6c19f9e2502a8a8ef2b5dc6ab25cc4b26cbfc3abd583601a60988e3",
-   "size": 26637,
-   "parts": [
-    "avatar-shards/rupert-thorne-s-henchmen-vendetta.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/rupert-thorne.jpg",
    "sha256": "a867e9f88c39011a6f7d14cea7dcb464d24d9a31478fdadcfc2b52dd12ab354d",
    "size": 2960,
    "parts": [
     "avatar-shards/rupert-thorne.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/rusty.jpg",
-   "sha256": "a73ef43596fcd7ab5267e85df0a846b3a6ea318266dd5148b578d74f918439d6",
-   "size": 42765,
-   "parts": [
-    "avatar-shards/rusty.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14342,24 +11686,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/salvatore-valestra.jpg",
-   "sha256": "9d783fe49c5303f2218d78bcb1f94319f6c6d1bec4ee756f57090b02bf76a1a5",
-   "size": 54743,
-   "parts": [
-    "avatar-shards/salvatore-valestra.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/salvo-smith.jpg",
-   "sha256": "5fa761aec982c5b039ac972be8a23516d4f835f57f3b95eaac4758cb0af0a567",
-   "size": 39694,
-   "parts": [
-    "avatar-shards/salvo-smith.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/salvo.jpg",
    "sha256": "c83e151aa3af6e2070aac61820a4d6eff13d3817a00d6590eada01cabf2129e2",
    "size": 3952,
@@ -14383,15 +11709,6 @@
    "size": 3795,
    "parts": [
     "avatar-shards/sam-lane.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/sam-pryor.jpg",
-   "sha256": "897ff5dbb5959c5b9cbbe9b505d511f13a39979278a30879875ce1fa483f449d",
-   "size": 23582,
-   "parts": [
-    "avatar-shards/sam-pryor.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14543,42 +11860,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/scarecrow-s-henchmen-dreams-in-darkness.jpg",
-   "sha256": "8390f855065a3f97a2c4a28cf8f1616b2490a03f8dd87d562180537879a56c1d",
-   "size": 47164,
-   "parts": [
-    "avatar-shards/scarecrow-s-henchmen-dreams-in-darkness.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/scarecrow-s-henchmen-never-fear.jpg",
-   "sha256": "b68b9c9c0f32f0eaf392e864a31d0e9dc18ecda75265f4e7e4ad763bdbb5e0ed",
-   "size": 34795,
-   "parts": [
-    "avatar-shards/scarecrow-s-henchmen-never-fear.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/scarecrow-tnba.jpg",
-   "sha256": "36cdf5881ee61bbf156952015a8f7e7c09ce69eff487d230aa7ff8df996a5664",
-   "size": 33042,
-   "parts": [
-    "avatar-shards/scarecrow-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/scarface-thug.jpg",
-   "sha256": "890fc902a8defb0a61531d7c12469aa0cf416abc2779d407687e29a4fe2c97fb",
-   "size": 29567,
-   "parts": [
-    "avatar-shards/scarface-thug.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/scarface.jpg",
    "sha256": "ff065eee1db0cb4f5dc330fc191b31bd826e8175c6d54b533ddc6b03ed691cf9",
    "size": 3581,
@@ -14651,15 +11932,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/scrap.jpg",
-   "sha256": "628d4a203a7b55148d1017acff31596c5e0cd22a58e5d1f8782afa0cdcac85f9",
-   "size": 28210,
-   "parts": [
-    "avatar-shards/scrap.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sean-miller.jpg",
    "sha256": "143d469c4c8cff6a68186c46c0d8ccdca882d5abba7de3f4922d46b73f93bd19",
    "size": 3884,
@@ -14714,110 +11986,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/security-guard-cold-comfort.jpg",
-   "sha256": "ddcfef01691e4165290eb925f2661bd1603e072b3959308135aad872aa94c41d",
-   "size": 25546,
-   "parts": [
-    "avatar-shards/security-guard-cold-comfort.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-if-youre-so-smart-why-arent-you-rich.jpg",
-   "sha256": "c4d10f5e303390534e7d3ec91edfc32e22650c92b01c16d695e9dd7f7e696c8c",
-   "size": 39468,
-   "parts": [
-    "avatar-shards/security-guard-if-youre-so-smart-why-arent-you-rich.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-legends-of-the-dark-knight.jpg",
-   "sha256": "9eb86f1a05bea90dd6fef097fd753577b4a2e06dadb816d93e21dee9d40f8e53",
-   "size": 33249,
-   "parts": [
-    "avatar-shards/security-guard-legends-of-the-dark-knight.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-mask-of-the-phantasm.jpg",
-   "sha256": "b6c78a3c45c1a63d36410612058c44ce7480b9c6cd77c607211da3772dbef190",
-   "size": 41594,
-   "parts": [
-    "avatar-shards/security-guard-mask-of-the-phantasm.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-mudslide.jpg",
-   "sha256": "adf0c21cfc84e70b64d8800fb82ae3ac9a2401916f4bb1cd89eae34c55901e51",
-   "size": 36323,
-   "parts": [
-    "avatar-shards/security-guard-mudslide.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-night-of-the-ninja.jpg",
-   "sha256": "4692eda297f259c86b4be489109d1f3c3261d24546db9af315df0a891bb14547",
-   "size": 37623,
-   "parts": [
-    "avatar-shards/security-guard-night-of-the-ninja.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-nothing-to-fear.jpg",
-   "sha256": "38d27753982ffe5a29c9eb0ffb521aa5cde58521948e20d1bcdd79bace88bfdf",
-   "size": 33318,
-   "parts": [
-    "avatar-shards/security-guard-nothing-to-fear.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-on-leather-wings.jpg",
-   "sha256": "3158b05c8d5edf5246e044ab4c4e038789a48961c1c8749b28e1c75da3172014",
-   "size": 31485,
-   "parts": [
-    "avatar-shards/security-guard-on-leather-wings.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/security-guard-see-no-evil.jpg",
-   "sha256": "57551b97f6b926314fb319d83a67f60244a46e0ca2b7adca8f57ffd7fda65850",
-   "size": 40390,
-   "parts": [
-    "avatar-shards/security-guard-see-no-evil.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/security-guard.jpg",
    "sha256": "f111f3aa7621ed007d111c59d44a9752581afcb48a2a8d3b62e2b611613a475c",
    "size": 3364,
    "parts": [
     "avatar-shards/security-guard.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/senator-eric-chandler.jpg",
-   "sha256": "9470162e82d6247b397e43b216e8da2365e6fd10cd2aeb4fe2b9fad3f73422d2",
-   "size": 30629,
-   "parts": [
-    "avatar-shards/senator-eric-chandler.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/senator-finch.jpg",
-   "sha256": "f16cb3868f89d442854f93440344004ddf2d6aba614912eef3a85fbfd7694ace",
-   "size": 34063,
-   "parts": [
-    "avatar-shards/senator-finch.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14885,15 +12058,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/seymour-grey.jpg",
-   "sha256": "7b47528a4b851d7d1d6da8627abefa4ce6291981df988c9fa0dd882304965211",
-   "size": 29629,
-   "parts": [
-    "avatar-shards/seymour-grey.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sgt-rock.jpg",
    "sha256": "4a3f50e316a0c0c333f498b11439c5571674da99a8198799c126a99f32a7a48f",
    "size": 3203,
@@ -14928,15 +12092,6 @@
    "size": 2270,
    "parts": [
     "avatar-shards/shadow-agent.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/shadow-agents.jpg",
-   "sha256": "e21f82d4aab3636f6e10dc80471f1b972dc0576a6f0e1fd85f8c9179d14453d1",
-   "size": 33013,
-   "parts": [
-    "avatar-shards/shadow-agents.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -14995,33 +12150,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/shaugnessy-s-manager.jpg",
-   "sha256": "86b795061ebefee2c2c4ccda3a4ca543cc26f4a18339355b55e9bafa093aaece",
-   "size": 61414,
-   "parts": [
-    "avatar-shards/shaugnessy-s-manager.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/shaugnessy-s-patrons.jpg",
-   "sha256": "bf6f987806738d1ede30c50e1073b4f74f93d60cdc37143b3da0fabadb7feb6e",
-   "size": 43589,
-   "parts": [
-    "avatar-shards/shaugnessy-s-patrons.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/sheldon-fallbrook.jpg",
-   "sha256": "0c0913b9dd152f906033173e7a15097aa6a876050bc1d05e4d616833efb96e11",
-   "size": 39485,
-   "parts": [
-    "avatar-shards/sheldon-fallbrook.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sheldrake.jpg",
    "sha256": "5c8e376b9a1dbe42caad992f21fcff6e2c433665015b4dc225228f86c8162e70",
    "size": 3228,
@@ -15049,15 +12177,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/sherman-grant.jpg",
-   "sha256": "e26e7d86e24cfda1eb2d817de67610b8a2d54d89a8ae8fb127931fa3e4b0d757",
-   "size": 53647,
-   "parts": [
-    "avatar-shards/sherman-grant.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sherman.jpg",
    "sha256": "0bb1ac9a2b16462f1ea177b035e36aa92fb272cb974a8a05ca4ed9c702ee6f3a",
    "size": 4948,
@@ -15081,15 +12200,6 @@
    "size": 3662,
    "parts": [
     "avatar-shards/shifter.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/shifty-drake.jpg",
-   "sha256": "ce129e1668d27945eeeca404369dd9dcb04686cf05062cd1a7b884a6c3b4d3ed",
-   "size": 42318,
-   "parts": [
-    "avatar-shards/shifty-drake.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15144,15 +12254,6 @@
    "size": 3354,
    "parts": [
     "avatar-shards/sid.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/sidney-debris.jpg",
-   "sha256": "aa79f522f8dafa996e601dc028b62ce7d0a8e5b74db4ae0d5eed40b2f733bae0",
-   "size": 34635,
-   "parts": [
-    "avatar-shards/sidney-debris.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15238,24 +12339,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/simon.jpg",
-   "sha256": "2b209552fb19418c67cc5e6900c9e7b5775219a8cba014af3fbe3667b0bc56c1",
-   "size": 38606,
-   "parts": [
-    "avatar-shards/simon.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/simone.jpg",
-   "sha256": "ffcac6f382a97225d747a14bbba0108228f6db5f8f24f33f99fb82e2c4081de7",
-   "size": 37148,
-   "parts": [
-    "avatar-shards/simone.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sinestro.jpg",
    "sha256": "87c0bada440376a1083491068b5da51709f4636e0c0d1c5af68e51b32086b46a",
    "size": 3627,
@@ -15274,29 +12357,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/sitka.jpg",
-   "sha256": "369414d7e13b273a453f5cfef3d31fc95fcb1aad41c23505c2f4e761615eaa2e",
-   "size": 52741,
-   "parts": [
-    "avatar-shards/sitka.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/six-armed-spider-man.jpg",
    "sha256": "d5248f1cd5604dc889a1a5484110378a25861b4932de2be45312c74d80b43703",
    "size": 4665,
    "parts": [
     "avatar-shards/six-armed-spider-man.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/skaz.jpg",
-   "sha256": "422d3b4ba3eb8db8d83c1c3a121fa880a817f1c12e23cd8d896284a8f250218c",
-   "size": 25060,
-   "parts": [
-    "avatar-shards/skaz.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15360,15 +12425,6 @@
    "size": 2730,
    "parts": [
     "avatar-shards/smoke.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/snap.jpg",
-   "sha256": "4f5878eaf5730e0c4ccd3a59c5106153d08865a2aaa8768ac58cd6100d908225",
-   "size": 38499,
-   "parts": [
-    "avatar-shards/snap.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15454,15 +12510,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/sonia-alcana.jpg",
-   "sha256": "3ce55d9100160f2d60ecb4439d6bb0e133caac5bb04f6970d0f989eb7a8623ad",
-   "size": 40006,
-   "parts": [
-    "avatar-shards/sonia-alcana.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/sons-of-batman.jpg",
    "sha256": "8344e9eade5f830aadaf00728d328f3c3c392b59e8f3bcb2ac3058638de78cd2",
    "size": 77090,
@@ -15526,15 +12573,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/spider-conway.jpg",
-   "sha256": "216de51d3972dae730a305812116565624c6128a91c9da8fc1738c76c7208f40",
-   "size": 35437,
-   "parts": [
-    "avatar-shards/spider-conway.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/spider-man-peter-parker.jpg",
    "sha256": "1f6cfa1af995119c949f6f39f9411c5654a4ebfdcadf7c8efd52034f3e7e641f",
    "size": 6064,
@@ -15585,15 +12623,6 @@
    "size": 2027,
    "parts": [
     "avatar-shards/sports-announcer.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/sports-store-owner-perchance-to-dream.jpg",
-   "sha256": "f3e9b4e85bf5cd77c81b5d05ae900a71551757c934f987827fb4583f6f16abfe",
-   "size": 32177,
-   "parts": [
-    "avatar-shards/sports-store-owner-perchance-to-dream.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15652,15 +12681,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/stacked-deck-patrons.jpg",
-   "sha256": "4b2d19b585b0ca6102fdce11bfe3669a4b3a7845cd3e15476e95bf66d89595bc",
-   "size": 34153,
-   "parts": [
-    "avatar-shards/stacked-deck-patrons.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/stalker.jpg",
    "sha256": "b8f1a05c01733a5c0928549f9a3da35ee6fcadc0f6b8f1a5508cc8bc5f9357e0",
    "size": 4684,
@@ -15693,15 +12713,6 @@
    "size": 3250,
    "parts": [
     "avatar-shards/stand-owner.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/stanton-vreeland.jpg",
-   "sha256": "ac7dac24d7cbaa7a227c81d83c61ed85702edb5f2e7155b9862738a157e17191",
-   "size": 39072,
-   "parts": [
-    "avatar-shards/stanton-vreeland.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15742,15 +12753,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/stash.jpg",
-   "sha256": "fea4c3558583bcc41f7861d15a548241f0a4306149be293fc2b35e220ef5fabd",
-   "size": 26032,
-   "parts": [
-    "avatar-shards/stash.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/static-virgil-hawkins.jpg",
    "sha256": "ef1ca6468b8bbe76f718aa24a5b3b5cf6bafd692516280a04f59b2a46fb2799d",
    "size": 4223,
@@ -15774,15 +12776,6 @@
    "size": 3612,
    "parts": [
     "avatar-shards/steel-john-henry-irons.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/stefan-parry.jpg",
-   "sha256": "1aeff41793a2cadad02055cb1823372a608278aa9f6d29335cbe7a959de23e6e",
-   "size": 109543,
-   "parts": [
-    "avatar-shards/stefan-parry.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15841,24 +12834,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/stevedore.jpg",
-   "sha256": "259525114511818eca30ebacaac9929d8c82749149e528864fa86c47815772db",
-   "size": 40690,
-   "parts": [
-    "avatar-shards/stevedore.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/steven-carlyle.jpg",
-   "sha256": "55fa9311b00a97cb3f94cf56847155ce466b469a4211a0889e898715608579c7",
-   "size": 36129,
-   "parts": [
-    "avatar-shards/steven-carlyle.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/stick.jpg",
    "sha256": "cc899920fcd08f05f9e0fb918e68d20232ee3cae4ba107cb6f8d885f0d3c8dee",
    "size": 5389,
@@ -15868,29 +12843,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/stockholders-what-is-reality.jpg",
-   "sha256": "c41049dc717c406963f77eb4438b48bb516f7ee502ef43046b9704cc78e56bdf",
-   "size": 51602,
-   "parts": [
-    "avatar-shards/stockholders-what-is-reality.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/stompa.jpg",
    "sha256": "60835a841f774416e7ea30c5fd5a6bd81a8e95376ed19cba4874da748b576eb0",
    "size": 4273,
    "parts": [
     "avatar-shards/stompa.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/stonegate-escapee.jpg",
-   "sha256": "a868aef30800df13dbd2790baaa97cba7dd73b8351e6bd66e6f9a4824035a879",
-   "size": 48223,
-   "parts": [
-    "avatar-shards/stonegate-escapee.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -15931,24 +12888,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/stranger-robin-s-reckoning.jpg",
-   "sha256": "0c1b0010e12d332544a1080574900349762ac0feb15db5ec6a9a319e62af840e",
-   "size": 32654,
-   "parts": [
-    "avatar-shards/stranger-robin-s-reckoning.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/street-vendor-mask-of-the-phantasm.jpg",
-   "sha256": "33dcb37e2734eed67cc9815256e9732f55b1ee678d21c250a5ce8804ba48ed30",
-   "size": 35593,
-   "parts": [
-    "avatar-shards/street-vendor-mask-of-the-phantasm.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/strongman.jpg",
    "sha256": "719ee4b70736098556e9479e3f31ab926562c1e6babfc531c6fa28e126d681be",
    "size": 3038,
@@ -15963,24 +12902,6 @@
    "size": 3554,
    "parts": [
     "avatar-shards/student.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/submarine-crew-subzero.jpg",
-   "sha256": "c1cd99ece35b0412e78ec92bd4e455ded1fdb242a5512d986675c9e7187466df",
-   "size": 56195,
-   "parts": [
-    "avatar-shards/submarine-crew-subzero.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/subzero-characters.jpg",
-   "sha256": "2d73dcf1410f005d3886af645f9d58d4371177b88f05361d9b1f2e128d6b72d1",
-   "size": 36027,
-   "parts": [
-    "avatar-shards/subzero-characters.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16075,38 +12996,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/susan.jpg",
-   "sha256": "17414a1715bfa2480405d89a4cbaa98573f4a7a82793d77966d4f0e1f6d76ea7",
-   "size": 28038,
-   "parts": [
-    "avatar-shards/susan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/swamp-thing.jpg",
    "sha256": "ff62a08c1783e8bdbf5c03f4303cb6c025f2eb512f0f13201217cd8ff70bd741",
    "size": 19722,
    "parts": [
     "avatar-shards/swamp-thing.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/swat-leader-appointment-in-crime-alley.jpg",
-   "sha256": "c4b6ef65e3179ed5886c30a4779d130458fa7ba07dd4923f6a33e2488959404d",
-   "size": 32225,
-   "parts": [
-    "avatar-shards/swat-leader-appointment-in-crime-alley.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/swat-officer-mask-of-the-phantasm.jpg",
-   "sha256": "64cfc7d396158a718bbe603c9c8b06382bf7f3870cfeceb441fbb052f82d0a1a",
-   "size": 52204,
-   "parts": [
-    "avatar-shards/swat-officer-mask-of-the-phantasm.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16174,15 +13068,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/talia.jpg",
-   "sha256": "950af405e9373151a4948e395709328a8087ca3755957bfe0a6a30422f83001a",
-   "size": 32699,
-   "parts": [
-    "avatar-shards/talia.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/talon.jpg",
    "sha256": "588d98e6c23cb6b0d6b4f19328253a7093b2186d78f947cf1e0c3f00cf30b57f",
    "size": 7298,
@@ -16228,15 +13113,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/team-doctor-fear-of-victory.jpg",
-   "sha256": "04a9e514bf33b5b912206a84783d5fecfa8ed59c20af6c9b2eb72d5c35c80687",
-   "size": 41692,
-   "parts": [
-    "avatar-shards/team-doctor-fear-of-victory.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/tech-2.jpg",
    "sha256": "0cfac4a644a882eee5c1037223fd70bc587c5d652a8310e613878617c816fb02",
    "size": 4448,
@@ -16264,29 +13140,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/teddy-lupus.jpg",
-   "sha256": "15736761ff26ba97d833ad5d5fbf19858348b90dd221e6a1bdb9fc3949568c34",
-   "size": 43137,
-   "parts": [
-    "avatar-shards/teddy-lupus.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/teddy.jpg",
    "sha256": "86dd9188e4cac4d8b446d387b4ebd53bc9a6a72b829a3930f05fc2ad7ccaf65c",
    "size": 3573,
    "parts": [
     "avatar-shards/teddy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/teekl.jpg",
-   "sha256": "5ce7cd649dbb890f5c597763468f8bfea7af1de41cf23e46a00c6d4fac239fb0",
-   "size": 31267,
-   "parts": [
-    "avatar-shards/teekl.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16309,38 +13167,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/teenage-boys-the-underdwellers.jpg",
-   "sha256": "7275bbc4cd72f65cb15f85361c0caf04f0b32f6233f4cfd2af9698fcc8569a6c",
-   "size": 41537,
-   "parts": [
-    "avatar-shards/teenage-boys-the-underdwellers.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/telegram-boy-fear-of-victory.jpg",
-   "sha256": "793ed203bb56c81cc74662ffefcd25cd55de1da7ec546d55f99e409eb1f6678a",
-   "size": 30051,
-   "parts": [
-    "avatar-shards/telegram-boy-fear-of-victory.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/temblor.jpg",
    "sha256": "8a99de99185851a4916bbad5edeee69bda2a364951345f5c08c11ea47e4f23da",
    "size": 3751,
    "parts": [
     "avatar-shards/temblor.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/temple-fugate-s-attorney.jpg",
-   "sha256": "c1e1548402063daae029f72d77c686e2914e3c9ce120ade0f3628e04eeaa0c84",
-   "size": 21156,
-   "parts": [
-    "avatar-shards/temple-fugate-s-attorney.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16417,65 +13248,11 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/the-boss.jpg",
-   "sha256": "445bac1854803e92206f5f00b39a172243988a22da0cc91d2ba2d9623cf3de77",
-   "size": 13841,
-   "parts": [
-    "avatar-shards/the-boss.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-chemist.jpg",
-   "sha256": "ebf1e73da80090e14241b2e2c727b9f0abb2596dcfde45114cdd9b83dbe1760a",
-   "size": 34275,
-   "parts": [
-    "avatar-shards/the-chemist.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-creeper.jpg",
-   "sha256": "cb00d95be84b864f67277df57a08ced475b4db17658a4486d7dca67d818c601f",
-   "size": 53382,
-   "parts": [
-    "avatar-shards/the-creeper.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-interrogator.jpg",
-   "sha256": "01f4f491ad79b7e49830517e6e615e466bc77d666e8ea00160868169f1473855",
-   "size": 43422,
-   "parts": [
-    "avatar-shards/the-interrogator.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-judge.jpg",
-   "sha256": "d707891cbd6bcea5dcf3f2895f3b997c3d6b1ce42cd472986e44a411b7900cd1",
-   "size": 35039,
-   "parts": [
-    "avatar-shards/the-judge.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/the-mad-bomber.jpg",
    "sha256": "f80f9f872eb9915bd72525fe93e357a631309ce1f9c775bd62f47ed66d38cd38",
    "size": 11608,
    "parts": [
     "avatar-shards/the-mad-bomber.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-mad-hatter-tnba.jpg",
-   "sha256": "d0f82884651b3dc3d2d2932dcbae9db58e7ffec6a5132fba85f81d454bf5fdab",
-   "size": 38541,
-   "parts": [
-    "avatar-shards/the-mad-hatter-tnba.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16494,24 +13271,6 @@
    "size": 31153,
    "parts": [
     "avatar-shards/the-ray.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-riddler-tnba.jpg",
-   "sha256": "2aa55d64c1a95ef2edf9d4d30436ebe8c42e032afc81a2ba86af031361c60c31",
-   "size": 31940,
-   "parts": [
-    "avatar-shards/the-riddler-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-sewer-king.jpg",
-   "sha256": "45ade027351e4f4836e5aceef3fb276eb614b4083a0e2fd160248d5e8b9dcd95",
-   "size": 38349,
-   "parts": [
-    "avatar-shards/the-sewer-king.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16543,24 +13302,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/the-ventriloquist-and-scarface-tnba.jpg",
-   "sha256": "cc5eabdc49fa901cc41d9ee90f9d1f85ad0512c1848a73c69fa7b8cbae809232",
-   "size": 60119,
-   "parts": [
-    "avatar-shards/the-ventriloquist-and-scarface-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/the-ventriloquist-and-scarface.jpg",
-   "sha256": "536fcaf13ae61c5073e2dd4fcdeb62c6bd541675f2a4d0d290a6d24f20217feb",
-   "size": 34299,
-   "parts": [
-    "avatar-shards/the-ventriloquist-and-scarface.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/the-whizzer.jpg",
    "sha256": "6c3a48a96a58f54651345627dc6c6ee7f70eac8f9d84a83acf0fcf4f099906fa",
    "size": 5835,
@@ -16584,15 +13325,6 @@
    "size": 2757,
    "parts": [
     "avatar-shards/thomas-blake.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thomas-jackson.jpg",
-   "sha256": "5a542b4ca87f402458c3ea162703a8776c3dc4abe6a39fabe6def92cea6a49f4",
-   "size": 33398,
-   "parts": [
-    "avatar-shards/thomas-jackson.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16651,60 +13383,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/thugs-be-a-clown.jpg",
-   "sha256": "b646ad5ff88489ee058909b56b7620e4daf0d6abdbad80b7b4641b2989e4a6f5",
-   "size": 47797,
-   "parts": [
-    "avatar-shards/thugs-be-a-clown.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thugs-birds-of-a-feather.jpg",
-   "sha256": "9be9fe6a736fbd99d9c0c32290e37819976f8b543768d42975317223a0c0b96f",
-   "size": 43606,
-   "parts": [
-    "avatar-shards/thugs-birds-of-a-feather.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thugs-p-o-v.jpg",
-   "sha256": "8ebbab11f41abdd750e33624212c2d080cc3d966c574ccc750896959dcd644bb",
-   "size": 23335,
-   "parts": [
-    "avatar-shards/thugs-p-o-v.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thugs-pilot.jpg",
-   "sha256": "f66f93f86134475755835c7250d7985d3b56563d36c2584e60c74b27f78cb507",
-   "size": 46037,
-   "parts": [
-    "avatar-shards/thugs-pilot.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thugs-robin-s-reckoning.jpg",
-   "sha256": "bc2d925ec8be0f42acf2e262257802542c8c9eba9ad056318b6b62313c31fbea",
-   "size": 43065,
-   "parts": [
-    "avatar-shards/thugs-robin-s-reckoning.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/thugs-the-mechanic.jpg",
-   "sha256": "0db84724041bd222f39eab55e2f6e045f6d182181fc20675464eca5d93bfc481",
-   "size": 30696,
-   "parts": [
-    "avatar-shards/thugs-the-mechanic.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/thunderer.jpg",
    "sha256": "7c758313c087582689f83a4829de515e9e6626e9f263564c4c3a35ef34503f97",
    "size": 3058,
@@ -16728,15 +13406,6 @@
    "size": 3757,
    "parts": [
     "avatar-shards/tigress.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/timmy-frye.jpg",
-   "sha256": "3bf4d90af48db52a804fd8770c9f0f25f5fb0439fec01ca1468b6346487d047a",
-   "size": 39670,
-   "parts": [
-    "avatar-shards/timmy-frye.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16836,15 +13505,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/tony-zucco-s-henchmen.jpg",
-   "sha256": "20ff063fe66fcfda5431a106e155960b7762cb940763a3d916189a79b535920e",
-   "size": 43585,
-   "parts": [
-    "avatar-shards/tony-zucco-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/tony-zucco.jpg",
    "sha256": "2ba1fc1670eb1e9793ae6798c5cdc7633cf251d74bbb545f524893353a635e6c",
    "size": 3462,
@@ -16868,24 +13528,6 @@
    "size": 3438,
    "parts": [
     "avatar-shards/top.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/torchy.jpg",
-   "sha256": "995bdf995d147745a7bbdcb896b149dab47923e4a4475739881c4eb70914e90e",
-   "size": 55977,
-   "parts": [
-    "avatar-shards/torchy.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/tough-patron-the-man-who-killed-batman.jpg",
-   "sha256": "2ae50094da70f461b45231dae0448577196ab5704056f993eb2f4ca1b7617500",
-   "size": 39251,
-   "parts": [
-    "avatar-shards/tough-patron-the-man-who-killed-batman.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -16931,15 +13573,6 @@
    "size": 4955,
    "parts": [
     "avatar-shards/travis-morgan.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/trent-wallace.jpg",
-   "sha256": "f3e58e31ee3eaf131d6e619ba7378f94a5646c08934467ebfb26ac801ea26a32",
-   "size": 23020,
-   "parts": [
-    "avatar-shards/trent-wallace.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17026,15 +13659,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/tv-crew-riddler-s-reform.jpg",
-   "sha256": "6979d13e628df998cacd6a00add05581b80a1ce3b55b102aff466611fe4fbd7e",
-   "size": 43435,
-   "parts": [
-    "avatar-shards/tv-crew-riddler-s-reform.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/tv-host.jpg",
    "sha256": "86db4f51deaa4dee62b231e1a416f7a387e7a308fd28d3bf96f7571701ff4092",
    "size": 3763,
@@ -17067,60 +13691,6 @@
    "size": 3689,
    "parts": [
     "avatar-shards/two-face-harvey-dent.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-face-s-henchmen-second-chance.jpg",
-   "sha256": "1f3abed2a399ab4ad54c8aaf14ca6592b24fe395789e91d22b55395679d5d566",
-   "size": 40350,
-   "parts": [
-    "avatar-shards/two-face-s-henchmen-second-chance.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-face-s-henchmen-shadow-of-the-bat.jpg",
-   "sha256": "05d7250e2f1f34bb75d975c3ab90606a7b0b74d1f70df5457aa0de1d0af2667c",
-   "size": 37080,
-   "parts": [
-    "avatar-shards/two-face-s-henchmen-shadow-of-the-bat.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-face-tnba.jpg",
-   "sha256": "e3b44edfb2501f1b35b3252601617f47170163f7fd8b87828c1bcf15287416d7",
-   "size": 53941,
-   "parts": [
-    "avatar-shards/two-face-tnba.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-thugs-mad-as-a-hatter.jpg",
-   "sha256": "055bf6183c44f23ccd6431c63c64ee5cea887e3fe84f6502220c27ef1730b916",
-   "size": 28282,
-   "parts": [
-    "avatar-shards/two-thugs-mad-as-a-hatter.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-thugs-perchance-to-dream.jpg",
-   "sha256": "d5a6dd6df18f8d6ff481259e8bd18a6bd7f0741ae2c490636d9a5f549a43adda",
-   "size": 43589,
-   "parts": [
-    "avatar-shards/two-thugs-perchance-to-dream.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/two-ton-gang.jpg",
-   "sha256": "94ea30037ac86a874b3220fd4cb9e55bf3e4f3247c36fcdf7c73c54fe373afc9",
-   "size": 41571,
-   "parts": [
-    "avatar-shards/two-ton-gang.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17202,15 +13772,6 @@
    "size": 3426,
    "parts": [
     "avatar-shards/used-car-salesman.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/valet-heart-of-ice.jpg",
-   "sha256": "3f52e8b13cfc9345378179731972919948fc9a24fcb2dc69a378662e509e6329",
-   "size": 39922,
-   "parts": [
-    "avatar-shards/valet-heart-of-ice.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17359,15 +13920,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/video-store-owner.jpg",
-   "sha256": "a8f4da9228a416693fadbe4017a14ccee839833120d0b9dea35e15e0da145b46",
-   "size": 31866,
-   "parts": [
-    "avatar-shards/video-store-owner.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/vigilante.jpg",
    "sha256": "a2772faaf2d29d5d29ade8de31ba3d8386cd03779447ed74b591f53b6b81d8a1",
    "size": 3902,
@@ -17409,24 +13961,6 @@
    "size": 3262,
    "parts": [
     "avatar-shards/vincenzo.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/vinnie-the-shark-s-henchmen.jpg",
-   "sha256": "e18fa687595ff9b0029a61d1d2796e68f10b0e45bb37c310b77bfc2e1cdcc6bc",
-   "size": 22845,
-   "parts": [
-    "avatar-shards/vinnie-the-shark-s-henchmen.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/vinnie-the-shark.jpg",
-   "sha256": "303425a0d3f8cafe8dd91f6567b3de2fd2f4a57a88c732e8a72a0e1d14256323",
-   "size": 28539,
-   "parts": [
-    "avatar-shards/vinnie-the-shark.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17598,15 +14132,6 @@
    "size": 3065,
    "parts": [
     "avatar-shards/warden.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/warehouse-guards-bane.jpg",
-   "sha256": "cc3a73727f821f26594ff92c46893ecafb21d9f54ea6d4e8e734add6d82c5627",
-   "size": 41025,
-   "parts": [
-    "avatar-shards/warehouse-guards-bane.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17803,15 +14328,6 @@
    "kind": "file"
   },
   {
-   "target": "public/characters/willie.jpg",
-   "sha256": "0d6d558e91e30e1dbfd5be8214ccbe73a55ef7750fb7b612b93ba16ff36b984b",
-   "size": 32337,
-   "parts": [
-    "avatar-shards/willie.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
    "target": "public/characters/winchell.jpg",
    "sha256": "fa1139d8e58fa89bc41ff6d7a5a8d74c595334bd2c2c05683cf380de16c777ea",
    "size": 3724,
@@ -17889,15 +14405,6 @@
    "size": 5993,
    "parts": [
     "avatar-shards/wong.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/woobie.jpg",
-   "sha256": "143c2ed1555ca78362a5c1f01435991932f20e8bbedf1b9cf70046b19ba511fb",
-   "size": 31313,
-   "parts": [
-    "avatar-shards/woobie.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -17980,15 +14487,6 @@
    "size": 4063,
    "parts": [
     "avatar-shards/young-doctor.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/young-man-christmas-with-the-joker.jpg",
-   "sha256": "19e73567a0ba518bc82b4e4e9c5a9d7b566d1b84609ac551d9ef25dd69174dee",
-   "size": 33242,
-   "parts": [
-    "avatar-shards/young-man-christmas-with-the-joker.jpg.000.b64"
    ],
    "kind": "file"
   },
@@ -18080,15 +14578,6 @@
    "size": 5716,
    "parts": [
     "avatar-shards/zeta.jpg.000.b64"
-   ],
-   "kind": "file"
-  },
-  {
-   "target": "public/characters/zoo-security-guard.jpg",
-   "sha256": "f028692fd860419154722f13d08bdc1cc67e3ee1f97dfac5c0d96e1c10bb0546",
-   "size": 31830,
-   "parts": [
-    "avatar-shards/zoo-security-guard.jpg.000.b64"
    ],
    "kind": "file"
   },

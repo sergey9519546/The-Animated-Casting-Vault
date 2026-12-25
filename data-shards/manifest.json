@@ -379,8 +379,8 @@
   },
   {
    "target": "bun.lock",
-   "sha256": "278a4e53dda6243d1c1f9f0afb0a89c7cf1fb71e0c3963543461c3dca585c1fc",
-   "size": 341883,
+   "sha256": "ca87947d49a7ea784ac99d93ff2c0aa091bb8acc3c8024738ee78d0fa77ec54f",
+   "size": 332997,
    "parts": [
     "data-shards/bun.lock.000.b64"
    ],
@@ -388,7 +388,7 @@
   },
   {
    "target": "db/custom.db",
-   "sha256": "ea3803f6b5b6228e8190fe18b7372f0c1be0a71095a62ed9033c8cd6fbc400aa",
+   "sha256": "713284cc76798ffa6b51f512af34e95027906dcdf0115bea54fb22d3b71d0904",
    "size": 42352640,
    "parts": [
     "data-shards/custom.db.000.b64",
@@ -480,8 +480,8 @@
   },
   {
    "target": "scraper/data/narr2-work.tar.gz",
-   "sha256": "d6dcc2db5d19d60012fd8de22423430e407e1aa601a4a17e007f9419ec729eb4",
-   "size": 11614764,
+   "sha256": "b1e220f25dd7eb8d4525ec396dd069e86dc9f9c8efcf00dab0edae287e078f97",
+   "size": 5737514,
    "parts": [
     "data-shards/narr2-work.tar.gz.000.b64",
     "data-shards/narr2-work.tar.gz.001.b64",
@@ -514,40 +514,7 @@
     "data-shards/narr2-work.tar.gz.028.b64",
     "data-shards/narr2-work.tar.gz.029.b64",
     "data-shards/narr2-work.tar.gz.030.b64",
-    "data-shards/narr2-work.tar.gz.031.b64",
-    "data-shards/narr2-work.tar.gz.032.b64",
-    "data-shards/narr2-work.tar.gz.033.b64",
-    "data-shards/narr2-work.tar.gz.034.b64",
-    "data-shards/narr2-work.tar.gz.035.b64",
-    "data-shards/narr2-work.tar.gz.036.b64",
-    "data-shards/narr2-work.tar.gz.037.b64",
-    "data-shards/narr2-work.tar.gz.038.b64",
-    "data-shards/narr2-work.tar.gz.039.b64",
-    "data-shards/narr2-work.tar.gz.040.b64",
-    "data-shards/narr2-work.tar.gz.041.b64",
-    "data-shards/narr2-work.tar.gz.042.b64",
-    "data-shards/narr2-work.tar.gz.043.b64",
-    "data-shards/narr2-work.tar.gz.044.b64",
-    "data-shards/narr2-work.tar.gz.045.b64",
-    "data-shards/narr2-work.tar.gz.046.b64",
-    "data-shards/narr2-work.tar.gz.047.b64",
-    "data-shards/narr2-work.tar.gz.048.b64",
-    "data-shards/narr2-work.tar.gz.049.b64",
-    "data-shards/narr2-work.tar.gz.050.b64",
-    "data-shards/narr2-work.tar.gz.051.b64",
-    "data-shards/narr2-work.tar.gz.052.b64",
-    "data-shards/narr2-work.tar.gz.053.b64",
-    "data-shards/narr2-work.tar.gz.054.b64",
-    "data-shards/narr2-work.tar.gz.055.b64",
-    "data-shards/narr2-work.tar.gz.056.b64",
-    "data-shards/narr2-work.tar.gz.057.b64",
-    "data-shards/narr2-work.tar.gz.058.b64",
-    "data-shards/narr2-work.tar.gz.059.b64",
-    "data-shards/narr2-work.tar.gz.060.b64",
-    "data-shards/narr2-work.tar.gz.061.b64",
-    "data-shards/narr2-work.tar.gz.062.b64",
-    "data-shards/narr2-work.tar.gz.063.b64",
-    "data-shards/narr2-work.tar.gz.064.b64"
+    "data-shards/narr2-work.tar.gz.031.b64"
    ],
    "kind": "archive"
   }
