@@ -16,6 +16,7 @@ import { StoryBrowser } from './story-browser';
 import { FanFavorites } from './fan-favorites';
 import { CastStory } from './cast-story';
 import { Constellation } from './constellation';
+import { BrainView } from './brain-view';
 import { VoiceCast } from './voice-cast';
 import { DevelopmentRoom } from './room';
 import { Ledger } from './ledger';
@@ -28,11 +29,11 @@ const BOOL_KEYS: [string, string][] = [
 ];
 
 /** Apply the URL's navigation params to the store. Shared by the mount
- * deep-link parser (fromPop=false) and the history Back/Forward handler
- * (fromPop=true — which additionally closes whatever the URL no longer
- * carries: the back button must close overlays and the character page, not
- * just switch views). Idempotent — every branch checks current state first,
- * so re-running it against an already-applied URL is a no-op. */
+ *  deep-link parser (fromPop=false) and the history Back/Forward handler
+ *  (fromPop=true — which additionally closes whatever the URL no longer
+ *  carries: the back button must close overlays and the character page, not
+ *  just switch views). Idempotent — every branch checks current state first,
+ *  so re-running it against an already-applied URL is a no-op. */
 function applyNavParams(sp: URLSearchParams, fromPop: boolean) {
   const st = useLibrary.getState();
   const t = sp.get('t');
@@ -53,7 +54,7 @@ function applyNavParams(sp: URLSearchParams, fromPop: boolean) {
     // a trope dialog the URL no longer carries is closed on history
     // navigation (both the codex deep-link and a transient chip dialog)
     if (fromPop && st.tropeKey) st.openTrope(null);
-    if (v === 'tropes' || v === 'stories' || v === 'favorites' || v === 'cast' || v === 'constellation' || v === 'room' || v === 'ledger' || v === 'voices' || v === 'characters') {
+    if (v === 'tropes' || v === 'stories' || v === 'favorites' || v === 'cast' || v === 'constellation' || v === 'brain' || v === 'room' || v === 'ledger' || v === 'voices' || v === 'characters') {
       if (st.view !== v) st.setView(v);
     } else if (fromPop && st.view !== 'characters') {
       // an entry without ?view= is the character library (the front door default)
@@ -65,6 +66,15 @@ function applyNavParams(sp: URLSearchParams, fromPop: boolean) {
   if (v === 'constellation') {
     const star = sp.get('star');
     if (star && st.constellationStar !== star) st.setConstellationStar(star);
+  }
+  // ?brain=<nodeId> — the Brain center (shareable local graphs), hydrated
+  // only when the brain view itself is deep-linked
+  if (v === 'brain') {
+    const brain = sp.get('brain');
+    const bc = brain || null;
+    if (st.brainCenter !== bc) st.setBrainCenter(bc);
+  } else if (fromPop && st.view === 'brain' && !sp.get('brain') && st.brainCenter) {
+    st.setBrainCenter(null);
   }
   const b = sp.get('b');
   // ?b= is skipped when ?t= also traveled — a compound link used to open
@@ -294,6 +304,8 @@ export function LibraryApp() {
   const castMatch = useLibrary(s => s.castMatch);
   // re-syncs the ?star= param when the Constellation seed changes
   const constellationStar = useLibrary(s => s.constellationStar);
+  // re-syncs the ?brain= param when the Brain center changes
+  const brainCenter = useLibrary(s => s.brainCenter);
 
   // load story profiles when the Stories view opens (cached in the store)
   useEffect(() => {
@@ -313,6 +325,7 @@ export function LibraryApp() {
       : view === 'favorites' ? 'Fan Favorites'
       : view === 'ledger' ? 'The Ledger'
       : view === 'constellation' ? 'Constellation'
+      : view === 'brain' ? 'The Brain'
       : view === 'voices' ? 'Voice Department'
       : view === 'room' ? 'Development Room'
       : 'Cast a Story';
@@ -361,6 +374,10 @@ export function LibraryApp() {
     // Constellation seed round-trip — ?star= lives only while the view is open
     if (s.view === 'constellation' && s.constellationStar) out.set('star', s.constellationStar);
     else out.delete('star');
+    // Brain center round-trip — ?brain= lives only while the brain view is
+    // open (null center = the overview hub graph, no param)
+    if (s.view === 'brain' && s.brainCenter) out.set('brain', s.brainCenter);
+    else out.delete('brain');
     // Codex filter round-trip — shareable codex searches (?tq/?ts/?tm live
     // only while the codex view is open; hydrated once on mount above)
     if (s.view === 'tropes') {
@@ -410,7 +427,7 @@ export function LibraryApp() {
     } else {
       window.history.replaceState(null, '', qs ? `/?${qs}` : '/');
     }
-  }, [view, tropeKey, pageSlug, bibleShow, castMatch, castMatchPremise, constellationStar, storyFocus, tropeQuery, tropeSort, tropeMinUsage, fanBoard, fanShow, fanFranchise, fanQuery]);
+  }, [view, tropeKey, pageSlug, bibleShow, castMatch, castMatchPremise, constellationStar, brainCenter, storyFocus, tropeQuery, tropeSort, tropeMinUsage, fanBoard, fanShow, fanFranchise, fanQuery]);
 
   return (
     <div className="flex min-h-screen flex-col bg-zinc-950 text-zinc-100">
@@ -475,6 +492,11 @@ export function LibraryApp() {
             {view === 'constellation' && (
               <main className="mx-auto w-full max-w-[1600px] flex-1 px-4 py-5 sm:px-6">
                 <Constellation />
+              </main>
+            )}
+            {view === 'brain' && (
+              <main className="mx-auto w-full max-w-[1600px] flex-1 px-4 py-5 sm:px-6">
+                <BrainView />
               </main>
             )}
             {view === 'room' && (

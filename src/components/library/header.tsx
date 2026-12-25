@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Search, Menu, X, Clapperboard, BookOpen, Users, Tv, Trophy, Dices, Waypoints,
-  Sparkles, CornerDownLeft, NotebookPen, Scale, Mic,
+  Sparkles, CornerDownLeft, NotebookPen, Scale, Mic, BrainCircuit,
 } from 'lucide-react';
 import { useLibrary } from '@/store/library';
 import { Button } from '@/components/ui/button';
@@ -12,7 +12,7 @@ import { Monogram } from './monogram';
 import { TIER_META, type CharacterSummary } from '@/lib/types';
 import { cn } from '@/lib/utils';
 
-type ViewName = 'characters' | 'tropes' | 'stories' | 'cast' | 'favorites' | 'ledger' | 'constellation' | 'room' | 'voices';
+type ViewName = 'characters' | 'tropes' | 'stories' | 'cast' | 'favorites' | 'ledger' | 'constellation' | 'brain' | 'room' | 'voices';
 
 const VIEW_LINKS: { view: ViewName; label: string; icon: typeof Users }[] = [
   { view: 'characters', label: 'Characters grid', icon: Users },
@@ -23,6 +23,7 @@ const VIEW_LINKS: { view: ViewName; label: string; icon: typeof Users }[] = [
   { view: 'favorites', label: 'Fan Favorites', icon: Trophy },
   { view: 'ledger', label: 'The Ledger', icon: Scale },
   { view: 'constellation', label: 'Constellation', icon: Waypoints },
+  { view: 'brain', label: 'The Brain', icon: BrainCircuit },
   { view: 'room', label: 'Development Room', icon: NotebookPen },
 ];
 
@@ -348,6 +349,19 @@ export function VaultHeader() {
             <Waypoints className="h-3.5 w-3.5" aria-hidden />
             <span className="hidden sm:inline">Constellation</span>
             <span className="sr-only">Constellation</span>
+          </button>
+          <button
+            type="button"
+            aria-pressed={view === 'brain'}
+            onClick={() => setView('brain')}
+            className={cn(
+              'flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-semibold transition-colors',
+              view === 'brain' ? 'bg-violet-500/20 text-violet-300' : 'text-zinc-500 hover:text-zinc-300'
+            )}
+          >
+            <BrainCircuit className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">The Brain</span>
+            <span className="sr-only">The Brain</span>
           </button>
           {/* Development Room stays reachable — via the search palette (type
               "room"), the footer link, and ?view=room — but no longer holds a
