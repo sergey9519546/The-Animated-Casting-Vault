@@ -20,8 +20,8 @@ const USAGE_FILTERS: { label: string; value: number }[] = [
 /**
  * Trope Codex — the on-site trope encyclopedia. The whole imported
  * dictionary, browsable and searchable, with full entries opened in-app.
- * Only the entry dialog's attribution footer (and its not-found fallback)
- * links out to tvtropes.org — browsing and search never leave the app.
+ * Every definition lives in the vault's own index — browsing, search and
+ * entry reading never leave the app.
  */
 export function TropeCodex() {
   const openTrope = useLibrary(s => s.openTrope);
@@ -372,7 +372,7 @@ function TropeCard({ trope, onOpen, onOpenCarrier }: { trope: TropeSummary; onOp
               : <>unused <span className="sr-only">in the vault so far, dictionary entry only</span></>)
           : trope.usage > 0
             ? <>{trope.usage} {trope.usage === 1 ? 'use' : 'uses'} <span className="sr-only">across characters and episodes</span></>
-            : <>unused <span className="sr-only">in the vault so far, dictionary entry only</span></>}
+            : <>unused <span className="sr-only">in the vault so far, dictionary entry only</span>}
         {trope.category && (
           <span className="ml-auto normal-case tracking-normal text-zinc-600" title={`Trope Atlas collection: ${trope.category}`}>
             {trope.category}

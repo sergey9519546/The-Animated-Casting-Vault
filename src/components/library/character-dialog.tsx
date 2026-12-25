@@ -16,11 +16,15 @@ import { toast } from 'sonner';
 export function CharacterDialog() {
   const selectedSlug = useLibrary(s => s.selectedSlug);
   const openCharacter = useLibrary(s => s.openCharacter);
+  const openTrope = useLibrary(s => s.openTrope);
   const items = useLibrary(s => s.items);
   const addToCast = useLibrary(s => s.addToCast);
   const cast = useLibrary(s => s.cast);
   const [character, setCharacter] = useState<Character | null>(null);
   const [similar, setSimilar] = useState<Character[]>([]);
+  // title -> {key, title} for the dictionary-confirmed trope chips; chips
+  // fall back to the raw title so findTrope's loose ladder still resolves
+  const [tropeInfo, setTropeInfo] = useState<Record<string, { key: string; title: string }>>({});
   const [loading, setLoading] = useState(false);
   const [imgBroken, setImgBroken] = useState(false);
   const [lookIdx, setLookIdx] = useState(0); // 0 = signature portrait, n = gallery[n-1]
@@ -37,6 +41,9 @@ export function CharacterDialog() {
         const data = await res.json();
         setCharacter(data.character);
         setSimilar(data.similar || []);
+        const info: Record<string, { key: string; title: string }> = {};
+        for (const t of (data.tropeInfo || []) as Array<{ key: string; title: string }>) info[t.title] = t;
+        setTropeInfo(info);
       } else if (!local) {
         setCharacter(null);
       }
@@ -234,36 +241,35 @@ export function CharacterDialog() {
                   </div>
                 )}
 
-                {/* tropes — TVTropes story DNA */}
+                {/* tropes — Trope Codex entries, fully on-site: every chip
+                    opens the in-app codex dialog (definition, carriers,
+                    companions, episodes), never a link-out */}
                 {character.tropes.length > 0 && (
                   <div>
                     <SectionTitle icon={<Clapperboard className="h-3.5 w-3.5" />}>
                       Trope DNA
+                      <span className="ml-1 font-normal text-zinc-600">({character.tropes.length})</span>
                     </SectionTitle>
                     <div className="flex flex-wrap gap-1.5">
-                      {character.tropes.map(t => (
-                        <a
-                          key={t}
-                          href={`https://tvtropes.org/pmwiki/pmwiki.php/Main/${t.replace(/[^A-Za-z0-9]/g, '')}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={e => e.stopPropagation()}
-                          className="rounded-full border border-violet-500/25 bg-violet-500/[0.07] px-2.5 py-1 text-[11px] text-violet-300/90 transition-colors hover:border-violet-400/50 hover:text-violet-200"
-                        >
-                          {t}
-                        </a>
-                      ))}
+                      {character.tropes.map(t => {
+                        const info = tropeInfo[t];
+                        return (
+                          <button
+                            key={t}
+                            type="button"
+                            aria-label={`${t}, open the full trope entry`}
+                            onClick={e => { e.stopPropagation(); openTrope(info?.key || t, info?.title || t); }}
+                            className="rounded-full border border-violet-500/25 bg-violet-500/[0.07] px-2.5 py-1 text-[11px] text-violet-300/90 transition-colors hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-violet-200"
+                          >
+                            {t}
+                          </button>
+                        );
+                      })}
                     </div>
                     {character.tropeSource && (
-                      <a
-                        href={character.tropeSource}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={e => e.stopPropagation()}
-                        className="mt-2 inline-block text-[10px] text-zinc-600 transition-colors hover:text-zinc-400"
-                      >
-                        Story patterns from TVTropes →
-                      </a>
+                      <span className="mt-2 inline-block text-[10px] text-zinc-600">
+                        Story patterns researched from TVTropes — merged into the vault's own Trope Codex
+                      </span>
                     )}
                   </div>
                 )}
