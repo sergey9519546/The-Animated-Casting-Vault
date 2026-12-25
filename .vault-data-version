@@ -1,9 +1,9 @@
 {
- "at": "2026-12-25T05:47:12Z",
+ "at": "2026-12-25T07:44:20Z",
  "source": "tmpfiles.org file page (signed /dl link rotates; workflow re-extracts it at download time)",
  "parts": [
   {
-   "url": "https://tmpfiles.org/woA6PfR72v10/part01.tar.gz",
+   "url": "https://tmpfiles.org/wlAwPDrWJmV2/part01.tar.gz",
    "sha256": "fb4c1feb498dcd80ba432fbc6a3cf24aa233b0e73b5e2c8efa7647d4807bcf03",
    "bytes": 62141,
    "count": 10
