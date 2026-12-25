@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const fs = require('fs');
 const file = process.argv[2] || '/tmp/p2.json';
 let j;
