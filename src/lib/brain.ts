@@ -89,7 +89,7 @@ function state(): BrainState {
   return globalThis.__brainCache;
 }
 
-/** Pipeline sync landed — drop the memo so the next call rebuilds. */
+/** Pipeline sync landed — drop the memo so the next request rebuilds. */
 export function invalidateBrainCache(): void {
   const s = state();
   s.loaded = false;

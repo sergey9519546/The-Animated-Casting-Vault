@@ -29,11 +29,11 @@ const BOOL_KEYS: [string, string][] = [
 ];
 
 /** Apply the URL's navigation params to the store. Shared by the mount
- *  deep-link parser (fromPop=false) and the history Back/Forward handler
- *  (fromPop=true — which additionally closes whatever the URL no longer
- *  carries: the back button must close overlays and the character page, not
- *  just switch views). Idempotent — every branch checks current state first,
- *  so re-running it against an already-applied URL is a no-op. */
+ * deep-link parser (fromPop=false) and the history Back/Forward handler
+ * (fromPop=true — which additionally closes whatever the URL no longer
+ * carries: the back button must close overlays and the character page, not
+ * just switch views). Idempotent — every branch checks current state first,
+ * so re-running it against an already-applied URL is a no-op. */
 function applyNavParams(sp: URLSearchParams, fromPop: boolean) {
   const st = useLibrary.getState();
   const t = sp.get('t');

@@ -244,7 +244,7 @@ interface LibraryState {
   tropeLoadedKey: string | null;
   /** false once an append page added nothing new (dedupe ate every row or the
    *  page came back empty) — stops the infinite-scroll observer from
-   *  re-triggering fetchTropes forever when usage-sorted pagination shifts */
+   * re-triggering fetchTropes forever when usage-sorted pagination shifts */
   tropeHasMore: boolean;
   setTropeQuery: (q: string) => void;
   setTropeSort: (s: TropeSort) => void;
