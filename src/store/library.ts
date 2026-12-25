@@ -159,17 +159,22 @@ interface LibraryState {
   // Cast a Story (logline → matched cast slate), Constellation (interactive
   // relationship graph + six-degrees pathfinder) or The Ledger
   // (deterministic canon analytics)
-  view: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'room' | 'ledger' | 'voices';
+  view: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'brain' | 'room' | 'ledger' | 'voices';
   tropeKey: string | null; // trope dialog open when set
   tropeTitle: string | null; // display title for the dialog's not-found link-out
   openTrope: (key: string | null, title?: string | null) => void;
   bibleShow: string | null; // story-bible dialog open when set (show key)
   openBible: (showKey: string | null) => void;
-  setView: (v: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'room' | 'ledger' | 'voices') => void;
+  setView: (v: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'brain' | 'room' | 'ledger' | 'voices') => void;
   /** Constellation view seed — the character the ego graph centers on.
    *  Round-trips through ?star= (deep-linkable constellations). */
   constellationStar: string;
   setConstellationStar: (slug: string) => void;
+  /** The Brain view center — the graph node the local graph radiates from
+   *  ('character:joker', 'trope:eviliscool', 'show:btas'; null = the overview
+   *  hub graph). Round-trips through ?brain= (deep-linkable brains). */
+  brainCenter: string | null;
+  setBrainCenter: (id: string | null) => void;
   // cast-a-story matcher (audit v4 O3)
   castMatch: CastMatchResponse | null;
   castMatchLoading: boolean;
@@ -239,7 +244,7 @@ interface LibraryState {
   tropeLoadedKey: string | null;
   /** false once an append page added nothing new (dedupe ate every row or the
    *  page came back empty) — stops the infinite-scroll observer from
-   * re-triggering fetchTropes forever when usage-sorted pagination shifts */
+   *  re-triggering fetchTropes forever when usage-sorted pagination shifts */
   tropeHasMore: boolean;
   setTropeQuery: (q: string) => void;
   setTropeSort: (s: TropeSort) => void;
@@ -497,6 +502,8 @@ export const useLibrary = create<LibraryState>()(
         : { view: v, pageSlug: null, storyFocus: null, bibleShow: null, tropeKey: null, tropeTitle: null }),
       constellationStar: 'batman-bruce-wayne',
       setConstellationStar: (slug) => set({ constellationStar: slug }),
+      brainCenter: null,
+      setBrainCenter: (id) => set({ brainCenter: id }),
 
       fetchFanFavorites: async () => {
         if (get().fanFavorites || get().fanFavoritesLoading) return;

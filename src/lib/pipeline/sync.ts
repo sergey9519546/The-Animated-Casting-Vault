@@ -20,6 +20,7 @@ import { invalidateStoriesCache } from '@/lib/stories-cache';
 import { invalidateTropeCache } from '@/lib/trope-cache';
 import { invalidateConstellationGraph } from '@/lib/constellation';
 import { invalidatePartnerIndex } from '@/lib/partners';
+import { invalidateBrainCache } from '@/lib/brain';
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, 'scraper', 'data');
@@ -244,6 +245,7 @@ async function runSync(job: ReturnType<typeof getJob>) {
   invalidateTropeCache();
   invalidateConstellationGraph();
   invalidatePartnerIndex();
+  invalidateBrainCache();
   return {
     characters: rows.length,
     withImages: rows.filter(r => r.hasImage).length,
