@@ -1,12 +1,13 @@
 {
- "at": "2026-12-25T07:44:20Z",
- "source": "tmpfiles.org file page (signed /dl link rotates; workflow re-extracts it at download time)",
+ "at": "2026-12-25T08:36:13Z",
+ "source": "tmpfiles.org direct /dl/ link with page fallback; SHA-256 pinned + size-checked; tar auto-detects compression",
  "parts": [
   {
-   "url": "https://tmpfiles.org/wlAwPDrWJmV2/part01.tar.gz",
-   "sha256": "fb4c1feb498dcd80ba432fbc6a3cf24aa233b0e73b5e2c8efa7647d4807bcf03",
-   "bytes": 62141,
-   "count": 10
+   "direct": "https://tmpfiles.org/dl/wBABP5BD3l0s/part02-brain2.tar.gz",
+   "url": "https://tmpfiles.org/wBABP5BD3l0s/part02-brain2.tar.gz",
+   "sha256": "e1eb6d2725c7996ef84dfd878b11dfb31f27dc7a8c6fd041ddc64c9ca05dbbb8",
+   "bytes": 33440,
+   "count": 6
   }
  ]
 }
