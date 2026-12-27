@@ -1,12 +1,12 @@
 {
- "at": "2026-12-27T21:30:00Z",
+ "at": "2026-12-27T20:53:30Z",
  "source": "tmpfiles.org file page (signed /dl link rotates; workflow re-extracts it at download time)",
  "parts": [
   {
-   "url": "https://tmpfiles.org/wdAvx6PdpXwG/part01.tar.gz",
-   "sha256": "2205214987c1af92d3348c688f15b5105b063cd58f62c4e0e5f36487fb808b24",
-   "bytes": 6801,
-   "count": 3
+   "url": "https://tmpfiles.org/w8AexZqnha2h/part01.tar.gz",
+   "sha256": "3b83b6452e6cb0c7c68bffa600d09a0d8ed3e16a6a6c73c95d27f58d628be836",
+   "bytes": 58686,
+   "count": 10
   }
  ]
 }
