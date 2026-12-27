@@ -2,30 +2,29 @@
  * The Vault Brain — an Obsidian-style knowledge graph that connects every
  * character, trope and story in the vault into one navigable mind-map.
  *
- * Node types:
- *   character:<slug>  — every vault character (weight = fan score)
- *   trope:<key>      — every dictionary trope (weight = blended usage)
- *   show:<key>       — every series/film with episodes in the archive
+ * Brain 2.5 — the salience upgrade.
+ * The original brain stored raw co-occurrence counts, which measure FAME,
+ * not MEANING: Batman shares episodes with everyone, so his edges drowned
+ * every genuine pairing. Brain 2.5 weighs every edge by lift against an
+ * independence null model — how much more likely is this pairing than
+ * chance, given both nodes' overall footprint?
  *
- * Edge kinds:
- *   carries  character ↔ trope   the character's Trope DNA
- *   pairs    trope ↔ trope       shared carriers + episode co-occurrence
- *   appears  character ↔ show    filmography (BTVA credits + episode casts)
- *   plays    trope ↔ show        episode recaps that play the trope
- *   bond     character ↔ char    typed canon relationship (rival, mentor…)
- *   duo      character ↔ char    screen chemistry — who goes with who
- *                                 (episodes that cast them together)
+ *   lift(a,b)   = observed co-occurrence / expected under independence
+ *   salience    = log2(lift)  … "bits of evidence beyond chance"
+ *   w (edge)    = salience; n = raw count; lift = 2^salience (1dp)
  *
- * The whole graph is built once in memory on first request and served by
- * every /api/brain mode; pipeline sync drops the memo. Queries:
- *   overview()       — curated hub subgraph (the brain at a glance)
- *   neighborhood(id) — the local graph around one node (1 or 2 hops,
- *                      type-filtered, budgeted so hubs stay readable)
- *   expand(id)       — a node's strongest neighbors (grow-in-place on the
- *                      canvas: the client merges them into its graph)
- *   path(a, b)       — the strongest shortest hop chain across the brain
- *   suggest(q)        — node search (labels + franchises) for the picker
- *   stats()           — node/edge census for the header
+ * Null models per edge kind:
+ *   carries char↔trope   rare tropes are informative: sal = log2(N_carriers / deg)
+ *   appears char↔show    expected episodes = eps_char × eps_show / N_cast_eps
+ *   plays   trope↔show   expected episodes = eps_trope × eps_show / N_tagged_eps
+ *   duo     char↔char    expected shared   = eps_a × eps_b / N_cast_eps (obs ≥ 2)
+ *   pairs   trope↔trope  screen co-tags (×1) + corpus co-carriage (×0.5),
+ *                         each lifted against its own population
+ *   bond    char↔char    canon is canon — no null model, fixed w = 2
+ *
+ * Node types:  character:<slug> · trope:<key> · show:<key>
+ * Queries: overview · neighborhood · path (shortest + strongest route) ·
+ *           suggest · stats · insights (the brain's derived judgments)
  */
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
@@ -53,7 +52,12 @@ export interface BrainEdge {
   a: string;
   b: string;
   kind: BrainEdgeKind;
+  /** salience — log2(lift), bits of evidence beyond chance */
   w: number;
+  /** raw co-occurrence count (episodes, carriers…) for labels */
+  n?: number;
+  /** 2^salience, rounded — "13× more likely than chance"; omitted when trivial */
+  lift?: number;
   label?: string;
 }
 
@@ -67,14 +71,54 @@ function parseJson<T>(v: string | null | undefined, fallback: T): T {
   try { return JSON.parse(v) as T; } catch { return fallback; }
 }
 
+/** Kneser-Kleenesque smoothed lift — +0.5 keeps zero-observed pairs finite. */
+function salienceBits(observed: number, expected: number): number {
+  const lift = (observed + 0.5) / (expected + 0.5);
+  return lift <= 1 ? 0 : Math.log2(lift);
+}
+
+/** Lift badge for the payload — omitted below 1.15× (not worth claiming). */
+function liftBadge(sal: number): number | undefined {
+  const lift = Math.pow(2, sal);
+  return lift >= 1.15 ? Math.round(lift * 10) / 10 : undefined;
+}
+
+function fmtX(v: number): string {
+  return v >= 10 ? String(Math.round(v)) : String(Math.round(v * 10) / 10);
+}
+
 interface BrainState {
   loaded: boolean;
   loading: Promise<void> | null;
   nodes: Map<string, BrainNode>;
-  adjacency: Map<string, Array<{ to: string; kind: BrainEdgeKind; w: number; label?: string }>>;
+  adjacency: Map<string, Array<{ to: string; kind: BrainEdgeKind; w: number; n?: number; lift?: number; label?: string }>>;
   edgeCount: number;
-  suggestIndex: Array<{ id: string; labelLower: string; subLower: string; type: BrainNodeType; weight: number }>;
+  suggestIndex: Array<{ id: string; labelLower: string; type: BrainNodeType; weight: number }>;
   census: { characters: number; tropes: number; shows: number; edges: number };
+  // ---- null-model aggregates (the brain's priors) ----------------------
+  /** episodes whose cast includes the character */
+  epFoot: Map<string, number>;
+  /** episodes per show */
+  showEps: Map<string, number>;
+  /** episodes tagging each trope */
+  tropeEps: Map<string, number>;
+  /** characters carrying each trope */
+  carrierCount: Map<string, number>;
+  /** per trope: carriers grouped by franchise — enrichment input */
+  carrierFranchise: Map<string, Map<string, number>>;
+  /** episodes with ≥1 archive cast member / ≥1 resolved tag */
+  nCastEps: number;
+  nTaggedEps: number;
+  /** characters with ≥1 resolved trope */
+  nCarriers: number;
+  /** characters per franchise (enrichment baselines) */
+  franchiseChars: Map<string, number>;
+  /** per franchise: sorted trope-carry counts (anomaly baselines) */
+  franchiseCarries: Map<string, number[]>;
+  /** per trope category: sorted usage counts (anomaly baselines) */
+  catUsage: Map<string, number[]>;
+  /** lazy adjacency sets — bridge checks ask "are x,y adjacent?" a lot */
+  adjSets: Map<string, Set<string>>;
 }
 
 declare global {
@@ -86,6 +130,11 @@ function state(): BrainState {
     globalThis.__brainCache = {
       loaded: false, loading: null, nodes: new Map(), adjacency: new Map(),
       edgeCount: 0, suggestIndex: [], census: { characters: 0, tropes: 0, shows: 0, edges: 0 },
+      epFoot: new Map(), showEps: new Map(), tropeEps: new Map(),
+      carrierCount: new Map(), carrierFranchise: new Map(),
+      nCastEps: 0, nTaggedEps: 0, nCarriers: 0,
+      franchiseChars: new Map(), franchiseCarries: new Map(), catUsage: new Map(),
+      adjSets: new Map(),
     };
   }
   return globalThis.__brainCache;
@@ -100,21 +149,33 @@ export function invalidateBrainCache(): void {
   s.loading = null;
   s.suggestIndex = [];
   s.edgeCount = 0;
+  s.epFoot = new Map();
+  s.showEps = new Map();
+  s.tropeEps = new Map();
+  s.carrierCount = new Map();
+  s.carrierFranchise = new Map();
+  s.nCastEps = 0;
+  s.nTaggedEps = 0;
+  s.nCarriers = 0;
+  s.franchiseChars = new Map();
+  s.franchiseCarries = new Map();
+  s.catUsage = new Map();
+  s.adjSets = new Map();
 }
 
 /** Undirected edge insert — both adjacency lists get the entry. */
 function link(
   adjacency: BrainState['adjacency'],
   a: string, b: string,
-  kind: BrainEdgeKind, w: number, label?: string,
+  kind: BrainEdgeKind, w: number, n?: number, lift?: number, label?: string,
 ) {
   if (a === b) return;
   let la = adjacency.get(a);
   if (!la) { la = []; adjacency.set(a, la); }
-  la.push({ to: b, kind, w, label });
+  la.push({ to: b, kind, w, n, lift, label });
   let lb = adjacency.get(b);
   if (!lb) { lb = []; adjacency.set(b, lb); }
-  lb.push({ to: a, kind, w, label });
+  lb.push({ to: a, kind, w, n, lift, label });
   state().edgeCount++;
 }
 
@@ -133,6 +194,11 @@ async function build(): Promise<void> {
       id: `trope:${t.key}`, type: 'trope', label: t.title, weight: t.usage,
       sub: t.category ?? undefined, key: t.key,
     });
+    if (t.category) {
+      const arr = s.catUsage.get(t.category) || [];
+      arr.push(t.usage);
+      s.catUsage.set(t.category, arr);
+    }
   }
 
   // raw-title -> dictionary-key resolver (normKey ladder; the dictionary
@@ -152,164 +218,96 @@ async function build(): Promise<void> {
     return byNormKey.get(normKey(raw)) ?? null;
   };
 
-  // ---- characters + carries/appears/bond edges ---------------------------
-  const chars = await ensureCache();
-  let bondCount = 0;
-  for (const c of chars) {
-    const id = `character:${c.slug}`;
-    nodes.set(id, {
-      id, type: 'character', label: c.name.split(' / ')[0],
-      sub: c.franchise, weight: c.fanScore || Math.min(20, c.showCount * 2),
-      slug: c.slug, hasImage: c.hasImage,
-      imagePath: c.imagePath ?? null, btvaImage: c.btvaImage ?? null,
-    });
-    // carries — the character's trope DNA, resolved to dictionary keys
-    for (const raw of (c.tropes || [])) {
-      const k = resolveTrope(String(raw ?? ''));
-      if (k) link(adjacency, id, `trope:${k}`, 'carries', 1 + Math.min(2, (c.fanScore || 0) / 40));
-    }
-    // appears — filmography
-    const seenShows = new Set<string>();
-    for (const sRec of (c.shows || [])) {
-      const show = sRec?.show;
-      if (!show || seenShows.has(show)) continue;
-      seenShows.add(show);
-      link(adjacency, id, `show:${show}`, 'appears', 1);
-    }
-    // bond — typed canon relationships
-    for (const r of (c.relationships || [])) {
-      const slug = r?.slug;
-      if (!slug || slug === c.slug) continue;
-      const other = `character:${slug}`;
-      if (!nodes.has(other)) continue; // relationship to a non-vault name
-      link(adjacency, id, other, 'bond', 2, String(r.kind || 'linked'));
-      bondCount++;
-    }
-  }
-  void bondCount;
+  // ---- ONE pass over the episode archive --------------------------------
+  // Everything episode-derived is tallied here: show sizes, character
+  // footprints, trope episode counts, duo/pairs/plays/appears aggregates.
+  const epRows = await db.episode.findMany({ select: { show: true, tropes: true, characters: true } });
 
-  // ---- shows + plays/appears edges from the episode archive --------------
-  const epRows = await db.episode.findMany({
-    select: { show: true, tropes: true, characters: true },
-  });
-  const showsSeen = new Set<string>();
-  const epPerShow = new Map<string, number>();   // show -> episodes in the archive
-  const playCount = new Map<string, number>();      // `${tropeKey}|${show}` -> episodes
-  const epAppear = new Map<string, number>();        // `${slug}|${show}` -> episodes
+  /** slug|show -> episodes casting the slug in that show */
+  const epAppearPair = new Map<string, number>();
+  /** tropeKey|show -> episodes playing the trope in that show */
+  const playPair = new Map<string, number>();
+  /** normalized "a|b" (a<b) -> co-tagged episode count */
+  const pairVotesE = new Map<string, number>();
+  /** slug -> partner -> shared episodes */
+  const duoVotes = new Map<string, Map<string, number>>();
+
   for (const e of epRows) {
-    showsSeen.add(e.show);
-    epPerShow.set(e.show, (epPerShow.get(e.show) || 0) + 1);
-    const tropeTitles = parseJson<string[]>(e.tropes, []);
+    s.showEps.set(e.show, (s.showEps.get(e.show) || 0) + 1);
+
+    // resolved trope tags
+    const epKeys: string[] = [];
     const seenT = new Set<string>();
-    for (const raw of tropeTitles) {
+    for (const raw of parseJson<string[]>(e.tropes, [])) {
       const k = resolveTrope(String(raw ?? ''));
-      if (!k || seenT.has(k)) continue;
-      seenT.add(k);
-      const kk = `${k}|${e.show}`;
-      playCount.set(kk, (playCount.get(kk) || 0) + 1);
+      if (k && !seenT.has(k)) { seenT.add(k); epKeys.push(k); }
     }
+    if (epKeys.length > 0) {
+      s.nTaggedEps++;
+      for (const k of epKeys) s.tropeEps.set(k, (s.tropeEps.get(k) || 0) + 1);
+      for (const k of epKeys) {
+        const kk = `${k}|${e.show}`;
+        playPair.set(kk, (playPair.get(kk) || 0) + 1);
+      }
+      for (let i = 0; i < epKeys.length; i++) {
+        for (let j = i + 1; j < epKeys.length; j++) {
+          const a = epKeys[i], b = epKeys[j];
+          if (a === b) continue;
+          const key = a < b ? `${a}|${b}` : `${b}|${a}`;
+          pairVotesE.set(key, (pairVotesE.get(key) || 0) + 1);
+        }
+      }
+    }
+
+    // resolved cast slugs
     const castRefs = parseJson<Array<{ slug?: string }>>(e.characters, []);
+    const slugs: string[] = [];
     const seenC = new Set<string>();
     for (const ref of castRefs) {
       const slug = ref?.slug;
       if (!slug || seenC.has(slug)) continue;
       seenC.add(slug);
-      const ck = `${slug}|${e.show}`;
-      epAppear.set(ck, (epAppear.get(ck) || 0) + 1);
+      slugs.push(slug);
+    }
+    if (slugs.length > 0) {
+      s.nCastEps++;
+      for (const slug of slugs) {
+        s.epFoot.set(slug, (s.epFoot.get(slug) || 0) + 1);
+        const ck = `${slug}|${e.show}`;
+        epAppearPair.set(ck, (epAppearPair.get(ck) || 0) + 1);
+      }
+      for (let i = 0; i < slugs.length; i++) {
+        for (let j = i + 1; j < slugs.length; j++) {
+          const a = slugs[i], b = slugs[j];
+          if (a === b) continue;
+          let ma = duoVotes.get(a);
+          if (!ma) { ma = new Map(); duoVotes.set(a, ma); }
+          ma.set(b, (ma.get(b) || 0) + 1);
+          let mb = duoVotes.get(b);
+          if (!mb) { mb = new Map(); duoVotes.set(b, mb); }
+          mb.set(a, (mb.get(a) || 0) + 1);
+        }
+      }
     }
   }
-  for (const show of [...showsSeen].sort()) {
+
+  // ---- show nodes (episode-backed only — a filmography entry alone
+  //      has no screen evidence to show) -----------------------------------
+  for (const [show, eps] of s.showEps) {
     const meta = SHOW_META[show];
     nodes.set(`show:${show}`, {
       id: `show:${show}`, type: 'show',
       label: meta?.name || show,
       sub: meta?.year || undefined,
-      weight: epPerShow.get(show) || 1,
+      weight: eps,
       show,
     });
   }
-  for (const [kk, n] of playCount) {
-    const [k, show] = kk.split('|');
-    link(adjacency, `trope:${k}`, `show:${show}`, 'plays', n);
-  }
-  for (const [ck, n] of epAppear) {
-    const [slug, show] = ck.split('|');
-    if (!nodes.has(`character:${slug}`)) continue;
-    link(adjacency, `character:${slug}`, `show:${show}`, 'appears', Math.max(1, n));
-  }
 
-  // ---- duos — who goes with who (screen chemistry) -----------------------
-  // Every episode casts its characters together: each pair of co-stars
-  // earns a shared-screen vote. Each character keeps its strongest partners
-  // (top 8), so the canvas reads as proven duos — Batman & Joker, Harley &
-  // Ivy — instead of a hairball. Weight = episodes casting both.
-  const DUOS_PER_CHAR = 8;
-  const duoVotes = new Map<string, Map<string, number>>(); // slug -> (other -> shared eps)
-  const voteDuo = (slugs: string[]) => {
-    for (let i = 0; i < slugs.length; i++) {
-      for (let j = i + 1; j < slugs.length; j++) {
-        const a = slugs[i], b = slugs[j];
-        if (a === b) continue;
-        let ma = duoVotes.get(a);
-        if (!ma) { ma = new Map(); duoVotes.set(a, ma); }
-        ma.set(b, (ma.get(b) || 0) + 1);
-        let mb = duoVotes.get(b);
-        if (!mb) { mb = new Map(); duoVotes.set(b, mb); }
-        mb.set(a, (mb.get(a) || 0) + 1);
-      }
-    }
-  };
-  for (const e of epRows) {
-    const castRefs = parseJson<Array<{ slug?: string }>>(e.characters, []);
-    const slugs: string[] = [];
-    const seenDuo = new Set<string>();
-    for (const ref of castRefs) {
-      const slug = ref?.slug;
-      if (!slug || seenDuo.has(slug)) continue;
-      seenDuo.add(slug);
-      slugs.push(slug);
-    }
-    voteDuo(slugs);
-  }
-  // union the per-character top-8s into unique unordered pairs, then link
-  // each pair exactly once (link() writes both adjacency sides).
-  const duoPairs = new Map<string, number>(); // "a|b" (a<b) -> shared episodes
-  for (const [slug, partners] of duoVotes) {
-    if (!nodes.has(`character:${slug}`)) continue;
-    const top = [...partners.entries()]
-      .filter(([o]) => nodes.has(`character:${o}`))
-      .sort((x, y) => y[1] - x[1])
-      .slice(0, DUOS_PER_CHAR);
-    for (const [o, n] of top) {
-      const key = slug < o ? `${slug}|${o}` : `${o}|${slug}`;
-      duoPairs.set(key, Math.max(duoPairs.get(key) || 0, n));
-    }
-  }
-  for (const [key, n] of duoPairs) {
-    const [a, b] = key.split('|');
-    link(adjacency, `character:${a}`, `character:${b}`, 'duo', n, `${n} episode${n === 1 ? '' : 's'} together`);
-  }
-
-  // ---- trope↔trope companions (co-occurrence votes) ----------------------
-  // every character votes once per pair of tropes it carries; every episode
-  // once per pair it tags. Each trope keeps its strongest companions (top 6)
-  // so the graph reads as a thesaurus web, not a hairball.
-  const PAIRS_PER_TROPE = 6;
-  const votes = new Map<string, Map<string, number>>(); // tropeKey -> (other -> count)
-  const votePair = (keys: string[]) => {
-    for (let i = 0; i < keys.length; i++) {
-      for (let j = i + 1; j < keys.length; j++) {
-        const a = keys[i], b = keys[j];
-        if (a === b) continue;
-        let ma = votes.get(a);
-        if (!ma) { ma = new Map(); votes.set(a, ma); }
-        ma.set(b, (ma.get(b) || 0) + 1);
-        let mb = votes.get(b);
-        if (!mb) { mb = new Map(); votes.set(b, mb); }
-        mb.set(a, (mb.get(a) || 0) + 1);
-      }
-    }
-  };
+  // ---- characters: nodes + carrier aggregates ---------------------------
+  const chars = await ensureCache();
+  /** slug -> resolved, deduped trope keys (the char's true Trope DNA) */
+  const charTropeKeys = new Map<string, string[]>();
   for (const c of chars) {
     const keys: string[] = [];
     const seen = new Set<string>();
@@ -317,32 +315,182 @@ async function build(): Promise<void> {
       const k = resolveTrope(String(raw ?? ''));
       if (k && !seen.has(k)) { seen.add(k); keys.push(k); }
     }
-    votePair(keys);
-  }
-  for (const e of epRows) {
-    const keys: string[] = [];
-    const seen = new Set<string>();
-    for (const raw of parseJson<string[]>(e.tropes, [])) {
-      const k = resolveTrope(String(raw ?? ''));
-      if (k && !seen.has(k)) { seen.add(k); keys.push(k); }
+    if (keys.length > 0) {
+      charTropeKeys.set(c.slug, keys);
+      s.nCarriers++;
+      s.franchiseChars.set(c.franchise, (s.franchiseChars.get(c.franchise) || 0) + 1);
+      const fc = s.franchiseCarries.get(c.franchise) || [];
+      fc.push(keys.length);
+      s.franchiseCarries.set(c.franchise, fc);
+      for (const k of keys) {
+        s.carrierCount.set(k, (s.carrierCount.get(k) || 0) + 1);
+        let ff = s.carrierFranchise.get(k);
+        if (!ff) { ff = new Map(); s.carrierFranchise.set(k, ff); }
+        ff.set(c.franchise, (ff.get(c.franchise) || 0) + 1);
+      }
     }
-    votePair(keys);
+    nodes.set(`character:${c.slug}`, {
+      id: `character:${c.slug}`, type: 'character', label: c.name.split(' / ')[0],
+      sub: c.franchise, weight: c.fanScore || Math.min(20, c.showCount * 2),
+      slug: c.slug, hasImage: c.hasImage,
+      imagePath: c.imagePath ?? null, btvaImage: c.btvaImage ?? null,
+    });
   }
-  for (const [k, others] of votes) {
-    const top = [...others.entries()]
-      .filter(([o]) => tropeKeySet.has(o))
-      .sort((x, y) => y[1] - x[1])
-      .slice(0, PAIRS_PER_TROPE);
-    for (const [o, n] of top) {
-      link(adjacency, `trope:${k}`, `trope:${o}`, 'pairs', n);
+
+  // ---- carries — rare tropes are the informative ones -------------------
+  // carrying "The Ace" (700 carriers) says nothing; a 12-carrier trope
+  // places the character precisely. The claim "this character carries it"
+  // is smoothed against the vault base rate exactly like behavioral kinds:
+  // sal = log2((1 + 0.5) / (deg/N + 0.5)) — monotone in rarity, bounded at
+  // ~1.6 bits, so a single-source wiki label can never outrank filmed
+  // episodes (duos reach ~17 bits). No lift badge: the honest claim is the
+  // carrier count, not a probability.
+  for (const [slug, keys] of charTropeKeys) {
+    const id = `character:${slug}`;
+    for (const k of keys) {
+      const deg = s.carrierCount.get(k) || 1;
+      const base = deg / Math.max(1, s.nCarriers);
+      const sal = Math.max(0.15, salienceBits(1, base));
+      link(adjacency, id, `trope:${k}`, 'carries', Math.round(sal * 100) / 100, 1);
+    }
+  }
+
+  // ---- appears — char ↔ show, lifted against both footprints ------------
+  // one edge per pair: episode co-cast evidence when it exists, else a
+  // plain filmography edge (w = 1, no lift claimed — no episodes, no proof).
+  const filmoLinked = new Set<string>();
+  const nCast = Math.max(1, s.nCastEps);
+  for (const [ck, obs] of epAppearPair) {
+    const [slug, show] = ck.split('|');
+    if (!nodes.has(`character:${slug}`) || !nodes.has(`show:${show}`)) continue;
+    filmoLinked.add(`${slug}|${show}`);
+    const exp = ((s.epFoot.get(slug) || 0) * (s.showEps.get(show) || 0)) / nCast;
+    const sal = salienceBits(obs, exp);
+    link(adjacency, `character:${slug}`, `show:${show}`, 'appears',
+      Math.max(0.15, sal), obs, liftBadge(sal));
+  }
+  for (const c of chars) {
+    for (const sRec of (c.shows || [])) {
+      const show = sRec?.show;
+      if (!show || !nodes.has(`show:${show}`)) continue;
+      const key = `${c.slug}|${show}`;
+      if (filmoLinked.has(key)) continue;
+      link(adjacency, `character:${c.slug}`, `show:${show}`, 'appears', 1, 0);
+    }
+  }
+
+  // ---- bond — typed canon relationships (no null model; canon is canon) --
+  for (const c of chars) {
+    for (const r of (c.relationships || [])) {
+      const slug = r?.slug;
+      if (!slug || slug === c.slug) continue;
+      const other = `character:${slug}`;
+      if (!nodes.has(other)) continue; // relationship to a non-vault name
+      link(adjacency, `character:${c.slug}`, other, 'bond', 2, 1, String(r.kind || 'linked'));
+    }
+  }
+
+  // ---- duos — screen chemistry, lifted against both footprints -----------
+  // Expected shared episodes under independence: eps_a × eps_b / N_cast.
+  // Two ubiquitous characters sharing a table read is chance; two homebodies
+  // sharing 25 episodes is chemistry. obs ≥ 2 kills one-off noise.
+  const DUOS_PER_CHAR = 8;
+  const duoPairs = new Map<string, { n: number; sal: number }>();
+  for (const [slug, partners] of duoVotes) {
+    if (!nodes.has(`character:${slug}`)) continue;
+    const fa = s.epFoot.get(slug) || 0;
+    const ranked: Array<{ o: string; n: number; sal: number }> = [];
+    for (const [o, n] of partners) {
+      if (!nodes.has(`character:${o}`) || n < 2) continue;
+      const fb = s.epFoot.get(o) || 0;
+      const exp = (fa * fb) / nCast;
+      ranked.push({ o, n, sal: salienceBits(n, exp) });
+    }
+    ranked.sort((x, y) => y.sal - x.sal);
+    for (const { o, n, sal } of ranked.slice(0, DUOS_PER_CHAR)) {
+      const key = slug < o ? `${slug}|${o}` : `${o}|${slug}`;
+      const prev = duoPairs.get(key);
+      if (!prev || sal > prev.sal) duoPairs.set(key, { n, sal });
+    }
+  }
+  for (const [key, { n, sal }] of duoPairs) {
+    const [a, b] = key.split('|');
+    link(adjacency, `character:${a}`, `character:${b}`, 'duo',
+      Math.max(0.1, Math.round(sal * 100) / 100), n, liftBadge(sal),
+      `${n} episode${n === 1 ? '' : 's'} together`);
+  }
+
+  // ---- plays — trope ↔ show, lifted against both footprints --------------
+  const nTagged = Math.max(1, s.nTaggedEps);
+  for (const [kk, obs] of playPair) {
+    const [k, show] = kk.split('|');
+    if (!nodes.has(`trope:${k}`) || !nodes.has(`show:${show}`)) continue;
+    const exp = ((s.tropeEps.get(k) || 0) * (s.showEps.get(show) || 0)) / nTagged;
+    const sal = salienceBits(obs, exp);
+    link(adjacency, `trope:${k}`, `show:${show}`, 'plays',
+      Math.max(0.15, Math.round(sal * 100) / 100), obs, liftBadge(sal));
+  }
+
+  // ---- trope↔trope companions — two populations, each lifted -------------
+  // screen co-tags (episodes that play both) count full; corpus co-carriage
+  // (characters that carry both) counts half — screen truth is the truth.
+  const PAIRS_PER_TROPE = 6;
+  /** normalized "a|b" -> { obsE, obsC } */
+  const pairEvidence = new Map<string, { obsE: number; obsC: number }>();
+  for (const [key, obsE] of pairVotesE) {
+    let e = pairEvidence.get(key);
+    if (!e) { e = { obsE: 0, obsC: 0 }; pairEvidence.set(key, e); }
+    e.obsE = obsE;
+  }
+  for (const [, keys] of charTropeKeys) {
+    for (let i = 0; i < keys.length; i++) {
+      for (let j = i + 1; j < keys.length; j++) {
+        const a = keys[i], b = keys[j];
+        if (a === b) continue;
+        const key = a < b ? `${a}|${b}` : `${b}|${a}`;
+        let e = pairEvidence.get(key);
+        if (!e) { e = { obsE: 0, obsC: 0 }; pairEvidence.set(key, e); }
+        e.obsC++;
+      }
+    }
+  }
+  const pairSal = new Map<string, number>();
+  const pairN = new Map<string, number>();
+  for (const [key, { obsE, obsC }] of pairEvidence) {
+    if (obsE + obsC < 2) continue; // single sightings carry no weight
+    const [a, b] = key.split('|');
+    const expE = ((s.tropeEps.get(a) || 0) * (s.tropeEps.get(b) || 0)) / nTagged;
+    const expC = ((s.carrierCount.get(a) || 0) * (s.carrierCount.get(b) || 0)) / Math.max(1, s.nCarriers);
+    const sal = salienceBits(obsE, expE) + 0.5 * salienceBits(obsC, expC);
+    pairSal.set(key, sal);
+    pairN.set(key, obsE + obsC);
+  }
+  const companionRank = new Map<string, Array<{ o: string; sal: number; n: number }>>();
+  for (const [key, sal] of pairSal) {
+    const [a, b] = key.split('|');
+    const n = pairN.get(key) || 0;
+    for (const [self, other] of [[a, b], [b, a]] as Array<[string, string]>) {
+      let arr = companionRank.get(self);
+      if (!arr) { arr = []; companionRank.set(self, arr); }
+      arr.push({ o: other, sal, n });
+    }
+  }
+  const linkedPairs = new Set<string>();
+  for (const [k, arr] of companionRank) {
+    if (!tropeKeySet.has(k)) continue;
+    arr.sort((x, y) => y.sal - x.sal);
+    for (const { o, sal, n } of arr.slice(0, PAIRS_PER_TROPE)) {
+      const key = k < o ? `${k}|${o}` : `${o}|${k}`;
+      if (linkedPairs.has(key)) continue;
+      linkedPairs.add(key);
+      link(adjacency, `trope:${k}`, `trope:${o}`, 'pairs',
+        Math.max(0.1, Math.round(sal * 100) / 100), n, liftBadge(sal));
     }
   }
 
   // ---- search index -------------------------------------------------------
   s.suggestIndex = [...nodes.values()].map(n => ({
-    id: n.id, labelLower: n.label.toLowerCase(),
-    subLower: (n.sub ?? '').toLowerCase(),
-    type: n.type, weight: n.weight,
+    id: n.id, labelLower: n.label.toLowerCase(), type: n.type, weight: n.weight,
   }));
 
   s.census = {
@@ -362,6 +510,16 @@ async function ensureBrain(): Promise<BrainState> {
   return s;
 }
 
+/** Adjacency as a set — bridge checks in insights hammer this. */
+function adjSet(s: BrainState, id: string): Set<string> {
+  let set = s.adjSets.get(id);
+  if (!set) {
+    set = new Set((s.adjacency.get(id) || []).map(e => e.to));
+    s.adjSets.set(id, set);
+  }
+  return set;
+}
+
 // ---------------------------------------------------------------------------
 // query surface
 // ---------------------------------------------------------------------------
@@ -373,14 +531,14 @@ export interface BrainSubgraph {
 }
 
 /** Budgeted induced subgraph: keeps only edges whose BOTH endpoints were
- *  selected, capped for a readable canvas. */
+ *  selected, capped for a readable canvas. Sorted by salience. */
 function induced(s: BrainState, ids: Set<string>, cap: number): BrainEdge[] {
   const out: BrainEdge[] = [];
   for (const id of ids) {
     for (const e of s.adjacency.get(id) || []) {
       if (!ids.has(e.to)) continue;
       // undirected dedupe: keep when id < to (string order)
-      if (id < e.to) out.push({ a: id, b: e.to, kind: e.kind, w: e.w, label: e.label });
+      if (id < e.to) out.push({ a: id, b: e.to, kind: e.kind, w: e.w, n: e.n, lift: e.lift, label: e.label });
     }
   }
   out.sort((x, y) => y.w - x.w);
@@ -400,9 +558,8 @@ export async function brainOverview(): Promise<BrainSubgraph> {
 }
 
 /** The local graph around one node. Depth 1 takes the strongest neighbors
- *  (weight-sorted, budgeted); depth 2 lets each frontier node contribute a
- *  few of its own. Type filters let the canvas focus (characters only,
- *  tropes only, …) without rebuilding the index. */
+ *  (salience-sorted, budgeted); depth 2 lets each frontier node contribute a
+ *  few of its own. Type filters let the canvas focus without rebuilding. */
 export async function brainNeighborhood(
   centerId: string,
   opts: { depth?: 1 | 2; types?: BrainNodeType[]; budget?: number } = {},
@@ -436,7 +593,7 @@ export async function brainNeighborhood(
     return out;
   };
 
-  // depth 1 — the center's strongest connections
+  // depth 1 — the center's most meaningful connections
   const frontier = pickBest(centerId, Math.min(46, budget), new Set([centerId]));
   // depth 2 — each neighbor contributes a few of its own
   if (depth === 2) {
@@ -452,103 +609,61 @@ export async function brainNeighborhood(
   return { nodes, edges: induced(s, picked, 300), center: centerId };
 }
 
-/** A node's strongest neighbors plus every edge among them — the payload
- *  behind "grow this node in place" on the canvas. The client merges it
- *  into the graph it already holds, so exploring never scrambles the
- *  user's mental map (nodes keep their positions, new ones sprout around
- *  the seed). */
-export async function brainExpand(
-  centerId: string, limit = 12,
-): Promise<BrainSubgraph | null> {
-  const s = await ensureBrain();
-  const center = s.nodes.get(centerId);
-  if (!center) return null;
-  const cap = Math.max(4, Math.min(24, limit));
-  const neighbors = (s.adjacency.get(centerId) || [])
-    .map(e => ({ e, n: s.nodes.get(e.to) }))
-    .filter(x => !!x.n)
-    .sort((x, y) => y.e.w - x.e.w)
-    .slice(0, cap)
-    .map(x => x.n!);
-  const ids = new Set<string>([centerId, ...neighbors.map(n => n.id)]);
-  const edges: BrainEdge[] = [];
-  for (const id of ids) {
-    for (const e of s.adjacency.get(id) || []) {
-      if (!ids.has(e.to)) continue;
-      // undirected dedupe — keep when id < to (string order)
-      if (id < e.to) edges.push({ a: id, b: e.to, kind: e.kind, w: e.w, label: e.label });
-    }
-  }
-  edges.sort((x, y) => y.w - x.w);
-  return { nodes: [center, ...neighbors], edges, center: centerId };
-}
-
 export interface BrainPath {
   found: boolean;
   hops: Array<{ node: BrainNode; via?: BrainEdgeKind; label?: string }>;
   nodes: BrainNode[];
   edges: BrainEdge[];
+  /** the strongest-evidence route — same shape as the shortest chain, null
+   *  when the shortest route already IS the strongest */
+  salient?: {
+    hops: BrainPath['hops'];
+    nodes: BrainNode[];
+    edges: BrainEdge[];
+  } | null;
 }
 
-/** The strongest shortest chain between any two nodes. One BFS from the
- *  target maps the hop distance for the whole graph; the walk back from
- *  the source then always takes the heaviest edge that stays on a
- *  shortest chain (ties broken by node weight). Same cost as a plain BFS
- *  — but the answer is the most meaningful route, not whichever neighbor
- *  a scan happened to meet first. The Obsidian "how is X connected to Y"
- *  readout: Batman → carries → Anti-Villain → pairs → Knight Templar →
- *  carried by → Doctor Doom. */
+/** Shortest hop chain between any two nodes — BFS over the full graph.
+ *  The Obsidian "how is X connected to Y" answer: Batman → carries →
+ *  Anti-Villain → pairs → Knight Templar → carried by → Doctor Doom. */
 export async function brainPath(fromId: string, toId: string): Promise<BrainPath> {
   const s = await ensureBrain();
   const from = s.nodes.get(fromId);
   const to = s.nodes.get(toId);
-  if (!from || !to) return { found: false, hops: [], nodes: [], edges: [] };
+  if (!from || !to) return { found: false, hops: [], nodes: [], edges: [], salient: null };
   if (fromId === toId) {
-    return { found: true, hops: [{ node: from }], nodes: [from], edges: [] };
+    return { found: true, hops: [{ node: from }], nodes: [from], edges: [], salient: null };
   }
 
-  // 1) BFS from the TARGET — hop distance for every node (early exit at source)
-  const dist = new Map<string, number>([[toId, 0]]);
-  let frontier = [toId];
-  let d = 0;
-  while (frontier.length > 0 && !dist.has(fromId)) {
-    d++;
+  const prev = new Map<string, { from: string; kind: BrainEdgeKind; w: number; n?: number; lift?: number; label?: string }>();
+  const seen = new Set<string>([fromId]);
+  let queue = [fromId];
+  let found = false;
+  while (queue.length > 0 && !found) {
     const next: string[] = [];
-    for (const cur of frontier) {
+    for (const cur of queue) {
       for (const e of s.adjacency.get(cur) || []) {
-        if (dist.has(e.to)) continue;
-        dist.set(e.to, d);
-        if (e.to === fromId) break;
+        if (seen.has(e.to)) continue;
+        seen.add(e.to);
+        prev.set(e.to, { from: cur, kind: e.kind, w: e.w, n: e.n, lift: e.lift, label: e.label });
+        if (e.to === toId) { found = true; break; }
         next.push(e.to);
       }
+      if (found) break;
     }
-    frontier = next;
+    queue = next;
   }
-  if (!dist.has(fromId)) return { found: false, hops: [], nodes: [], edges: [] };
+  if (!found) return { found: false, hops: [], nodes: [], edges: [], salient: null };
 
-  // 2) greedy walk from the SOURCE — strongest edge among the neighbors
-  //    that stay one hop closer to the target
-  const prev = new Map<string, { from: string; kind: BrainEdgeKind; w: number; label?: string }>();
-  const chain: string[] = [fromId];
-  let cursor = fromId;
-  while (cursor !== toId) {
-    const want = (dist.get(cursor) ?? 0) - 1;
-    let best: { to: string; kind: BrainEdgeKind; w: number; label?: string } | null = null;
-    let bestNodeW = -1;
-    for (const e of s.adjacency.get(cursor) || []) {
-      if ((dist.get(e.to) ?? Infinity) !== want) continue;
-      const nw = s.nodes.get(e.to)?.weight ?? 0;
-      if (!best || e.w > best.w || (e.w === best.w && nw > bestNodeW)) {
-        best = { to: e.to, kind: e.kind, w: e.w, label: e.label };
-        bestNodeW = nw;
-      }
-    }
-    if (!best) return { found: false, hops: [], nodes: [], edges: [] }; // unreachable
-    prev.set(best.to, { from: cursor, kind: best.kind, w: best.w, label: best.label });
-    chain.push(best.to);
-    cursor = best.to;
+  // reconstruct the shortest chain
+  const chain: string[] = [toId];
+  let cursor = toId;
+  while (cursor !== fromId) {
+    const p = prev.get(cursor);
+    if (!p) break;
+    cursor = p.from;
+    chain.unshift(cursor);
   }
-
   const hops: BrainPath['hops'] = [];
   for (let i = 0; i < chain.length; i++) {
     const node = s.nodes.get(chain[i])!;
@@ -560,14 +675,103 @@ export async function brainPath(fromId: string, toId: string): Promise<BrainPath
   const edges: BrainEdge[] = [];
   for (let i = 1; i < chain.length; i++) {
     const p = prev.get(chain[i])!;
-    edges.push({ a: p.from, b: chain[i], kind: p.kind, w: p.w, label: p.label });
+    edges.push({ a: p.from, b: chain[i], kind: p.kind, w: p.w, n: p.n, lift: p.lift, label: p.label });
   }
-  return { found: true, hops, nodes, edges };
+
+  // ---- the strongest route: Dijkstra over evidence costs ------------------
+  // cost per edge = 1 / (1 + salience) — strong edges are nearly free, hub
+  // noise is expensive, so the chain the brain prefers is the one where
+  // every hop carries actual evidence. Hops capped so it can't wander.
+  const MAX_HOPS = 8;
+  const cost = new Map<string, number>([[fromId, 0]]);
+  const hopsTaken = new Map<string, number>([[fromId, 0]]);
+  const prevS = new Map<string, { from: string; kind: BrainEdgeKind; w: number; n?: number; lift?: number; label?: string }>();
+  // array-based binary min-heap — the graph is ~10⁴ nodes, so this is enough
+  const heap: Array<{ id: string; c: number }> = [{ id: fromId, c: 0 }];
+  const push = (n: { id: string; c: number }) => {
+    heap.push(n);
+    let i = heap.length - 1;
+    while (i > 0) {
+      const p = (i - 1) >> 1;
+      if (heap[p].c <= heap[i].c) break;
+      [heap[p], heap[i]] = [heap[i], heap[p]];
+      i = p;
+    }
+  };
+  const pop = (): { id: string; c: number } | undefined => {
+    if (heap.length === 0) return undefined;
+    const top = heap[0];
+    const last = heap.pop()!;
+    if (heap.length > 0) {
+      heap[0] = last;
+      let i = 0;
+      for (;;) {
+        const l = 2 * i + 1, r = l + 1;
+        let m = i;
+        if (l < heap.length && heap[l].c < heap[m].c) m = l;
+        if (r < heap.length && heap[r].c < heap[m].c) m = r;
+        if (m === i) break;
+        [heap[m], heap[i]] = [heap[i], heap[m]];
+        i = m;
+      }
+    }
+    return top;
+  };
+  while (heap.length > 0) {
+    const cur = pop()!;
+    const dc = cost.get(cur.id) ?? Infinity;
+    if (cur.c > dc + 1e-12) continue; // stale heap entry
+    if (cur.id === toId) break;
+    const ch = hopsTaken.get(cur.id) ?? 0;
+    if (ch >= MAX_HOPS) continue;
+    for (const e of s.adjacency.get(cur.id) || []) {
+      const step = 1 / (1 + Math.max(0, e.w));
+      const nc = cur.c + step;
+      const nh = ch + 1;
+      if (nh > MAX_HOPS) continue;
+      if (nc < (cost.get(e.to) ?? Infinity) - 1e-12) {
+        cost.set(e.to, nc);
+        hopsTaken.set(e.to, nh);
+        prevS.set(e.to, { from: cur.id, kind: e.kind, w: e.w, n: e.n, lift: e.lift, label: e.label });
+        push({ id: e.to, c: nc });
+      }
+    }
+  }
+
+  let salient: BrainPath['salient'] = null;
+  if (prevS.has(toId)) {
+    const chainS: string[] = [toId];
+    let c2 = toId;
+    while (c2 !== fromId) {
+      const p = prevS.get(c2);
+      if (!p) break;
+      c2 = p.from;
+      chainS.unshift(c2);
+    }
+    const same = chainS.length === chain.length && chainS.every((id, i) => id === chain[i]);
+    if (!same) {
+      const hopsS: BrainPath['hops'] = [];
+      for (let i = 0; i < chainS.length; i++) {
+        const node = s.nodes.get(chainS[i])!;
+        if (i === 0) { hopsS.push({ node }); continue; }
+        const p = prevS.get(chainS[i])!;
+        hopsS.push({ node, via: p.kind, label: p.label });
+      }
+      const nodesS = chainS.map(id => s.nodes.get(id)!);
+      const edgesS: BrainEdge[] = [];
+      for (let i = 1; i < chainS.length; i++) {
+        const p = prevS.get(chainS[i])!;
+        edgesS.push({ a: p.from, b: chainS[i], kind: p.kind, w: p.w, n: p.n, lift: p.lift, label: p.label });
+      }
+      salient = { hops: hopsS, nodes: nodesS, edges: edgesS };
+    }
+  }
+
+  return { found: true, hops, nodes, edges, salient };
 }
 
-/** Node search for the graph picker — substring over labels and
- *  franchises, ranked by weight so the most-connected vault faces surface
- *  first. */
+/** Node search for the graph picker — substring over labels, ranked by
+ *  weight so the most-connected vault faces surface first. */
 export async function brainSuggest(q: string, limit = 8): Promise<BrainNode[]> {
   const s = await ensureBrain();
   const needle = q.trim().toLowerCase();
@@ -575,13 +779,10 @@ export async function brainSuggest(q: string, limit = 8): Promise<BrainNode[]> {
   const starts: BrainNode[] = [];
   const contains: BrainNode[] = [];
   for (const rec of s.suggestIndex) {
-    // subLower is ??-guarded: a memo built by an older build of this module
-    // can survive hot reloads in dev and lack the field
-    const subLower = rec.subLower ?? '';
     if (rec.labelLower.startsWith(needle)) {
       const n = s.nodes.get(rec.id)!;
       if (n) starts.push(n);
-    } else if (rec.labelLower.includes(needle) || subLower.includes(needle)) {
+    } else if (rec.labelLower.includes(needle)) {
       const n = s.nodes.get(rec.id)!;
       if (n) contains.push(n);
     }
@@ -598,4 +799,255 @@ export async function brainStats(): Promise<BrainState['census'] & { topHubs: Br
     .slice(0, 5)
     .map(x => x.n);
   return { ...s.census, topHubs: hubs };
+}
+
+// ---------------------------------------------------------------------------
+// insights — the brain's derived judgments, not just its stored facts
+// ---------------------------------------------------------------------------
+
+export interface BrainInsight {
+  /** one human sentence the brain is willing to defend */
+  text: string;
+  /** node id the claim points at — clicking navigates there */
+  to?: string;
+  /** lift when the claim is a beyond-chance pairing */
+  lift?: number;
+}
+
+export interface BrainInsights {
+  id: string;
+  type: BrainNodeType;
+  label: string;
+  /** pairings that beat chance — "shared screen with X, 13× more likely" */
+  signature: BrainInsight[];
+  /** "the only known bridge between X and Y" — structural brokerage */
+  bridges: BrainInsight[];
+  /** concentration the node didn't choose but the data did */
+  enrichment: BrainInsight[];
+  /** how the node deviates from its peers */
+  anomaly: BrainInsight[];
+}
+
+function median(sorted: number[]): number {
+  if (sorted.length === 0) return 0;
+  const mid = sorted.length >> 1;
+  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+}
+
+/** What the brain has worked out about one node — the derived layer no
+ *  co-occurrence store can offer: which pairings are real, where the node
+ *  sits structurally, and how it deviates from its own kind. */
+export async function brainInsights(id: string): Promise<BrainInsights | null> {
+  const s = await ensureBrain();
+  const node = s.nodes.get(id);
+  if (!node) return null;
+
+  // ---- signature: strongest evidence-backed pairings ----------------------
+  // a portfolio, not a monotone dump — max 2 claims per edge kind, so one
+  // category of evidence can't crowd out the rest of the story.
+  const signature: BrainInsight[] = [];
+  const others = (s.adjacency.get(id) || [])
+    .map(e => ({ e, n: s.nodes.get(e.to) }))
+    .filter(x => x.n)
+    .sort((x, y) => y.e.w - x.e.w);
+  const PER_KIND = 2;
+  const kindTaken = new Map<BrainEdgeKind, number>();
+  const take = (kind: BrainEdgeKind): boolean => {
+    const t = kindTaken.get(kind) || 0;
+    if (t >= PER_KIND) return false;
+    kindTaken.set(kind, t + 1);
+    return true;
+  };
+  for (const { e, n } of others) {
+    if (signature.length >= 6) break;
+    if (e.kind === 'bond') {
+      if (!take('bond')) continue;
+      signature.push({
+        text: `Canon bond with ${n!.label} — ${e.label || 'linked'}.`,
+        to: e.to,
+      });
+      continue;
+    }
+    if (e.kind === 'carries') {
+      // attributive: ranked by damped rarity; the carrier count is the claim
+      if (!take('carries')) continue;
+      const deg = s.carrierCount.get(n!.key!) || 0;
+      const unit = deg === 1 ? 'vault character does' : 'vault characters do';
+      if (node.type === 'character') {
+        signature.push({
+          text: `Carries ${n!.label} — only ${deg.toLocaleString()} ${unit}.`,
+          to: e.to,
+        });
+      } else {
+        signature.push({
+          text: `Carried by ${n!.label}${deg <= 15 ? ' — one of only a handful of carriers' : ''}.`,
+          to: e.to,
+        });
+      }
+      continue;
+    }
+    // behavioral kinds must beat chance before the brain will defend them
+    const lift = e.lift ?? 0;
+    if (lift < 1.15) continue;
+    if (!take(e.kind)) continue;
+    const bits = fmtX(lift);
+    if (e.kind === 'duo') {
+      signature.push({
+        text: `Shared screen with ${n!.label} — ${e.n || 0} episodes together, ${bits}× more likely than chance.`,
+        to: e.to, lift,
+      });
+    } else if (e.kind === 'pairs') {
+      signature.push({
+        text: `Plays with ${n!.label} — ${bits}× more likely to share a stage than chance.`,
+        to: e.to, lift,
+      });
+    } else if (e.kind === 'appears') {
+      const eps = e.n || 0;
+      if (node.type === 'character') {
+        signature.push({
+          text: `Appears in ${n!.label}${eps ? ` — ${eps.toLocaleString()} episode${eps === 1 ? '' : 's'}, ${bits}× chance` : ' (filmography)'}.`,
+          to: e.to, lift: eps ? lift : undefined,
+        });
+      } else {
+        signature.push({
+          text: `${n!.label} appears here — ${eps.toLocaleString()} episode${eps === 1 ? '' : 's'}, ${bits}× chance.`,
+          to: e.to, lift,
+        });
+      }
+    } else if (e.kind === 'plays') {
+      const eps = e.n || 0;
+      signature.push({
+        text: node.type === 'show'
+          ? `Plays ${n!.label} — ${eps.toLocaleString()} episode${eps === 1 ? '' : 's'}, ${bits}× chance.`
+          : `Played in ${n!.label} — ${eps.toLocaleString()} episode${eps === 1 ? '' : 's'}, ${bits}× chance.`,
+        to: e.to, lift,
+      });
+    }
+  }
+
+  // ---- bridges: pairs this node uniquely connects -------------------------
+  // both endpoints must have a life outside this pairing (adjacency ≥ 3) —
+  // otherwise every character is trivially the sole bridge between its own
+  // private tropes, and the claim means nothing.
+  const bridges: BrainInsight[] = [];
+  const near = others
+    .filter(x => x.e.w >= 0.3 && x.n && (s.adjacency.get(x.e.to) || []).length >= 3)
+    .slice(0, 24)
+    .map(x => ({ id: x.e.to, w: x.e.w, n: x.n! }));
+  if (near.length >= 2) {
+    const seenBridges = new Set<string>();
+    const candidates: Array<{ text: string; strength: number }> = [];
+    for (let i = 0; i < near.length; i++) {
+      for (let j = i + 1; j < near.length; j++) {
+        const x = near[i], y = near[j];
+        if (adjSet(s, x.id).has(y.id)) continue; // they know each other
+        const bkey = x.id < y.id ? `${x.id}|${y.id}` : `${y.id}|${x.id}`;
+        if (seenBridges.has(bkey)) continue;
+        seenBridges.add(bkey);
+        candidates.push({
+          text: `The only known bridge between ${x.n.label} and ${y.n.label}.`,
+          strength: Math.min(x.w, y.w),
+        });
+      }
+    }
+    candidates.sort((a, b) => b.strength - a.strength);
+    for (const c of candidates.slice(0, 6)) bridges.push({ text: c.text });
+  }
+
+  // ---- enrichment: concentration the data found, not the canon ----------
+  const enrichment: BrainInsight[] = [];
+  if (node.type === 'trope' && node.key) {
+    const carriers = s.carrierCount.get(node.key) || 0;
+    const ff = s.carrierFranchise.get(node.key);
+    if (ff && carriers >= 5) {
+      const [topFr, topN] = [...ff.entries()].sort((a, b) => b[1] - a[1])[0];
+      const share = topN / carriers;
+      const base = (s.franchiseChars.get(topFr) || 0) / Math.max(1, s.census.characters);
+      const boost = base > 0 ? share / base : 0;
+      if (share >= 0.35 && boost >= 2) {
+        enrichment.push({
+          text: `${Math.round(share * 100)}% of its ${carriers.toLocaleString()} carriers come from ${topFr} media — ${fmtX(boost)}× the vault rate.${share >= 0.5 ? ' A signature trope of the franchise.' : ''}`,
+        });
+      }
+    }
+  }
+  if (node.type === 'character' && node.slug) {
+    const keys = (s.adjacency.get(id) || []).filter(e => e.kind === 'carries');
+    let rare = 0;
+    for (const e of keys) {
+      const k = s.nodes.get(e.to)?.key;
+      if (k && (s.carrierCount.get(k) || 0) <= 15) rare++;
+    }
+    if (rare >= 3) {
+      enrichment.push({
+        text: `Owns ${rare} tropes carried by ≤15 vault characters — a distinctive DNA, not a stock build.`,
+      });
+    }
+  }
+  if (node.type === 'show' && node.show) {
+    const playsLifts = (s.adjacency.get(id) || [])
+      .filter(e => e.kind === 'plays' && (e.lift ?? 0) >= 2)
+      .sort((a, b) => (b.lift ?? 0) - (a.lift ?? 0))
+      .slice(0, 3);
+    if (playsLifts.length > 0) {
+      for (const e of playsLifts) {
+        const n = s.nodes.get(e.to);
+        if (n) {
+          enrichment.push({
+            text: `Runs on ${n.label} — ${fmtX(e.lift!)}× the archive's baseline for this series size.`,
+            to: e.to, lift: e.lift,
+          });
+        }
+      }
+    }
+  }
+
+  // ---- anomaly: deviation from the node's own kind ------------------------
+  const anomaly: BrainInsight[] = [];
+  if (node.type === 'character') {
+    const keys = (s.adjacency.get(id) || []).filter(e => e.kind === 'carries').length;
+    const peers = (s.franchiseCarries.get(node.sub || '') || []).slice().sort((a, b) => a - b);
+    if (peers.length >= 8) {
+      const med = median(peers);
+      if (med >= 2) {
+        const ratio = keys / med;
+        if (ratio >= 1.5) {
+          anomaly.push({
+            text: `Carries ${keys.toLocaleString()} tropes — ${fmtX(ratio)}× the ${node.sub} median (${Math.round(med)}). Trope-heavy by design.`,
+          });
+        } else if (ratio <= 0.6) {
+          anomaly.push({
+            text: `Carries only ${keys.toLocaleString()} tropes vs the ${node.sub} median of ${Math.round(med)} — defined by presence, not pattern.`,
+          });
+        }
+      }
+    }
+  }
+  if (node.type === 'trope' && node.key) {
+    const cat = node.sub;
+    const peers = cat ? (s.catUsage.get(cat) || []).slice().sort((a, b) => a - b) : [];
+    if (peers.length >= 10) {
+      const med = median(peers);
+      if (med > 0) {
+        const ratio = node.weight / med;
+        if (ratio >= 1.5) {
+          anomaly.push({
+            text: `${node.weight.toLocaleString()} write-ups — ${fmtX(ratio)}× the "${cat}" category median (${Math.round(med)}).`,
+          });
+        }
+      }
+    }
+  }
+  if (node.type === 'show') {
+    const peers = [...s.showEps.values()].sort((a, b) => a - b);
+    const med = median(peers);
+    const mine = s.showEps.get(node.show!) || 0;
+    if (med >= 4 && mine >= med * 1.5) {
+      anomaly.push({
+        text: `${mine.toLocaleString()} episodes archived — ${fmtX(mine / med)}× the median series size (${Math.round(med)}).`,
+      });
+    }
+  }
+
+  return { id, type: node.type, label: node.label, signature, bridges, enrichment, anomaly };
 }

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import {
-  brainNeighborhood, brainOverview, brainPath, brainStats, brainSuggest, brainExpand,
-  type BrainEdge, type BrainEdgeKind, type BrainNode, type BrainNodeType,
+  brainInsights, brainNeighborhood, brainOverview, brainPath, brainStats, brainSuggest,
+  type BrainEdge, type BrainEdgeKind, type BrainInsights, type BrainNode, type BrainNodeType,
   type BrainSubgraph,
 } from '@/lib/brain';
 
@@ -9,7 +9,7 @@ export const dynamic = 'force-dynamic';
 
 /** Re-exported so a client can `import type` the contract from the route
  *  that serves it (the pattern /api/chemistry and /api/shared-stories use). */
-export type { BrainNode, BrainEdge, BrainEdgeKind, BrainNodeType, BrainSubgraph } from '@/lib/brain';
+export type { BrainNode, BrainEdge, BrainEdgeKind, BrainNodeType, BrainSubgraph, BrainInsights } from '@/lib/brain';
 
 export interface BrainGraphResponse {
   nodes: BrainNode[];
@@ -24,6 +24,12 @@ export interface BrainPathResponse {
   hops: Array<{ id: string; label: string; type: BrainNodeType; via?: BrainEdgeKind; label2?: string }>;
   nodes: BrainNode[];
   edges: BrainEdge[];
+  /** the strongest-evidence route — null when the shortest one already is */
+  salient?: {
+    hops: BrainPathResponse['hops'];
+    nodes: BrainNode[];
+    edges: BrainEdge[];
+  } | null;
 }
 
 const TYPES: BrainNodeType[] = ['character', 'trope', 'show'];
@@ -41,10 +47,9 @@ function parseTypes(raw: string | null): BrainNodeType[] | undefined {
  *   ?mode=overview                  the curated hub graph (no center yet)
  *   ?mode=graph&id=character:batman[&depth=1|2][&types=character,trope,show]
  *                                   the local graph around one node
- *   ?mode=expand&id=<id>[&limit=12] a node's strongest neighbors + the edges
- *                                   among them (grow-in-place on the canvas)
- *   ?mode=path&from=<id>&to=<id>    strongest shortest hop chain across the brain
- *   ?mode=suggest&q=<substring>     node picker results (labels + franchises)
+ *   ?mode=path&from=<id>&to=<id>    shortest + strongest hop chains
+ *   ?mode=suggest&q=<substring>     node picker results
+ *   ?mode=insights&id=<id>          the brain's derived judgments about a node
  */
 export async function GET(req: NextRequest) {
   try {
@@ -54,6 +59,14 @@ export async function GET(req: NextRequest) {
     if (mode === 'stats') {
       const stats = await brainStats();
       return NextResponse.json(stats);
+    }
+
+    if (mode === 'insights') {
+      const id = sp.get('id') || '';
+      if (!id) return NextResponse.json({ error: 'provide a node id' }, { status: 400 });
+      const insights = await brainInsights(id);
+      if (!insights) return NextResponse.json({ error: 'node not found in the brain' }, { status: 404 });
+      return NextResponse.json(insights);
     }
 
     if (mode === 'suggest') {
@@ -70,25 +83,20 @@ export async function GET(req: NextRequest) {
         return NextResponse.json({ error: 'provide both from and to node ids' }, { status: 400 });
       }
       const p = await brainPath(from, to);
+      const toHops = (h: typeof p.hops) => h.map(x => ({
+        id: x.node.id, label: x.node.label, type: x.node.type,
+        via: x.via, label2: x.label,
+      }));
       const body: BrainPathResponse = {
         found: p.found,
-        hops: p.hops.map(h => ({
-          id: h.node.id, label: h.node.label, type: h.node.type,
-          via: h.via, label2: h.label,
-        })),
+        hops: toHops(p.hops),
         nodes: p.nodes,
         edges: p.edges,
+        salient: p.salient
+          ? { hops: toHops(p.salient.hops), nodes: p.salient.nodes, edges: p.salient.edges }
+          : null,
       };
       return NextResponse.json(body);
-    }
-
-    if (mode === 'expand') {
-      const id = sp.get('id') || '';
-      if (!id) return NextResponse.json({ error: 'provide a node id' }, { status: 400 });
-      const limit = Math.min(24, Math.max(4, Number(sp.get('limit')) || 12));
-      const sub = await brainExpand(id, limit);
-      if (!sub) return NextResponse.json({ error: 'node not found in the brain' }, { status: 404 });
-      return NextResponse.json({ nodes: sub.nodes, edges: sub.edges, center: sub.center });
     }
 
     // overview or graph — both return a canvas-ready subgraph + census
