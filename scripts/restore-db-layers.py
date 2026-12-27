@@ -23,10 +23,18 @@ at all:
 Existing non-empty DB values always win (gap-FILL, never overwrite), so the
 script is idempotent and safe to run after every boot sync.
 
-Known limitation: Trope.category / Trope.atlasData (the Trope Atlas research
-merge, scraper/atlas-import.py) need upload/atlas_payload.json, which this
-sandbox no longer has — those columns restore as NULL and the codex's
-category lens stays empty until the atlas payload is re-obtained.
+Follow-up, 2026-12-27: this script does NOT restore Trope.category /
+Trope.atlasData (the Trope Atlas research merge). Those come from
+  python3 scraper/atlas-import.py
+which reads upload/atlas_payload.json — the 32MB research corpus IS present
+in this sandbox (verified present and valid: 32,571 tropes, 26,182
+definitions, 26,593 category memberships, 417 typed relations). The earlier
+"sandbox no longer has it" claim was wrong — the payload had been
+missed during the 2026-12-26 incident response, not lost; it survived the
+container recycle. The import is idempotent and curation-safe (existing
+title/laconic/url/usage and any existing description are never overwritten);
+after it, the codex's category lens and each entry's Atlas research panel
+come back. Run it right after this script whenever a recycle wipes the DB.
 
 Usage: python3 scripts/restore-db-layers.py
 """

@@ -99,7 +99,11 @@ export async function GET(req: NextRequest) {
         take: pageSize,
       }),
       db.trope.count({ where }),
-      db.trope.count({ where: { hasDesc: true } }),
+      // withDesc must carry the SAME filters as total — the codex intro
+      // reads "X of Y entries have full write-ups", and an unscoped
+      // vault-wide count against a filtered total (26,900 of 5,012 under
+      // one category lens) claims the impossible
+      db.trope.count({ where: { ...where, hasDesc: true } }),
       db.trope.findMany({ distinct: ['category'], select: { category: true }, orderBy: { category: 'asc' } }),
     ]);
 

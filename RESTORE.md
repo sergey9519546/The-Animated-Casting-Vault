@@ -33,6 +33,7 @@ and fan ledgers (gap-filled from `scraper/data/narratives-export.json` and
 | Gallery art (referenced set) | `gallery-shards/*.jpg.b64` (see `gallery-shards/manifest.json`) |
 | Episodes + cast sheets | `data-shards/` (`episodes-final.json`, `cast-imdb.json`, ...) |
 | SQLite DB snapshot | `data-shards/custom.db.*.b64` (consistent backup, gzip+base64) |
+| Trope Atlas corpus (trope categories + research records) | sandbox-only: `upload/atlas_payload.json`, restored by `python3 scraper/atlas-import.py` |
 
 ## Honest limits (not in this repo)
 
@@ -54,6 +55,13 @@ and fan ledgers (gap-filled from `scraper/data/narratives-export.json` and
   (`scripts/db-backup.py`).
 - `*.bak-*` snapshot files and `db/backups/` snapshots are historical
   redundancy, not needed for a restore.
+- The Trope Atlas corpus (`upload/atlas_payload.json` + `Trope_Atlas.html`,
+  ~32 MB) lives only in the sandbox bundle — `/upload/` is gitignored, so a
+  fresh clone cannot restore it from this repo. A shard-restore picks the
+  atlas columns up from the DB snapshot; a JSON-only rebuild must re-run
+  `python3 scraper/atlas-import.py` against the payload (idempotent,
+  curation-safe) to light the codex's category lens and the per-entry
+  Atlas research panels.
 
 ## Verifying integrity
 
