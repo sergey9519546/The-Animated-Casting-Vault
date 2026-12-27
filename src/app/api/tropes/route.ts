@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
-import { tropeNormKey } from '@/lib/trope-cache';
+import { buildTropeResolver } from '@/lib/trope-cache';
 
 export const dynamic = 'force-dynamic';
 
@@ -27,18 +27,14 @@ export async function GET(req: NextRequest) {
     const key = sp.get('key');
 
     // carrier index: trope title -> vault characters carrying it. Carrier
-    // strings join through the norm ladder: characters carry wiki page
-    // names ("ArtEvolution") while dictionary rows and the carrier lookup use
-    // spaced titles ("Art Evolution") — indexing ONLY the raw string left
-    // every camelCase carrier invisible on its own codex entry.
+    // strings join through the ONE shared norm ladder (buildTropeResolver in
+    // trope-cache): characters carry wiki page names ("ArtEvolution") while
+    // dictionary rows and the carrier lookup use spaced titles ("Art
+    // Evolution") — indexing ONLY the raw string left every camelCase carrier
+    // invisible on its own codex entry.
     const all = await ensureCache();
     const dictRows = await db.trope.findMany({ select: { key: true, title: true } });
-    const dictByNorm = new Map<string, string>(); // normKey -> dictionary title
-    for (const r of dictRows) {
-      for (const nk of [tropeNormKey(r.title), tropeNormKey(r.key)]) {
-        if (!dictByNorm.has(nk)) dictByNorm.set(nk, r.title);
-      }
-    }
+    const resolveDict = buildTropeResolver(dictRows);
     const byTrope = new Map<string, Array<{ slug: string; name: string; imagePath: string | null; btvaImage: string | null; alignment: string; franchise: string; tier: string; fanScore: number }>>();
     const pushCarrier = (k: string, c: (typeof all)[number]) => {
       const arr = byTrope.get(k) || [];
@@ -54,7 +50,7 @@ export async function GET(req: NextRequest) {
       const indexed = new Set<string>();
       for (const t of c.tropes || []) {
         if (!t) continue;
-        for (const k of [t, dictByNorm.get(tropeNormKey(t)) || t]) {
+        for (const k of [t, resolveDict(t)?.title || t]) {
           if (indexed.has(k)) continue;
           indexed.add(k);
           pushCarrier(k, c);

@@ -14,6 +14,7 @@
 import { db } from '@/lib/db';
 import { ensureCache, type CharacterRow } from '@/lib/character-cache';
 import { storiesGeneration } from '@/lib/stories-cache';
+import { buildTropeResolver, tropeNormKey } from '@/lib/trope-cache';
 import type { LedgerCharLite, LedgerDuo, LedgerEpisodeRef, LedgerMagnet, LedgerResponse, LedgerTrope } from '@/lib/types';
 
 export const MIN_MAGNET_EPS = 6;   // below this a delta is small-sample noise
@@ -227,13 +228,20 @@ export async function ledgerBoards(): Promise<LedgerResponse> {
     .slice(0, 12);
 
   const tropeDict = await db.trope.findMany({ select: { key: true, title: true, hasDesc: true } });
-  const dictByTitle = new Map(tropeDict.map(t => [t.title, t]));
+  // the ONE shared norm ladder (buildTropeResolver in trope-cache) — the
+  // board used to exact-match episode tags against dictionary titles, which
+  // silently missed every carrier whose tag differs from the dictionary's
+  // title by spacing or diacritics ("Face Palm" vs "Facepalm", "Nigh-
+  // Invulnerable" vs "Nigh Invulnerable"): fabricated keys and hasDesc
+  // false for rows that DO exist. Latent today (all 55 live misses sit
+  // below the board gate), guaranteed dead at any count.
+  const resolveTrope = buildTropeResolver(tropeDict);
   const tropes: LedgerTrope[] = [...index.tropeAcc.entries()]
     .filter(([, acc]) => acc.n >= MIN_TROPE_EPS)
     .map(([title, acc]) => {
-      const dict = dictByTitle.get(title);
+      const dict = resolveTrope(title);
       return {
-        key: dict?.key || title.toLowerCase().replace(/[^a-z0-9]/g, ''),
+        key: dict?.key || tropeNormKey(title),
         title,
         count: acc.n,
         avg: r2(acc.sum / acc.n),

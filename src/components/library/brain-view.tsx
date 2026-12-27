@@ -58,6 +58,8 @@ interface InsightsPayload {
   bridges: InsightItem[];
   enrichment: InsightItem[];
   anomaly: InsightItem[];
+  /** fan ledger vs canon ledger — the cross-verdict judgments */
+  verdict: InsightItem[];
 }
 
 // ---- type + edge chrome ----------------------------------------------------
@@ -967,13 +969,14 @@ export function BrainView() {
             )}
 
             {/* insights — what the brain has worked out about this node */}
-            {insights && (insights.signature.length + insights.bridges.length + insights.enrichment.length + insights.anomaly.length) > 0 && (
+            {insights && (insights.signature.length + insights.bridges.length + insights.enrichment.length + insights.anomaly.length + insights.verdict.length) > 0 && (
               <div className="mt-3 border-t border-zinc-800 pt-2.5">
                 <h4 className="flex items-center gap-1 text-[9.5px] font-bold uppercase tracking-[0.16em] text-zinc-500">
                   <Sparkles className="h-3 w-3 text-violet-400" aria-hidden /> The brain judges
                 </h4>
                 <ul className="mt-1.5 max-h-44 space-y-1.5 overflow-y-auto pr-1">
                   {[
+                    ...insights.verdict.map(x => ({ ...x, tag: 'verdict' })),
                     ...insights.signature.map(x => ({ ...x, tag: 'signature' })),
                     ...insights.bridges.map(x => ({ ...x, tag: 'bridge' })),
                     ...insights.enrichment.map(x => ({ ...x, tag: 'pattern' })),
@@ -983,6 +986,7 @@ export function BrainView() {
                       <span
                         className={cn(
                           'mr-1 rounded px-1 py-px text-[8.5px] font-bold uppercase tracking-wider',
+                          x.tag === 'verdict' && 'bg-rose-500/15 text-rose-300',
                           x.tag === 'signature' && 'bg-pink-500/15 text-pink-300',
                           x.tag === 'bridge' && 'bg-violet-500/15 text-violet-300',
                           x.tag === 'pattern' && 'bg-emerald-500/15 text-emerald-300',

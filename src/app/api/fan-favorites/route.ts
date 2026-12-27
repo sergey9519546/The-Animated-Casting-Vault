@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { tropeNormKey } from '@/lib/trope-cache';
+import { buildTropeResolver, tropeNormKey } from '@/lib/trope-cache';
+import { fanRankedOf, fanRankOf } from '@/lib/fan-ledger';
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
 import { storiesGeneration } from '@/lib/stories-cache';
@@ -51,28 +52,8 @@ function bestQuote(fd: any): string | null {
   return text || null;
 }
 
-/** Full-ledger ranking — every scored character by fanScore desc (name asc
- *  as the stable tiebreak). Both response modes derive their boards from
- *  this one ordering so a character's rank can never disagree with itself
- *  across requests. */
-function rankedOf(all: any[]): any[] {
-  return [...all]
-    .filter(c => (c.fanScore || 0) > 0)
-    .sort((a, b) => (b.fanScore || 0) - (a.fanScore || 0) || a.name.localeCompare(b.name));
-}
-
-/** slug → { rank, pct }: rank is the 1-based position in the full ledger,
- *  pct the whole-ledger percentile rounded to a whole number (rank 1 of
- *  1,889 → 0, rendered "top <1%" client-side). Computed once per request so
- *  every row — curated boards and explorer pages alike — carries the same
- *  transparency numbers. */
-function rankMapOf(byScore: any[]): Map<string, { rank: number; pct: number }> {
-  const rankOf = new Map<string, { rank: number; pct: number }>();
-  byScore.forEach((c, i) => {
-    rankOf.set(c.slug, { rank: i + 1, pct: Math.round(((i + 1) / byScore.length) * 100) });
-  });
-  return rankOf;
-}
+/** Full-ledger ranking and the slug→rank map now live in lib/fan-ledger —
+ *  the ONE ordering the dossier API and the Brain's verdicts quote too. */
 
 /** Leaderboard row projection — a character with its researched fan rating,
  *  the evidence line (episode anchor + YMMV signals) and the transparency
@@ -133,8 +114,8 @@ export async function GET(req: NextRequest) {
   const boardKey = sp.get('board');
   if (boardKey) {
     const all = await ensureCache();
-    const byScore = rankedOf(all);
-    const rankOf = rankMapOf(byScore);
+    const byScore = fanRankedOf(all);
+    const rankOf = fanRankOf(byScore);
     const predicates: Record<string, (c: any) => boolean> = {
       top: () => true,
       villains: c => c.alignment === 'villain',
@@ -248,21 +229,16 @@ export async function GET(req: NextRequest) {
     ensureCache(),
     db.trope.findMany({ select: { key: true, title: true, hasDesc: true } }),
   ]);
-  // carrier strings join the dictionary through the norm ladder, not exact
-  // equality: scraper/tropes.ts stores wiki page names ("ArtEvolution"), the
-  // dictionary rows carry spaced titles ("Art Evolution") — an exact-title
-  // join silently dropped every camelCase carrier (raw keys on the board,
-  // hasDesc false, "No codex entry yet" for entries that DO exist)
-  const tropeByNorm = new Map<string, { key: string; title: string; hasDesc: boolean }>();
-  for (const t of tropeRows) {
-    for (const nk of [tropeNormKey(t.title), tropeNormKey(t.key)]) {
-      if (!tropeByNorm.has(nk)) tropeByNorm.set(nk, t);
-    }
-  }
-  const resolveTrope = (raw: string) => tropeByNorm.get(tropeNormKey(raw)) || null;
+  // carrier strings join the dictionary through the ONE shared norm ladder
+  // (buildTropeResolver in trope-cache): scraper/tropes.ts stores wiki page
+  // names ("ArtEvolution"), the dictionary rows carry spaced titles ("Art
+  // Evolution") — an exact-title join silently dropped every camelCase
+  // carrier (raw keys on the board, hasDesc false, "No codex entry yet" for
+  // entries that DO exist)
+  const resolveTrope = buildTropeResolver(tropeRows);
 
-  const byScore = rankedOf(all);
-  const rankOf = rankMapOf(byScore);
+  const byScore = fanRankedOf(all);
+  const rankOf = fanRankOf(byScore);
 
   const top = byScore.slice(0, 12).map(c => toRow(c, rankOf));
   const villains = byScore.filter(c => c.alignment === 'villain').slice(0, 10).map(c => toRow(c, rankOf));

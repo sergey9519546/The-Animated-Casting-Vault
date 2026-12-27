@@ -3,13 +3,14 @@ import { ensureCache } from '@/lib/character-cache';
 import { scenePartnersFor } from '@/lib/partners';
 import { filmographyFor } from '@/lib/matcher';
 import { ledgerForCharacter } from '@/lib/ledger';
+import { fanRankFor } from '@/lib/fan-ledger';
 import { findTrope } from '@/lib/trope-cache';
 
 export const dynamic = 'force-dynamic';
 
-/** The 8-field dossier contract the character page (use-character-profile)
+/** The 9-field dossier contract the character page (use-character-profile)
  * consumes: character + similar + scenePartners + filmography + bestOf +
- * tropeInfo + relationshipWeb + ledger. The compute libs are all TTL-cached
+ * tropeInfo + relationshipWeb + ledger + fan. The compute libs are all TTL-cached
  * server-side; one request warms them for every subsequent dossier. */
 const FILMOGRAPHY_CAP = 40;  // payload diet — "Episode Filmography (40+)" label
 const BEST_OF_CAP = 3;       // the "Start here" watch thread, full-join ranked
@@ -80,9 +81,15 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ slu
     // the Ledger block — avg / baseline / best duo from the boards' own index
     const ledger = await ledgerForCharacter(slug);
 
+    // the fan-ledger block — rank / percentile from the SAME ordering
+    // /api/fan-favorites ranks its boards by (lib/fan-ledger), so the
+    // dossier's "#N of 1,889" can never disagree with the leaderboard
+    const fan = await fanRankFor(slug);
+
     return NextResponse.json({
       character, similar, scenePartners, filmography, bestOf,
       tropeInfo, relationshipWeb, ledger,
+      fan: fan ? { rank: fan.rank, pct: fan.pct, scored: fan.scored } : null,
     });
   } catch (e: any) {
     console.error('character detail failed', slug, e?.message || e);

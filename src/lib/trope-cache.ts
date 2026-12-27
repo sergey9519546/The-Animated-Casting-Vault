@@ -45,6 +45,24 @@ export async function findTropeRow(raw: string): Promise<TropeEntry | null> {
   return byNorm.get(tropeNormKey(raw)) || null;
 }
 
+/** Bulk resolver builder — ONE norm-keyed lookup over a caller's projection
+ *  of the dictionary rows. Every consumer that resolves many carriers in one
+ *  pass (the ledger boards, the favorites analysis, the codex carrier index)
+ *  builds through this, so no two boards can silently disagree about whether
+ *  a trope exists: a row resolves here if and only if findTropeRow would
+ *  resolve it (same title+key norm buckets, same first-writer-wins rule). */
+export function buildTropeResolver<T extends { key: string; title: string }>(
+  rows: T[],
+): (raw: string) => T | null {
+  const byNorm = new Map<string, T>();
+  for (const r of rows) {
+    for (const nk of [tropeNormKey(r.title), tropeNormKey(r.key)]) {
+      if (!byNorm.has(nk)) byNorm.set(nk, r);
+    }
+  }
+  return raw => byNorm.get(tropeNormKey(raw)) || null;
+}
+
 let byNorm: Map<string, TropeEntry> | null = null;
 
 async function loadIndex(): Promise<Map<string, TropeEntry>> {

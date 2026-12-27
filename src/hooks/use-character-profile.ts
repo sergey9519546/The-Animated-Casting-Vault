@@ -52,6 +52,18 @@ export interface RelationshipEdge {
   note: string;
 }
 
+/** The character's standing in the fan ledger — rank/percentile out of the
+ * SAME ordering /api/fan-favorites ranks its boards by, so the dossier
+ * can never disagree with the leaderboard. */
+export interface FanProfile {
+  /** 1-based position among all scored characters */
+  rank: number;
+  /** whole-ledger percentile (0 = the very top) */
+  pct: number;
+  /** how many characters the ledger has scored */
+  scored: number;
+}
+
 export interface CharacterProfile {
   character: Character;
   similar: SimilarLite[];
@@ -63,6 +75,7 @@ export interface CharacterProfile {
   tropeInfo: Array<{ key: string; title: string }>;
   relationshipWeb: RelationshipEdge[];
   ledger: LedgerProfile | null;
+  fan: FanProfile | null;
 }
 
 /** Session cache: a popup → page transition (or revisiting a character)
@@ -105,7 +118,7 @@ export function useCharacterProfile(slug: string | null) {
     // instant summary shell from the grid while the full profile is in flight
     const local = useLibrary.getState().items.find(c => c.slug === s);
     if (local) {
-      setProfile({ character: asCharacter(local), similar: [], scenePartners: [], filmography: [], bestOf: [], tropeInfo: [], relationshipWeb: [], ledger: null });
+      setProfile({ character: asCharacter(local), similar: [], scenePartners: [], filmography: [], bestOf: [], tropeInfo: [], relationshipWeb: [], ledger: null, fan: null });
     } else {
       setProfile(null);
     }
@@ -123,6 +136,7 @@ export function useCharacterProfile(slug: string | null) {
         tropeInfo: Array.isArray(data.tropeInfo) ? data.tropeInfo : [],
         relationshipWeb: Array.isArray(data.relationshipWeb) ? data.relationshipWeb : [],
         ledger: data.ledger ?? null,
+        fan: data.fan && typeof data.fan.rank === 'number' ? data.fan : null,
       };
       profileCache.set(s, normalized);
       setProfile(normalized);

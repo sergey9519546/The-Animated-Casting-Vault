@@ -28,6 +28,9 @@
  */
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
+import { tropeNormKey } from '@/lib/trope-cache';
+import { ledgerForCharacter } from '@/lib/ledger';
+import { fanRankFor } from '@/lib/fan-ledger';
 import { SHOW_META } from '@/lib/types';
 
 export type BrainNodeType = 'character' | 'trope' | 'show';
@@ -59,11 +62,6 @@ export interface BrainEdge {
   /** 2^salience, rounded — "13× more likely than chance"; omitted when trivial */
   lift?: number;
   label?: string;
-}
-
-/** Codex key normalization — must agree with lib/trope-cache and the APIs. */
-function normKey(s: string): string {
-  return s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
 function parseJson<T>(v: string | null | undefined, fallback: T): T {
@@ -202,20 +200,20 @@ async function build(): Promise<void> {
   }
 
   // raw-title -> dictionary-key resolver (normKey ladder; the dictionary
-  // key IS normKey(title) for imported rows, and legacy keys match their
+  // key IS tropeNormKey(title) for imported rows, and legacy keys match their
   // titles' normal form — the trope-cache ladder in lib/trope-cache.ts)
   const byNormKey = new Map<string, string>();
   for (const t of tropeRows) {
     if (!t.key) continue;
-    const nk = normKey(t.title);
+    const nk = tropeNormKey(t.title);
     if (!byNormKey.has(nk)) byNormKey.set(nk, t.key);
-    const knk = normKey(t.key);
+    const knk = tropeNormKey(t.key);
     if (!byNormKey.has(knk)) byNormKey.set(knk, t.key);
   }
   const resolveTrope = (raw: string): string | null => {
     if (!raw) return null;
     if (tropeKeySet.has(raw)) return raw;
-    return byNormKey.get(normKey(raw)) ?? null;
+    return byNormKey.get(tropeNormKey(raw)) ?? null;
   };
 
   // ---- ONE pass over the episode archive --------------------------------
@@ -826,6 +824,8 @@ export interface BrainInsights {
   enrichment: BrainInsight[];
   /** how the node deviates from its peers */
   anomaly: BrainInsight[];
+  /** where the two ledgers meet — fan rank vs episode-quality delta */
+  verdict: BrainInsight[];
 }
 
 function median(sorted: number[]): number {
@@ -1049,5 +1049,45 @@ export async function brainInsights(id: string): Promise<BrainInsights | null> {
     }
   }
 
-  return { id, type: node.type, label: node.label, signature, bridges, enrichment, anomaly };
+  // ---- verdict: where the two ledgers meet -------------------------------
+  // The brain's cross-ledger judgment layer: the fan ledger (researched
+  // 0-100 fan ratings, lib/fan-ledger) and the canon ledger (IMDb
+  // episode-quality deltas, lib/ledger) are independent measurements of the
+  // same characters. Agreement is confirmation; divergence is a story worth
+  // defending. Thresholds are calibrated on the live index, not guessed:
+  // |delta| >= 0.15 is the band where the gated corpus thins out (34 above /
+  // 11 below of 86 characters), and rank <= 100 matches the favorites'
+  // own top-100 analysis pool (score 52+). The dossier footer quotes the
+  // same edge, so the two surfaces can never tell different stories.
+  const verdict: BrainInsight[] = [];
+  if (node.type === 'character' && node.slug) {
+    const [led, rank] = await Promise.all([
+      ledgerForCharacter(node.slug),
+      fanRankFor(node.slug),
+    ]);
+    const fmtDelta = (d: number) => `${d >= 0 ? '+' : '-'}${Math.abs(d).toFixed(2)}`;
+    if (rank && rank.rank <= 100 && typeof led?.delta === 'number' && Math.abs(led.delta) >= 0.15) {
+      if (led.delta > 0) {
+        verdict.push({
+          text: `Both ledgers agree: #${rank.rank} of ${rank.scored.toLocaleString('en-US')} with the fans, and their episodes run ${fmtDelta(led.delta)} above their shows' baseline.`,
+        });
+      } else {
+        verdict.push({
+          text: `The fandom's love outruns the canon: #${rank.rank} with the fans, yet their episodes run ${fmtDelta(led.delta)} below their shows' baseline.`,
+        });
+      }
+    } else if (typeof led?.delta === 'number' && led.delta >= 0.25 && (!rank || rank.rank > 150)) {
+      verdict.push({
+        text: rank
+          ? `A canon magnet the fandom hasn't adopted: episodes with them run ${fmtDelta(led.delta)} above their shows' base, but the fans rank them only #${rank.rank}.`
+          : `A canon magnet the fan ledger hasn't scored: episodes with them run ${fmtDelta(led.delta)} above their shows' base.`,
+      });
+    } else if (rank && rank.rank <= 100 && (led === null || led.delta === null)) {
+      verdict.push({
+        text: `Fans rank them #${rank.rank} of ${rank.scored.toLocaleString('en-US')} — ${led === null ? 'no rated linked episodes' : 'too few rated episodes'} for a canon baseline read.`,
+      });
+    }
+  }
+
+  return { id, type: node.type, label: node.label, signature, bridges, enrichment, anomaly, verdict };
 }

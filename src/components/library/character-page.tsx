@@ -91,6 +91,10 @@ export function CharacterPage() {
   // the character's Ledger block — avg/baseline readout from the same index
   // the boards rank (null when the archive has no linked episodes for them)
   const ledger = profile?.ledger ?? null;
+  // the character's fan-ledger block — rank/percentile from the same
+  // ordering the favorites boards rank by, so both numbers on this page are
+  // board-verifiable (null when the fan pipeline hasn't scored them)
+  const fan = profile?.fan ?? null;
   const tropeInfo = useMemo(
     () => Object.fromEntries((profile?.tropeInfo ?? []).map(t => [t.title, t])),
     [profile?.tropeInfo]
@@ -482,6 +486,40 @@ export function CharacterPage() {
                           <> · cited in {character.fanData.buzz.articles} fan ranking{character.fanData.buzz.articles === 1 ? '' : 's'}{character.fanData.buzz.top3 > 0 ? ` (${character.fanData.buzz.top3} podium finishes)` : ''}</>
                         )}
                       </p>
+                      {/* rank + the canon cross-read — the two ledgers this
+                          dossier scores a character through, referencing each
+                          other: where the fans placed them, and whether the
+                          episode-quality ledger agrees (same ±0.15 edge the
+                          Brain's verdict judgments use) */}
+                      <div className="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 border-t border-zinc-800/70 pt-2.5">
+                        <p className="text-[10.5px] leading-relaxed text-zinc-500">
+                          {fan ? (
+                            <>
+                              Vault rank <span className="font-bold tabular-nums text-zinc-300">#{fan.rank}</span> of {fan.scored.toLocaleString('en-US')}
+                              {fan.pct <= 25 && (
+                                <> · <span className="font-semibold text-amber-400/90">top {fan.pct < 1 ? '<1' : fan.pct}%</span></>
+                              )}
+                              {typeof ledger?.delta === 'number' && (
+                                <>
+                                  {' '}— {Math.abs(ledger.delta) >= 0.15
+                                    ? ledger.delta > 0
+                                      ? <>canon agrees: their episodes run <span className="font-semibold text-emerald-300">+{ledger.delta.toFixed(2)}</span> above their shows&apos; base</>
+                                      : <>canon disagrees: their episodes run <span className="font-semibold text-rose-300">{ledger.delta.toFixed(2)}</span> below their shows&apos; base</>
+                                    : <>canon is neutral ({ledger.delta >= 0 ? '+' : ''}{ledger.delta.toFixed(2)} vs base)</>}
+                                </>
+                              )}
+                            </>
+                          ) : 'Not yet placed in the fan ledger.'}
+                        </p>
+                        <button
+                          type="button"
+                          onClick={() => setView('favorites')}
+                          aria-label="Open The Favorites — the fan ledger's boards"
+                          className="flex shrink-0 items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-zinc-600 transition-colors hover:text-amber-300"
+                        >
+                          <Flame className="h-3 w-3" aria-hidden /> The Favorites
+                        </button>
+                      </div>
                     </div>
                   </div>
                 )}
@@ -804,6 +842,16 @@ export function CharacterPage() {
                             className="rounded-sm border border-amber-400/30 bg-amber-500/10 px-1.5 py-px text-[10.5px] font-medium text-amber-300 transition-colors hover:border-amber-400/60"
                           >
                             top: “{ledger.top.title}” · {ledger.top.rating.toFixed(1)}
+                          </button>
+                        )}
+                        {fan && (
+                          <button
+                            type="button"
+                            onClick={() => setView('favorites')}
+                            aria-label={`The fans rank them #${fan.rank} of ${fan.scored} — open The Favorites`}
+                            className="rounded-sm border border-amber-400/30 bg-amber-500/10 px-1.5 py-px text-[10.5px] font-medium text-amber-300 transition-colors hover:border-amber-400/60"
+                          >
+                            fans: #{fan.rank}
                           </button>
                         )}
                         <button
