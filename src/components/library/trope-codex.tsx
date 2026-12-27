@@ -109,9 +109,12 @@ export function TropeCodex() {
   // the background dictionary scrape keeps landing new write-ups — pick them
   // up quietly every 5 minutes while the codex is open. Silent (no loading
   // dim) and only while browsing page 1: a mid-scroll reset would wipe every
-  // appended page and snap the user back to the top.
+  // appended page and snap the user back to the top. Hidden tabs skip the
+  // tick — nobody reads a background tab, and the requests would still hit
+  // the API (and its rate budget) on schedule.
   useEffect(() => {
     const t = setInterval(() => {
+      if (document.visibilityState === 'hidden') return;
       const s = useLibrary.getState();
       if (s.tropePage > 1 || s.tropeLoading || s.tropeLoadingMore) return;
       fetchTropes({ silent: true });

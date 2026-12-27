@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
+import { tropeNormKey } from '@/lib/trope-cache';
 
 export const dynamic = 'force-dynamic';
 
@@ -25,18 +26,39 @@ export async function GET(req: NextRequest) {
     const sp = req.nextUrl.searchParams;
     const key = sp.get('key');
 
-    // carrier index: trope title -> vault characters carrying it
+    // carrier index: trope title -> vault characters carrying it. Carrier
+    // strings join through the norm ladder: characters carry wiki page
+    // names ("ArtEvolution") while dictionary rows and the carrier lookup use
+    // spaced titles ("Art Evolution") — indexing ONLY the raw string left
+    // every camelCase carrier invisible on its own codex entry.
     const all = await ensureCache();
+    const dictRows = await db.trope.findMany({ select: { key: true, title: true } });
+    const dictByNorm = new Map<string, string>(); // normKey -> dictionary title
+    for (const r of dictRows) {
+      for (const nk of [tropeNormKey(r.title), tropeNormKey(r.key)]) {
+        if (!dictByNorm.has(nk)) dictByNorm.set(nk, r.title);
+      }
+    }
     const byTrope = new Map<string, Array<{ slug: string; name: string; imagePath: string | null; btvaImage: string | null; alignment: string; franchise: string; tier: string; fanScore: number }>>();
+    const pushCarrier = (k: string, c: (typeof all)[number]) => {
+      const arr = byTrope.get(k) || [];
+      arr.push({
+        slug: c.slug, name: c.name, imagePath: c.imagePath, btvaImage: c.btvaImage,
+        alignment: c.alignment, franchise: c.franchise, tier: c.tier, fanScore: c.fanScore || 0,
+      });
+      byTrope.set(k, arr);
+    };
     for (const c of all) {
+      // one slot per character per index key — a character carrying both the
+      // camelCase and spaced variants of one trope must not appear twice
+      const indexed = new Set<string>();
       for (const t of c.tropes || []) {
         if (!t) continue;
-        const arr = byTrope.get(t) || [];
-        arr.push({
-          slug: c.slug, name: c.name, imagePath: c.imagePath, btvaImage: c.btvaImage,
-          alignment: c.alignment, franchise: c.franchise, tier: c.tier, fanScore: c.fanScore || 0,
-        });
-        byTrope.set(t, arr);
+        for (const k of [t, dictByNorm.get(tropeNormKey(t)) || t]) {
+          if (indexed.has(k)) continue;
+          indexed.add(k);
+          pushCarrier(k, c);
+        }
       }
     }
     const topCarriers = (title: string, n: number) =>

@@ -14,6 +14,10 @@ steward) can drain the next batch without coordination:
   fail          record a failure (path, error); path returns to pending
   next-batch    same selection as claim, without claiming (peek)
   status        one-line summary
+  verify        post-push drift audit — compare local git-blob SHAs against
+                the GitHub contents API (one request per parent directory;
+                exit 1 on any DRIFT or MISSING-REMOTE, 2 when rate-limited
+                out of proving anything)
   init          rebuild pending from disk state (idempotent; keeps pushed set)
 
 Crash safety: claims expire after --ttl-min (default 10); nothing is lost
@@ -21,10 +25,12 @@ when an agent dies mid-run. Concurrent agents at worst push the same bytes
 twice (idempotent overwrite).
 """
 import fcntl
+import hashlib
 import json
 import os
 import sys
 import time
+import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(ROOT, ".github-push-ledger.json")
@@ -234,9 +240,17 @@ def cmd_status():
         print("no ledger — run init")
         return
     l = load()
-    stale = _expire_claims(l)
-    if stale:
-        save(l)
+    if _expire_claims(l):
+        # expire under the LOCK — an unlocked read-modify-write here could
+        # clobber a concurrent claim/confirm (lost update: the other process
+        # saves, then this stale snapshot overwrites it)
+        lockf = _locked()
+        try:
+            l = load()
+            _expire_claims(l)
+            save(l)
+        finally:
+            lockf.close()
     print(f"pending {len(l['pending'])}, claimed {len(l.get('claimed', {}))}, "
           f"pushed {len(l['pushed'])}, failed {len(l.get('failed', {}))}, "
           f"skipped {len(l.get('skipped', []))}")
@@ -279,6 +293,84 @@ def cmd_requeue_changed():
         lockf.close()
 
 
+def _blob_sha(path):
+    """Git blob SHA of a local file — the exact id GitHub's contents API
+    reports, so the two sides compare without cloning."""
+    with open(path, "rb") as f:
+        b = f.read()
+    return hashlib.sha1(b"blob %d\0" % len(b) + b).hexdigest()
+
+
+def cmd_verify(paths):
+    """Post-push drift audit — the failure mode this ledger actually hit:
+    a push reported success but the remote never landed the bytes (expired
+    staging link), and only an external blob-SHA comparison caught it.
+    Compares each path's local git-blob SHA against the GitHub contents API,
+    listing each parent directory ONCE (one request per directory, not per
+    file) to stay inside the unauthenticated rate limit (60/hr)."""
+    import urllib.request
+    if not paths:
+        print("usage: push-ledger.py verify <path> [<path> ...]",
+              file=sys.stderr)
+        sys.exit(1)
+    dirs = {}
+    for p in paths:
+        dirs.setdefault(os.path.dirname(p) or ".", []).append(p)
+    remote = {}
+    for d, ps in dirs.items():
+        url = (f"https://api.github.com/repos/{REPO}/contents/"
+               f"{urllib.request.quote(d)}?ref={BRANCH}")
+        req = urllib.request.Request(
+            url, headers={"Accept": "application/vnd.github+json",
+                          "User-Agent": "vault-push-ledger"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                for entry in json.load(r):
+                    if isinstance(entry, dict) and entry.get("type") == "file":
+                        remote[entry["path"]] = entry.get("sha")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                remote.setdefault("__404__", []).append(d)
+                continue
+            print(f"warning: {d}: HTTP {e.code} — entries there read as "
+                  "UNKNOWN", file=sys.stderr)
+        except Exception as e:
+            print(f"warning: {d}: {e} — entries there read as UNKNOWN",
+                  file=sys.stderr)
+    match = drift = missing_remote = unknown = 0
+    for p in paths:
+        local = os.path.join(ROOT, p)
+        if not os.path.exists(local):
+            print(f"MISSING-LOCAL  {p}")
+            continue
+        want = _blob_sha(local)
+        have = remote.get(p)
+        if have is None:
+            if "__404__" in remote and (os.path.dirname(p) or ".") in remote["__404__"]:
+                print(f"MISSING-REMOTE {p}")
+                missing_remote += 1
+            else:
+                print(f"UNKNOWN       {p}")
+                unknown += 1
+        elif have == want:
+            print(f"MATCH         {p}")
+            match += 1
+        else:
+            print(f"DRIFT         {p}  local {want[:8]} != remote {have[:8]}")
+            drift += 1
+    print(f"\nverify: {match} match, {drift} drift, "
+          f"{missing_remote} missing-remote, {unknown} unknown")
+    # 0 = every path confirmed identical; 1 = drift or missing found;
+    # 2 = INCONCLUSIVE — nothing matched and something was unreadable
+    # (rate limit / network), so the audit proved nothing and must not read
+    # as a pass
+    if drift or missing_remote:
+        sys.exit(1)
+    if unknown and match == 0:
+        sys.exit(2)
+    sys.exit(0)
+
+
 def iso():
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
@@ -306,6 +398,8 @@ def main():
         cmd_fail(args[1], " ".join(args[2:]))
     elif cmd == "status":
         cmd_status()
+    elif cmd == "verify":
+        cmd_verify(args[1:])
     else:
         print(f"unknown command: {cmd}", file=sys.stderr)
         sys.exit(1)

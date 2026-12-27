@@ -408,6 +408,17 @@ function LedgerExplorer({ onOpen }: { onOpen: (slug: string) => void }) {
   // debounce, never per keystroke
   const [localQuery, setLocalQuery] = useState(query);
   const [rows, setRows] = useState<FanRow[]>([]);
+  // mirror of `rows` for the append path — the exhaustion check needs the
+  // CURRENT list at commit time, and a setState updater must stay pure (no
+  // side effects, and React may re-run it)
+  const rowsRef = useRef<FanRow[]>([]);
+  // append-exhaustion guard — the codex learned this failure class the hard
+  // way (its store-owned hasMore): `rows.length < total` LIES when an
+  // append page contributes zero NEW rows (a shifted page, a server-side
+  // dedupe), leaving the sentinel armed forever and "Load more (N remaining)"
+  // promising rows that never come. A page that adds nothing new parks the
+  // pager until the lens changes; page-0 fetches re-arm it.
+  const [exhausted, setExhausted] = useState(false);
   const [total, setTotal] = useState(0);
   const [shows, setShows] = useState<Array<{ key: string; name: string; count: number }>>([]);
   const [loading, setLoading] = useState(true);
@@ -459,7 +470,21 @@ function LedgerExplorer({ onOpen }: { onOpen: (slug: string) => void }) {
       if (!res.ok) throw new Error(`ledger request failed (${res.status})`);
       const data = await res.json();
       if (s !== seq.current) return;
-      setRows(prev => (append ? [...prev, ...data.rows] : data.rows));
+      if (append) {
+        // slug dedupe: offset pages can overlap when the underlying board
+        // shifts between requests — a duplicated row would otherwise render
+        // twice AND mask the exhaustion signal
+        const seen = new Set(rowsRef.current.map(r => r.slug));
+        const fresh = (data.rows as FanRow[]).filter(r => !seen.has(r.slug));
+        if (fresh.length === 0) setExhausted(true);
+        const next = [...rowsRef.current, ...fresh];
+        rowsRef.current = next;
+        setRows(next);
+      } else {
+        setExhausted(false);
+        rowsRef.current = data.rows;
+        setRows(data.rows);
+      }
       setTotal(data.total);
       setShows(data.shows || []);
       setExtrasCount(data.extrasCount || 0);
@@ -480,7 +505,7 @@ function LedgerExplorer({ onOpen }: { onOpen: (slug: string) => void }) {
   // (re)fetch page 0 whenever any committed filter changes (mount included)
   useEffect(() => { fetchBoard(0, false); }, [fetchBoard]);
 
-  const hasMore = rows.length < total;
+  const hasMore = !exhausted && rows.length < total;
 
   // infinite scroll — the shared sentinel hook. The Load more button stays
   // as the manual fallback and the retry path; a failed append parks the

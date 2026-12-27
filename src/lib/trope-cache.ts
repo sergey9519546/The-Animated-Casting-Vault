@@ -15,6 +15,38 @@ function normalize(t: string): string {
   return t.trim().toLowerCase().replace(/\s+/g, ' ');
 }
 
+/** Codex key normalization — the same ladder lib/brain.ts and the import
+ *  scripts use: ASCII-folded, alnum-only, lowercase. Dictionary keys are
+ *  normKey(title) for imported rows, so this is the bridge that lets a
+ *  camelCase carrier string ("ArtEvolution" — scraper/tropes.ts writes wiki
+ *  page names) meet its dictionary row ("Art Evolution"). */
+export function tropeNormKey(s: string): string {
+  return s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+/** Raw carrier string → dictionary row, via the norm ladder. The exact-title
+ *  map covers spaced titles; the norm map catches camelCase wiki names and
+ *  legacy keys. Null when the dictionary truly has no such trope. */
+export async function findTropeRow(raw: string): Promise<TropeEntry | null> {
+  if (!byTitle) await loadIndex();
+  const direct = byTitle!.get(normalize(raw));
+  if (direct) return direct;
+  if (!byNorm) {
+    byNorm = new Map();
+    for (const [k, entry] of byTitle!) {
+      // both title-normalized and key-normalized entries share one bucket —
+      // first writer wins, which is fine (same dictionary row either way)
+      const nk = tropeNormKey(entry.title);
+      if (!byNorm.has(nk)) byNorm.set(nk, entry);
+      const kk = tropeNormKey(entry.key);
+      if (!byNorm.has(kk)) byNorm.set(kk, entry);
+    }
+  }
+  return byNorm.get(tropeNormKey(raw)) || null;
+}
+
+let byNorm: Map<string, TropeEntry> | null = null;
+
 async function loadIndex(): Promise<Map<string, TropeEntry>> {
   const { db } = await import('@/lib/db');
   const rows = await db.trope.findMany();
@@ -37,4 +69,5 @@ export async function findTrope(titleOrKey: string): Promise<TropeEntry | null> 
 /** Pipeline sync landed — drop the memo so the next lookup re-reads. */
 export function invalidateTropeCache(): void {
   byTitle = null;
+  byNorm = null;
 }

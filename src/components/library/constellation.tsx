@@ -223,11 +223,18 @@ export function Constellation() {
   useEffect(() => {
     if (!star) return;
     let alive = true;
+    // abort the transport too, not just the handler: a slow ego payload for
+    // a star the user already left would still download and parse (the alive
+    // flag only stops the setState — the bytes and JSON parse are wasted
+    // work on every quick re-center)
+    const ctrl = new AbortController();
     setLoading(true);
     setFailed(false);
     (async () => {
       try {
-        const res = await fetch(`/api/constellation?star=${encodeURIComponent(star)}`);
+        const res = await fetch(`/api/constellation?star=${encodeURIComponent(star)}`, {
+          signal: ctrl.signal,
+        });
         if (!alive) return;
         if (!res.ok) throw new Error('constellation request failed');
         const d = await res.json();
@@ -246,13 +253,17 @@ export function Constellation() {
         setPositions({ ...layout });
         setView({ scale: 1, tx: 0, ty: 0 });
         wakeSim();
-      } catch {
-        if (alive) { setFailed(true); setData(null); }
+      } catch (err) {
+        // an aborted request is not a failure — the user simply re-centered
+        if (alive && !(err instanceof DOMException && err.name === 'AbortError')) {
+          setFailed(true);
+          setData(null);
+        }
       } finally {
         if (alive) setLoading(false);
       }
     })();
-    return () => { alive = false; };
+    return () => { alive = false; ctrl.abort(); };
   }, [star, retryToken]);
 
   // degree per slug — more connections render a larger body
@@ -647,7 +658,7 @@ export function Constellation() {
             </span>
           ))}
           <span className="ml-auto hidden items-center gap-1.5 text-[10px] text-zinc-600 sm:flex">
-            <Move className="h-3 w-3" aria-hidden /> drag bodies · wheel zooms · drag space to pan
+            <Move className="h-3 w-3" aria-hidden /> drag bodies · wheel zooms · drag space to pan · click a moon to re-center
           </span>
           <button
             type="button"
@@ -725,6 +736,8 @@ export function Constellation() {
                 onPointerCancel={onNodePointerUp}
                 onPointerEnter={() => setHoverSlug(seedNode.slug)}
                 onPointerLeave={() => setHoverSlug(h => (h === seedNode.slug ? null : h))}
+                onFocus={() => setHoverSlug(seedNode.slug)}
+                onBlur={() => setHoverSlug(h => (h === seedNode.slug ? null : h))}
                 aria-label={`Open the dossier for ${seedNode.name} — or drag to move it`}
                 className={cn(
                   'absolute z-10 flex w-[74px] cursor-grab flex-col items-center gap-1.5 rounded-lg p-1 transition-[transform,scale,opacity] focus-visible:scale-[1.04] focus-visible:outline focus-visible:outline-amber-500 sm:w-[92px]',
@@ -762,6 +775,8 @@ export function Constellation() {
                   onPointerCancel={onNodePointerUp}
                   onPointerEnter={() => setHoverSlug(n.slug)}
                   onPointerLeave={() => setHoverSlug(h => (h === n.slug ? null : h))}
+                  onFocus={() => setHoverSlug(n.slug)}
+                  onBlur={() => setHoverSlug(h => (h === n.slug ? null : h))}
                   aria-label={`Re-center the constellation on ${n.name} — or drag to move it`}
                   className={cn(
                     'absolute z-10 flex w-[60px] cursor-grab flex-col items-center gap-1 rounded-lg p-1 transition-[transform,scale,opacity] focus-visible:scale-[1.05] focus-visible:outline focus-visible:outline-amber-500/70 sm:w-[80px]',

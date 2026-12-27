@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { tropeNormKey } from '@/lib/trope-cache';
 import { db } from '@/lib/db';
 import { ensureCache } from '@/lib/character-cache';
 import { storiesGeneration } from '@/lib/stories-cache';
@@ -247,7 +248,18 @@ export async function GET(req: NextRequest) {
     ensureCache(),
     db.trope.findMany({ select: { key: true, title: true, hasDesc: true } }),
   ]);
-  const tropeKeyByTitle = new Map(tropeRows.map(t => [t.title, t] as const));
+  // carrier strings join the dictionary through the norm ladder, not exact
+  // equality: scraper/tropes.ts stores wiki page names ("ArtEvolution"), the
+  // dictionary rows carry spaced titles ("Art Evolution") — an exact-title
+  // join silently dropped every camelCase carrier (raw keys on the board,
+  // hasDesc false, "No codex entry yet" for entries that DO exist)
+  const tropeByNorm = new Map<string, { key: string; title: string; hasDesc: boolean }>();
+  for (const t of tropeRows) {
+    for (const nk of [tropeNormKey(t.title), tropeNormKey(t.key)]) {
+      if (!tropeByNorm.has(nk)) tropeByNorm.set(nk, t);
+    }
+  }
+  const resolveTrope = (raw: string) => tropeByNorm.get(tropeNormKey(raw)) || null;
 
   const byScore = rankedOf(all);
   const rankOf = rankMapOf(byScore);
@@ -377,21 +389,22 @@ export async function GET(req: NextRequest) {
   }
   const tropeStats = [...topCounts.entries()]
     .filter(([, n]) => n >= 4)
-    .map(([title, n]) => {
-      const baseN = allCounts.get(title) || 1;
+    .map(([raw, n]) => {
+      const baseN = allCounts.get(raw) || 1;
       const lift = (n / fanPool.length) / (baseN / baseline.length);
       const carriers = fanPool
-        .filter(c => (c.tropes || []).includes(title))
+        .filter(c => (c.tropes || []).includes(raw))
         .sort((a, b) => (b.fanScore || 0) - (a.fanScore || 0))
         .slice(0, 3)
         .map(c => c.name.split(' / ')[0]);
+      const row = resolveTrope(raw);
       return {
-        key: tropeKeyByTitle.get(title)?.key || title.toLowerCase().replace(/[^a-z0-9]/g, ''),
-        title,
+        key: row?.key || tropeNormKey(raw),
+        title: row?.title || raw.replace(/([a-z])([A-Z])/g, '$1 $2'),
         count: n,
         lift: Math.round(lift * 10) / 10,
         fans: carriers,
-        hasDesc: tropeKeyByTitle.get(title)?.hasDesc ?? false,
+        hasDesc: row?.hasDesc ?? false,
       };
     })
     .sort((a, b) => b.count * b.lift - a.count * a.lift)
