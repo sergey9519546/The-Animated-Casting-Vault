@@ -12,6 +12,9 @@ States:
   DRIFT        both sides, different content      -> direction judged by
                local last-commit date vs the remote ingest cutoff
   REMOTE_ONLY  on GitHub, not local               -> deleted locally / never local
+  ARCHIVE      REMOTE_ONLY but allowlisted        -> tolerated remote-only archive
+               (scripts/.remote-archive-allowlist.json); kept on GitHub as
+               provenance, never a deletion candidate
 
 Prints a summary grouped by top-level directory; writes the full detail to
 scripts/.tree-diff.json.
@@ -27,8 +30,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = "sergey9519546/The-Animated-Casting-Vault"
 BRANCH = "main"
 REPORT = os.path.join(ROOT, "scripts", ".tree-diff.json")
+ALLOWLIST = os.path.join(ROOT, "scripts", ".remote-archive-allowlist.json")
 # last vault-sync ingest commit on GitHub (0fe667e, approved-decisions payload)
 REMOTE_CUTOFF = "2026-12-27T21:03:12Z"
+
+
+def archive_allowlist():
+    """Paths allowed to exist ONLY on GitHub main (remote-only archive).
+
+    Decision 2026-12-29 (owner, option B): the scraper one-offs that built
+    the dataset, the brain-2 design spec and tools/ingest-workflow.yml stay
+    on GitHub as provenance even though container recycles dropped them from
+    the local tree. They classify as ARCHIVE so no future session treats
+    them as deletable orphans — a 2026-12-29 deletion round already removed
+    6 scraper files from GitHub before being stopped."""
+    try:
+        with open(ALLOWLIST, encoding="utf-8") as f:
+            return set(json.load(f)["paths"])
+    except (OSError, ValueError, KeyError):
+        return set()
 
 
 def remote_tree():
@@ -101,8 +121,10 @@ def main():
     remote = remote_tree()
     local = local_files()
     lcm = last_commit_map()
+    archive = archive_allowlist()
 
-    counts = {"MATCH": 0, "LOCAL_ONLY": 0, "DRIFT": 0, "REMOTE_ONLY": 0}
+    counts = {"MATCH": 0, "LOCAL_ONLY": 0, "DRIFT": 0, "REMOTE_ONLY": 0,
+              "ARCHIVE": 0}
     by_dir = {}
     rows = []
     for p in sorted(set(remote) | set(local)):
@@ -113,10 +135,10 @@ def main():
         elif lr:
             state = "LOCAL_ONLY"
         else:
-            state = "REMOTE_ONLY"
+            state = "ARCHIVE" if p in archive else "REMOTE_ONLY"
         counts[state] += 1
         d = by_dir.setdefault(top, {"MATCH": 0, "LOCAL_ONLY": 0, "DRIFT": 0,
-                                    "REMOTE_ONLY": 0})
+                                    "REMOTE_ONLY": 0, "ARCHIVE": 0})
         d[state] += 1
         if state != "MATCH":
             row = {"path": p, "state": state, "bytes": os.path.getsize(os.path.join(ROOT, p)) if lr else None}
@@ -138,17 +160,20 @@ def main():
     print("\nper top-level directory (non-match only):")
     for top in sorted(by_dir):
         d = by_dir[top]
-        nm = d["LOCAL_ONLY"] + d["DRIFT"] + d["REMOTE_ONLY"]
+        nm = d["LOCAL_ONLY"] + d["DRIFT"] + d["REMOTE_ONLY"] + d["ARCHIVE"]
         if nm:
             print(f"  {top:28} local_only={d['LOCAL_ONLY']:<5} "
-                  f"drift={d['DRIFT']:<5} remote_only={d['REMOTE_ONLY']:<5}")
+                  f"drift={d['DRIFT']:<5} remote_only={d['REMOTE_ONLY']:<5} "
+                  f"archive={d['ARCHIVE']:<5}")
     code = [r for r in rows if not r["path"].endswith(".b64")
             and not r["path"].startswith(("public/", "avatar-shards/",
                                           "gallery-shards/", "data-shards/"))]
     print(f"\nnon-shard/non-image differences: {len(code)}")
     for r in code:
         extra = ""
-        if r["state"] != "REMOTE_ONLY":
+        if r["state"] == "ARCHIVE":
+            extra = "  [archive-allowed]"
+        elif r["state"] != "REMOTE_ONLY":
             extra = f"  [{r.get('direction')}, local commit {r.get('local_commit', '?')[:16]}]"
         print(f"  {r['state']:12} {r['path']}{extra}")
 

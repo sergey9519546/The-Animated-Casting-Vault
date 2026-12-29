@@ -3,10 +3,11 @@
  "branch": "main",
  "remote_cutoff": "2026-12-27T21:03:12Z",
  "counts": {
-  "MATCH": 5894,
-  "LOCAL_ONLY": 906,
-  "DRIFT": 6,
-  "REMOTE_ONLY": 28
+  "MATCH": 5897,
+  "LOCAL_ONLY": 903,
+  "DRIFT": 8,
+  "REMOTE_ONLY": 0,
+  "ARCHIVE": 21
  },
  "rows": [
   {
@@ -75,8 +76,8 @@
   {
    "path": ".github-push-ledger.json",
    "state": "DRIFT",
-   "bytes": 400390,
-   "local_commit": "2026-12-29T04:14:03Z",
+   "bytes": 400694,
+   "local_commit": "2026-12-29T06:45:35Z",
    "direction": "local-newer"
   },
   {
@@ -108,24 +109,31 @@
    "direction": "local-newer"
   },
   {
+   "path": ".vault-data-version",
+   "state": "DRIFT",
+   "bytes": 339,
+   "local_commit": "2026-12-29T06:45:35Z",
+   "direction": "local-newer"
+  },
+  {
    "path": ".vault-sync/manifest.json",
    "state": "LOCAL_ONLY",
-   "bytes": 66935,
-   "local_commit": "2026-12-29T04:14:03Z",
+   "bytes": 678,
+   "local_commit": "2026-12-29T06:45:35Z",
    "direction": "local-newer"
   },
   {
    "path": ".vault-sync/part01.tar.gz",
    "state": "LOCAL_ONLY",
-   "bytes": 52440911,
-   "local_commit": "2026-12-29T04:14:03Z",
+   "bytes": 185601,
+   "local_commit": "2026-12-29T06:45:35Z",
    "direction": "local-newer"
   },
   {
    "path": ".vault-sync/uploads.json",
    "state": "LOCAL_ONLY",
-   "bytes": 644,
-   "local_commit": "2026-12-29T04:14:03Z",
+   "bytes": 213,
+   "local_commit": "2026-12-29T06:45:35Z",
    "direction": "local-newer"
   },
   {
@@ -171,11 +179,6 @@
    "direction": "local-newer"
   },
   {
-   "path": "docs/superpowers/specs/2026-12-25-brain-2-design.md",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
    "path": "examples/websocket/frontend.tsx",
    "state": "LOCAL_ONLY",
    "bytes": 6310,
@@ -194,20 +197,6 @@
    "state": "LOCAL_ONLY",
    "bytes": 1810,
    "local_commit": "2026-12-29T03:44:34Z",
-   "direction": "local-newer"
-  },
-  {
-   "path": "mini-services/.gitkeep",
-   "state": "LOCAL_ONLY",
-   "bytes": 0,
-   "local_commit": "2026-12-29T03:44:34Z",
-   "direction": "local-newer"
-  },
-  {
-   "path": "mini-services/watchdog-service/recover-manifest.json",
-   "state": "DRIFT",
-   "bytes": 3888,
-   "local_commit": "2026-12-29T06:31:48Z",
    "direction": "local-newer"
   },
   {
@@ -694,53 +683,23 @@
    "direction": "local-newer"
   },
   {
-   "path": "scraper/bl-download-exact.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
-   "path": "scraper/bl-download-six.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
-   "path": "scraper/bl-portraits.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
-   "path": "scraper/browserless.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
-   "path": "scraper/btva-download.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
-   "path": "scraper/btva-faces.ts",
-   "state": "REMOTE_ONLY",
-   "bytes": null
-  },
-  {
    "path": "scraper/btva-gallery.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/btva-match.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/btva-portraits.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/charimages.py",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
@@ -6177,117 +6136,124 @@
   },
   {
    "path": "scraper/fandom-images.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/fetch.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/fix-dupes.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/fix-merged.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/gallery-download.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/images.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/last-mile-portraits.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/merge.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/parse.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/resolve-six.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/run-pipeline.sh",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/showbibles.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/showbibles2.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/test-reader.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/tropes.ts",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
    "path": "scraper/tropes2.py",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
   },
   {
-   "path": "scripts/.tree-diff.json",
+   "path": "scripts/.remote-archive-allowlist.json",
    "state": "LOCAL_ONLY",
-   "bytes": 184457,
-   "local_commit": "2026-12-29T06:08:13Z",
+   "bytes": 1261,
+   "local_commit": "2026-12-29T07:06:25Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scripts/.tree-diff.json",
+   "state": "DRIFT",
+   "bytes": 181495,
+   "local_commit": "2026-12-29T06:45:35Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scripts/analyze-treediff.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 3002,
+   "local_commit": "2026-12-29T07:06:25Z",
    "direction": "local-newer"
   },
   {
    "path": "scripts/github-tree-diff.py",
-   "state": "LOCAL_ONLY",
-   "bytes": 6016,
-   "local_commit": "2026-12-29T06:08:13Z",
+   "state": "DRIFT",
+   "bytes": 7264,
+   "local_commit": "2026-12-29T07:06:25Z",
    "direction": "local-newer"
   },
   {
    "path": "scripts/personality-fill.progress.json",
    "state": "DRIFT",
    "bytes": 8519,
-   "local_commit": "2026-12-29T06:08:54Z",
+   "local_commit": "2026-12-29T06:57:08Z",
    "direction": "local-newer"
   },
   {
    "path": "scripts/sync-requeue-extras.py",
-   "state": "LOCAL_ONLY",
-   "bytes": 5812,
-   "local_commit": "2026-12-29T06:31:48Z",
-   "direction": "local-newer"
-  },
-  {
-   "path": "tailwind.config.ts",
-   "state": "LOCAL_ONLY",
-   "bytes": 1696,
-   "local_commit": "2026-12-29T03:44:34Z",
+   "state": "DRIFT",
+   "bytes": 5913,
+   "local_commit": "2026-12-29T07:06:25Z",
    "direction": "local-newer"
   },
   {
@@ -6313,15 +6279,8 @@
   },
   {
    "path": "tools/ingest-workflow.yml",
-   "state": "REMOTE_ONLY",
+   "state": "ARCHIVE",
    "bytes": null
-  },
-  {
-   "path": "tsconfig.json",
-   "state": "DRIFT",
-   "bytes": 730,
-   "local_commit": "2026-12-29T03:44:34Z",
-   "direction": "local-newer"
   },
   {
    "path": "upload/Animated Series Development Template.md",

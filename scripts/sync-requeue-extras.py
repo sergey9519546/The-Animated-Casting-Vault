@@ -40,8 +40,10 @@ ROOT_ADD = {".gitignore", "package.json", "eslint.config.mjs",
 SCRIPT_ADD = {"scripts/import-missing-tropes.ts",
               "scripts/personality-fill.progress.json",
               "scripts/github-tree-diff.py",
+              "scripts/analyze-treediff.py",
               "scripts/sync-requeue-extras.py",
-              "scripts/.tree-diff.json"}
+              "scripts/.tree-diff.json",
+              "scripts/.remote-archive-allowlist.json"}
 PORTRAIT_DRIFTS = {"public/characters/bwana-beast.jpg",
                    "public/characters/tobias-whale.jpg",
                    "public/characters/will-magnus.jpg"}

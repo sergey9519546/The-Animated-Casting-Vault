@@ -1,0 +1,28 @@
+{
+  "_comment": "Remote-only archive allowlist. Paths that live on GitHub main but not in the local sandbox tree, kept ON PURPOSE as provenance/history. scripts/github-tree-diff.py classifies these as ARCHIVE instead of REMOTE_ONLY so no sync pass ever treats them as deletion candidates. Background: on 2026-12-29 a deletion round removed 6 scraper one-offs from GitHub before being stopped; these 22 are what remains, and the owner chose to keep them (option B). Extend this list only; never shrink it without an explicit owner decision.",
+  "decided": "2026-12-29",
+  "paths": [
+    "docs/superpowers/specs/2026-12-25-brain-2-design.md",
+    "tools/ingest-workflow.yml",
+    "scraper/btva-gallery.ts",
+    "scraper/btva-match.ts",
+    "scraper/btva-portraits.ts",
+    "scraper/charimages.py",
+    "scraper/fandom-images.ts",
+    "scraper/fetch.ts",
+    "scraper/fix-dupes.ts",
+    "scraper/fix-merged.ts",
+    "scraper/gallery-download.ts",
+    "scraper/images.ts",
+    "scraper/last-mile-portraits.ts",
+    "scraper/merge.ts",
+    "scraper/parse.ts",
+    "scraper/resolve-six.ts",
+    "scraper/run-pipeline.sh",
+    "scraper/showbibles.ts",
+    "scraper/showbibles2.ts",
+    "scraper/test-reader.ts",
+    "scraper/tropes.ts",
+    "scraper/tropes2.py"
+  ]
+}

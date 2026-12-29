@@ -1,19 +1,17 @@
 {
  "repo": "sergey9519546/The-Animated-Casting-Vault",
  "branch": "main",
- "updatedAt": "2026-12-29T06:31:51Z",
+ "updatedAt": "2026-12-29T07:06:48Z",
  "pending": [
   ".github-push-ledger.json",
-  "mini-services/.gitkeep",
-  "mini-services/watchdog-service/recover-manifest.json",
+  "scripts/.remote-archive-allowlist.json",
   "scripts/.tree-diff.json",
+  "scripts/analyze-treediff.py",
   "scripts/github-tree-diff.py",
   "scripts/personality-fill.progress.json",
   "scripts/sync-requeue-extras.py",
-  "tailwind.config.ts",
-  "tsconfig.json",
-  ".shards-changed.json",
   "avatar-shards/manifest.json",
+  ".shards-changed.json",
   "data-shards/manifest.json"
  ],
  "pushed": {
@@ -5932,7 +5930,12 @@
   "src/lib/brain-vault.ts": "2026-12-29T04:06:50Z",
   "src/lib/one-pager.ts": "2026-12-29T04:06:50Z",
   "src/lib/vault/core.ts": "2026-12-29T04:06:50Z",
-  "src/lib/vault/server.ts": "2026-12-29T04:06:50Z"
+  "src/lib/vault/server.ts": "2026-12-29T04:06:50Z",
+  "mini-services/.gitkeep": "2026-12-29T06:39:01Z",
+  "mini-services/watchdog-service/recover-manifest.json": "2026-12-29T06:39:01Z",
+  "scripts/.tree-diff.json": "2026-12-29T06:39:01Z",
+  "scripts/github-tree-diff.py": "2026-12-29T06:39:01Z",
+  "scripts/sync-requeue-extras.py": "2026-12-29T06:39:01Z"
  },
  "failed": {},
  "skipped": [
