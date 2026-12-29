@@ -13,8 +13,8 @@ and format both reuse):
                would miss (init only adds never-pushed paths; anything in
                "pushed" with new bytes, or outside its priorities, is
                invisible to it). Selection rules, from scripts/.tree-diff.json:
-                 LOCAL_ONLY  -> include if in the sync categories
-                                (no remote bytes exist, nothing to regress)
+                 LOCAL_ONLY  -> include if in the sync categories AND the
+                                local copy postdates the last remote ingest
                  DRIFT       -> include only if local-newer
                Categories: src/**, mini-services/**, the root configs, the
                scripts/ tooling + status files, new scraper/*.ts|py|mjs|js|sh
@@ -25,6 +25,12 @@ and format both reuse):
                (pack drops them anyway), raw scraper/data copies of files
                that travel as data-shards, upload/, public/audit/, tests/,
                examples/, sandbox/automation scratch.
+               Resurrection guard (2026-12-29): recycled containers can hold
+               files that were deliberately deleted from GitHub (the 2026-12-29
+               audit removed 7 dead views, 4 api routes, brain-sim and 6
+               scraper one-offs). LOCAL_ONLY rows only qualify when local-newer,
+               DELETED_KEEP_OFF paths never qualify, and stale local
+               ledgers/manifests are held back.
 """
 import importlib.util
 import json
@@ -49,6 +55,29 @@ PORTRAIT_DRIFTS = {"public/characters/bwana-beast.jpg",
                    "public/characters/will-magnus.jpg"}
 MANIFESTS = {"data-shards/manifest.json", "avatar-shards/manifest.json"}
 FIXED = {".github-push-ledger.json", ".shards-changed.json"}
+# Paths deliberately deleted from GitHub main (2026-12-29 dead-code sweep).
+# Never re-queue them, whatever a recycled container's tree or git history
+# claims — pushing them back would undo the audit.
+DELETED_KEEP_OFF = {
+    "src/components/library/tonight-picks.tsx",
+    "src/components/library/constellation.tsx",
+    "src/components/library/constellation-pathfinder.tsx",
+    "src/components/library/constellation-shared.tsx",
+    "src/components/library/fan-favorites.tsx",
+    "src/components/library/ledger.tsx",
+    "src/components/library/marathon-drawer.tsx",
+    "src/components/library/brain-sim.ts",
+    "src/app/api/constellation/route.ts",
+    "src/app/api/fan-favorites/route.ts",
+    "src/app/api/ledger/route.ts",
+    "src/app/api/picks/route.ts",
+    "scraper/bl-download-exact.ts",
+    "scraper/bl-download-six.ts",
+    "scraper/bl-portraits.ts",
+    "scraper/browserless.ts",
+    "scraper/btva-download.ts",
+    "scraper/btva-faces.ts",
+}
 # small state/research files that build-shards.py does NOT shard
 DATA_ADD = {
     "scraper/data/fan-research/articles-discovered.json",
@@ -107,18 +136,43 @@ def in_categories(p):
 
 def cmd_extras():
     sel = []
+    guarded = []
     for r in diff_rows():
         p = r["path"]
         if p in NEVER or p.startswith(".github/") or not in_categories(p):
             continue
+        if p in DELETED_KEEP_OFF:
+            guarded.append(p)
+            continue
         if r["state"] == "LOCAL_ONLY":
-            sel.append(p)
+            # stale-container guard: LOCAL_ONLY means "new here" only when the
+            # local copy postdates the last remote ingest; an older LOCAL_ONLY
+            # row is a deliberate GitHub deletion (or a recycled snapshot) and
+            # pushing it back would resurrect dead code
+            if r.get("direction") == "local-newer":
+                sel.append(p)
+            else:
+                guarded.append(p)
         elif r["state"] == "DRIFT" and r.get("direction") == "local-newer":
             sel.append(p)
-    # manifest rewrites happen after the tree diff was taken — add regardless
+    # manifests/ledger travel every cycle, but only when the local copy is at
+    # least as new as the last remote ingest — a recycled container's stale
+    # ledger (smaller pushed map) must never clobber the live one on GitHub
+    rowmap = {r["path"]: r for r in diff_rows()}
+
+    def remote_fresh(p):
+        r = rowmap.get(p)
+        return r is None or r.get("direction") == "local-newer"
+
     sel += [p for p in MANIFESTS | FIXED
-            if os.path.exists(os.path.join(ROOT, p)) and p not in sel]
+            if os.path.exists(os.path.join(ROOT, p)) and p not in sel
+            and remote_fresh(p)]
     sel = [p for p in sel if os.path.exists(os.path.join(ROOT, p))]
+
+    if guarded:
+        print(f"resurrection guard: held back {len(guarded)} path(s):")
+        for p in guarded:
+            print(f"  {p}")
 
     pl = ledger_module()
     lockf = pl._locked()
