@@ -54,7 +54,7 @@ const eslintConfig = [...nextCoreWebVitals, ...nextTypescript, {
   // tooling (python + one-off node scripts, including CommonJS) with no part
   // in the Next.js build; linting them applies browser/TS rules to code that
   // was never meant to follow them
-  ignores: ["node_modules/**", ".next/**", "out/**", "build/**", "next-env.d.ts", "examples/**", "skills", "scraper/**", "scripts/**", "mini-services/**", "tools/**", "tests/**", "verify-v1/**", "verify-v2/**"]
+  ignores: ["node_modules/**", "bun-cache/**", "download/**", "tool-results/**", "nm/**", ".next/**", "out/**", "build/**", "next-env.d.ts", "examples/**", "skills", "scraper/**", "scripts/**", "mini-services/**", "tools/**", "tests/**", "verify-v1/**", "verify-v2/**"]
 }];
 
 export default eslintConfig;

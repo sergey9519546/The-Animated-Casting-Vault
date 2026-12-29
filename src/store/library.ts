@@ -3,7 +3,7 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { toast } from 'sonner';
-import type { CastChemistry, CastEntry, CharacterSummary, CharactersResponse, CostarSuggestion, EpisodesResponse, Facets, FanFavoritesResponse, FilmRecord, LedgerResponse, StatsResponse, TropesResponse, TropeSummary } from '@/lib/types';
+import type { CastChemistry, CastEntry, CharacterSummary, CharactersResponse, CostarSuggestion, EpisodesResponse, Facets, FilmRecord, StatsResponse, TropesResponse, TropeSummary } from '@/lib/types';
 
 export type SortKey = 'relevance' | 'fanScore' | 'name' | 'shows' | 'tier';
 export type TropeSort = 'usage' | 'name';
@@ -70,11 +70,9 @@ export type LibraryErrors = {
   characters?: string;
   tropes?: string;
   stories?: string;
-  fanFavorites?: string;
   costars?: string;
   premise?: string;
   castMatch?: string;
-  ledger?: string;
 };
 
 /** Cast-a-Story matcher result (audit v4 O3 — local, deterministic). */
@@ -154,27 +152,35 @@ interface LibraryState {
   closeCharacterPage: () => void;
   castingOpen: boolean;
   filtersOpen: boolean;
-  // view mode: character library, Trope Codex (on-site trope encyclopedia),
-  // Stories (series profiles), Fan Favorites (researched leaderboard),
-  // Cast a Story (logline → matched cast slate), Constellation (interactive
-  // relationship graph + six-degrees pathfinder) or The Ledger
-  // (deterministic canon analytics)
-  view: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'brain' | 'room' | 'ledger' | 'voices';
+  // The vault's front door is the character library — the grid of profiles.
+  // The Brain is NOT a view: it is the backend knowledge graph, launched as
+  // an overlay tool from anywhere and surfaced inside every character page,
+  // trope entry and story dossier (see BrainPanel / BrainOverlay).
+  view: 'characters' | 'tropes' | 'stories' | 'cast' | 'room' | 'voices';
   tropeKey: string | null; // trope dialog open when set
   tropeTitle: string | null; // display title for the dialog's not-found link-out
   openTrope: (key: string | null, title?: string | null) => void;
   bibleShow: string | null; // story-bible dialog open when set (show key)
   openBible: (showKey: string | null) => void;
-  setView: (v: 'characters' | 'tropes' | 'stories' | 'favorites' | 'cast' | 'constellation' | 'brain' | 'room' | 'ledger' | 'voices') => void;
-  /** Constellation view seed — the character the ego graph centers on.
-   *  Round-trips through ?star= (deep-linkable constellations). */
-  constellationStar: string;
-  setConstellationStar: (slug: string) => void;
-  /** The Brain view center — the graph node the local graph radiates from
-   *  ('character:joker', 'trope:eviliscool', 'show:btas'; null = the overview
-   *  hub graph). Round-trips through ?brain= (deep-linkable brains). */
+  setView: (v: 'characters' | 'tropes' | 'stories' | 'cast' | 'room' | 'voices') => void;
+  /** The Brain overlay — the backend knowledge graph opened as a tool on
+   *  top of whatever view is active. Launched from the header, from any
+   *  BrainPanel ("Open in Brain"), or deep-linked via ?brain=<nodeId>. */
+  brainOpen: boolean;
+  openBrain: (center?: string | null) => void;
+  closeBrain: () => void;
+  /** The Brain overlay's inspected node — the graph node the local graph
+   *  radiates from ('character:joker', 'trope:eviliscool', 'show:btas',
+   *  'va:kevin-conroy'; null = the overview hub graph). Round-trips
+   *  through ?brain=. */
   brainCenter: string | null;
   setBrainCenter: (id: string | null) => void;
+  /** a voice actor the Voice Department should land focused on — set by the
+   *  Brain router when a va: node is opened, consumed once by the view
+   *  (which seeds its search box with the name). Transient: never persisted,
+   *  cleared on consume. */
+  voiceFocus: string | null;
+  setVoiceFocus: (name: string | null) => void;
   // cast-a-story matcher (audit v4 O3)
   castMatch: CastMatchResponse | null;
   castMatchLoading: boolean;
@@ -192,25 +198,6 @@ interface LibraryState {
   storyFocus: { show: string; epId: string } | null;
   setStoryFocus: (f: { show: string; epId: string } | null) => void;
   openStoryEpisode: (show: string, epId: string) => void;
-  // fan favorites leaderboard (researched 0-100 fan ratings)
-  fanFavorites: FanFavoritesResponse | null;
-  fanFavoritesLoading: boolean;
-  fetchFanFavorites: () => Promise<void>;
-  // the Ledger (deterministic canon analytics — rating magnets, proven
-  // duos, trope × quality; computed server-side, zero LLM)
-  ledger: LedgerResponse | null;
-  ledgerLoading: boolean;
-  fetchLedger: () => Promise<void>;
-  // fan-ledger explorer lens — store-owned so the board/show/franchise/query
-  // survive view switches; round-trips through ?fb/?fs/?ff/?fq deep links.
-  // NOTE: the setter takes the FAN-PREFIXED keys (fanBoard/fanShow/…), never
-  // the bare board/show/franchise/query — those collide with the character
-  // grid's own filter fields and a root set(patch) would clobber the rail
-  fanBoard: string;
-  fanShow: string;
-  fanFranchise: string;
-  fanQuery: string;
-  setFanExplorer: (patch: Partial<Pick<LibraryState, 'fanBoard' | 'fanShow' | 'fanFranchise' | 'fanQuery'>>) => void;
   // stories (episode browser): every aired episode + show rollups + feature
   // films (wiki cast-sheet integration). storiesFetched latches on ANY
   // successful response — including an empty one — so a 200-with-zero-episodes
@@ -365,15 +352,6 @@ export const useLibrary = create<LibraryState>()(
       tropeKey: null,
       tropeTitle: null,
       bibleShow: null,
-      fanFavorites: null,
-      fanFavoritesLoading: false,
-      ledger: null,
-      ledgerLoading: false,
-      // fan-ledger explorer lens (defaults: Overall board, every show/franchise)
-      fanBoard: 'top',
-      fanShow: 'all',
-      fanFranchise: 'all',
-      fanQuery: '',
       episodes: [],
       showRollups: [],
       films: [],
@@ -500,47 +478,15 @@ export const useLibrary = create<LibraryState>()(
       setView: (v) => set(v === 'stories'
         ? { view: v, pageSlug: null, tropeKey: null, tropeTitle: null }
         : { view: v, pageSlug: null, storyFocus: null, bibleShow: null, tropeKey: null, tropeTitle: null }),
-      constellationStar: 'batman-bruce-wayne',
-      setConstellationStar: (slug) => set({ constellationStar: slug }),
       brainCenter: null,
       setBrainCenter: (id) => set({ brainCenter: id }),
-
-      fetchFanFavorites: async () => {
-        if (get().fanFavorites || get().fanFavoritesLoading) return;
-        set({ fanFavoritesLoading: true });
-        try {
-          const res = await fetch('/api/fan-favorites');
-          if (res.ok) {
-            const data: FanFavoritesResponse = await res.json();
-            set({ fanFavorites: data, fanFavoritesLoading: false, errors: { ...get().errors, fanFavorites: undefined } });
-            return;
-          }
-          throw new Error(`fan favorites request failed (${res.status})`);
-        } catch {
-          set({ fanFavoritesLoading: false, errors: { ...get().errors, fanFavorites: 'The fan ledger could not be reached. The rating research is not loading right now.' } });
-        }
-      },
-
-      // pure patch over the fan-prefixed fields — board switches that want
-      // to reset show/franchise/query pass them explicitly (the component
-      // decides the reset policy)
-      setFanExplorer: (patch) => set(patch),
-
-      fetchLedger: async () => {
-        if (get().ledger || get().ledgerLoading) return;
-        set({ ledgerLoading: true });
-        try {
-          const res = await fetch('/api/ledger');
-          if (res.ok) {
-            const data: LedgerResponse = await res.json();
-            set({ ledger: data, ledgerLoading: false, errors: { ...get().errors, ledger: undefined } });
-            return;
-          }
-          throw new Error(`ledger request failed (${res.status})`);
-        } catch {
-          set({ ledgerLoading: false, errors: { ...get().errors, ledger: 'The Ledger could not be balanced. The canon numbers are not loading right now.' } });
-        }
-      },
+      voiceFocus: null,
+      setVoiceFocus: (name) => set({ voiceFocus: name }),
+      brainOpen: false,
+      openBrain: (center) => set(center === undefined
+        ? { brainOpen: true }
+        : { brainOpen: true, brainCenter: center || null }),
+      closeBrain: () => set({ brainOpen: false }),
 
       fetchStories: async () => {
         if (get().storiesFetched || get().storiesLoading) return;

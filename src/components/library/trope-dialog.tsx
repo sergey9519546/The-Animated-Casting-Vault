@@ -12,6 +12,7 @@ import {
 import { useLibrary } from '@/store/library';
 import { Monogram } from './monogram';
 import { FetchError } from './fetch-error';
+import { BrainPanel } from './brain-panel';
 import { cn } from '@/lib/utils';
 import type { TropeDetailResponse } from '@/lib/types';
 
@@ -439,6 +440,15 @@ export function TropeDialog() {
                 <p className="rounded-lg border border-dashed border-zinc-800 px-3.5 py-3 text-[11.5px] italic text-zinc-500">
                   No vault character carries this pattern yet — it lives in the dictionary as story-engine vocabulary.
                 </p>
+              )}
+
+              {/* The Brain — this trope's node in the vault knowledge graph:
+                  carried-by, companion tropes, plays-in and tagged-episodes
+                  wires, each chip opening the other side's page */}
+              {tropeKey && (
+                <div className="mt-4">
+                  <BrainPanel nodeId={`trope:${tropeKey}`} hideKinds={['carries', 'pairs', 'plays', 'tagged']} />
+                </div>
               )}
             </div>
           )}

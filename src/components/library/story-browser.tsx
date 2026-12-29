@@ -12,6 +12,7 @@ import { toast } from 'sonner';
 import { SHOW_META } from '@/lib/types';
 import { FetchError } from './fetch-error';
 import { Monogram } from './monogram';
+import { BrainPanel } from './brain-panel';
 import type { EpisodeRecord, EpisodeCharRef, FilmRecord, FilmCastRef } from '@/lib/types';
 
 /**
@@ -1046,6 +1047,12 @@ function EpisodeRow({ ep, open, onToggle, showKey, seasonTotal, bordered, showSh
               </div>
             </div>
           )}
+
+          {/* The Brain — this episode's node in the vault knowledge graph:
+              featured cast, tagged tropes and guest voices as measured wires
+              (each chip opens the other side's page), plus the episode's
+              Obsidian one-pager note behind the Vault note toggle */}
+          <BrainPanel nodeId={`episode:${ep.id}`} hideKinds={['hosts', 'featured', 'tagged', 'guests']} />
 
           {/* jump to cast */}
           <div className="flex flex-wrap items-center justify-end gap-3 border-t border-zinc-800/60 pt-3">

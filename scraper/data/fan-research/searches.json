@@ -1,0 +1,14 @@
+{
+ "overall-dcau": {
+  "query": "best DCAU characters ranked",
+  "error": "Function invoke failed with status 429: {\"error\":\"Too many requests, please try again later\"}"
+ },
+ "btas-chars": {
+  "query": "best Batman the Animated Series characters ranked",
+  "error": "Function invoke failed with status 429: {\"error\":\"Too many requests, please try again later\"}"
+ },
+ "btas-villains": {
+  "query": "best Batman TAS villains ranked",
+  "error": "Function invoke failed with status 429: {\"error\":\"Too many requests, please try again later\"}"
+ }
+}

@@ -4,8 +4,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   BrainCircuit, Search, Loader2, Users, BookOpen, Tv, X, Crosshair,
   Minus, Plus, Route, ArrowRight, CornerDownLeft, Sparkles, Link2, Compass, Heart,
+  Mic, Clapperboard,
 } from 'lucide-react';
 import { useLibrary } from '@/store/library';
+import { openBrainTarget } from './brain-nav';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
@@ -27,7 +29,7 @@ interface GraphPayload {
   nodes: BrainNode[];
   edges: BrainEdge[];
   center: string | null;
-  census?: { characters: number; tropes: number; shows: number; edges: number };
+  census?: { characters: number; tropes: number; shows: number; vas: number; episodes: number; edges: number };
   topHubs?: BrainNode[];
 }
 
@@ -68,6 +70,9 @@ const TYPE_META: Record<BrainNodeType, { label: string; color: string; icon: typ
   character: { label: 'Characters', color: '#f59e0b', icon: Users },
   trope: { label: 'Tropes', color: '#8b5cf6', icon: BookOpen },
   show: { label: 'Stories', color: '#34d399', icon: Tv },
+  // Brain 3.0 node types — the casting half of the vault
+  va: { label: 'Voice Actors', color: '#60a5fa', icon: Mic },
+  episode: { label: 'Episodes', color: '#94a3b8', icon: Clapperboard },
 };
 
 const EDGE_META: Record<BrainEdgeKind, { color: string; label: string }> = {
@@ -77,10 +82,18 @@ const EDGE_META: Record<BrainEdgeKind, { color: string; label: string }> = {
   plays: { color: '#34d399', label: 'played in' },
   bond: { color: '#fb7185', label: 'bond' },
   duo: { color: '#f472b6', label: 'duo' },
+  // Brain 3.0 factual-casting kinds — records, not claims: muted so they
+  // never out-shout the salience edges in the picture
+  voices: { color: 'rgba(96,165,250,0.45)', label: 'voices' },
+  featured: { color: 'rgba(148,163,184,0.28)', label: 'featured in' },
+  tagged: { color: 'rgba(139,92,246,0.22)', label: 'tagged in' },
+  hosts: { color: 'rgba(52,211,153,0.30)', label: 'hosts' },
+  guests: { color: 'rgba(96,165,250,0.35)', label: 'guest in' },
 };
 
 const EDGE_REST: Record<BrainEdgeKind, number> = {
   carries: 15, pairs: 19, appears: 13, plays: 13, bond: 17, duo: 14,
+  voices: 16, featured: 21, tagged: 21, hosts: 12, guests: 18,
 };
 
 // ---- physics ---------------------------------------------------------------
@@ -119,9 +132,6 @@ function seedLayout(ids: string[], center: string | null, k: number): Record<str
 export function BrainView() {
   const center = useLibrary(s => s.brainCenter);
   const setBrainCenter = useLibrary(s => s.setBrainCenter);
-  const openCharacterPage = useLibrary(s => s.openCharacterPage);
-  const openTrope = useLibrary(s => s.openTrope);
-  const openBible = useLibrary(s => s.openBible);
 
   // ---- data ---------------------------------------------------------------
   const [graph, setGraph] = useState<GraphPayload | null>(null);
@@ -131,7 +141,7 @@ export function BrainView() {
 
   // ---- controls -----------------------------------------------------------
   const [depth, setDepth] = useState<1 | 2>(1);
-  const [types, setTypes] = useState<BrainNodeType[]>(['character', 'trope', 'show']);
+  const [types, setTypes] = useState<BrainNodeType[]>(['character', 'trope', 'show', 'va', 'episode']);
   const [selected, setSelected] = useState<string | null>(null);
   const [pathMode, setPathMode] = useState(false);
 
@@ -715,17 +725,15 @@ export function BrainView() {
   };
   const resetView = () => setView({ scale: 1, tx: 0, ty: 0 });
 
-  const openNode = (n: BrainNode) => {
-    if (n.type === 'character' && n.slug) openCharacterPage(n.slug);
-    else if (n.type === 'trope' && n.key) openTrope(n.key, n.label);
-    else if (n.type === 'show' && n.show) { openTrope(null); openBible(n.show); }
-  };
+  const openNode = (n: BrainNode) => openBrainTarget({
+    type: n.type, slug: n.slug, key: n.key, show: n.show, id: n.id, label: n.label,
+  });
 
   const census = graph?.census;
   const hubs = graph?.topHubs ?? [];
   const hasCenter = !!center;
   const typedCounts: Record<BrainNodeType, number> = useMemo(() => {
-    const c: Record<BrainNodeType, number> = { character: 0, trope: 0, show: 0 };
+    const c: Record<BrainNodeType, number> = { character: 0, trope: 0, show: 0, va: 0, episode: 0 };
     for (const n of active.nodes) c[n.type] += 1;
     return c;
   }, [active.nodes]);
@@ -757,6 +765,16 @@ export function BrainView() {
             <span className="rounded-full border border-emerald-500/25 bg-emerald-500/[0.07] px-2.5 py-1 text-emerald-300/90">
               <span className="font-semibold tabular-nums">{census.shows.toLocaleString()}</span> series
             </span>
+            {(census.vas ?? 0) > 0 && (
+              <span className="rounded-full border border-sky-500/25 bg-sky-500/[0.07] px-2.5 py-1 text-sky-300/90">
+                <span className="font-semibold tabular-nums">{census.vas.toLocaleString()}</span> voices
+              </span>
+            )}
+            {(census.episodes ?? 0) > 0 && (
+              <span className="rounded-full border border-zinc-600/60 bg-zinc-800/40 px-2.5 py-1 text-zinc-300/90">
+                <span className="font-semibold tabular-nums">{census.episodes.toLocaleString()}</span> episodes
+              </span>
+            )}
             <span className="rounded-full border border-zinc-700 bg-zinc-900/60 px-2.5 py-1 text-zinc-400">
               <Link2 className="mr-1 inline h-3 w-3" aria-hidden />
               <span className="font-semibold tabular-nums">{(census.edges || 0).toLocaleString()}</span> connections

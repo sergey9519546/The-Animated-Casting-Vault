@@ -14,6 +14,16 @@ export function VaultFooter() {
         </p>
         <p className="text-[10.5px] leading-relaxed text-zinc-700">
           Portraits via Behind The Voice Actors · tropes via TV Tropes · built as a writers&rsquo; room tool
+          <span className="mx-1.5 text-zinc-800" aria-hidden>·</span>
+          {/* the Development Room holds no top-level nav seat — the footer is
+              its standing front door (a real link: shareable, middle-click
+              safe, and the ?view=room deep link reopens it anywhere) */}
+          <a
+            href="/?view=room"
+            className="text-zinc-500 underline decoration-zinc-700 underline-offset-2 transition-colors hover:text-amber-300 hover:decoration-amber-500/50"
+          >
+            Development Room
+          </a>
         </p>
       </div>
     </footer>

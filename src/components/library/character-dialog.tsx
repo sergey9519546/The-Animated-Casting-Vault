@@ -16,6 +16,7 @@ import { toast } from 'sonner';
 export function CharacterDialog() {
   const selectedSlug = useLibrary(s => s.selectedSlug);
   const openCharacter = useLibrary(s => s.openCharacter);
+  const openCharacterPage = useLibrary(s => s.openCharacterPage);
   const openTrope = useLibrary(s => s.openTrope);
   const items = useLibrary(s => s.items);
   const addToCast = useLibrary(s => s.addToCast);
@@ -152,7 +153,19 @@ export function CharacterDialog() {
                       {character.franchise}
                     </span>
                   </div>
-                  <h2 className="font-serif text-2xl font-bold leading-tight text-zinc-50">{primaryName}</h2>
+                  {/* the popup is the preview — one click carries the reader
+                      into the full dossier (Brain, chat, chemistry, fan
+                      rating); the store action closes this popup on the way */}
+                  <h2 className="font-serif text-2xl font-bold leading-tight text-zinc-50">
+                    <button
+                      type="button"
+                      onClick={() => openCharacterPage(character.slug)}
+                      aria-label={`Open the full dossier for ${primaryName}`}
+                      className="text-left transition-colors hover:text-amber-200 hover:underline hover:underline-offset-4"
+                    >
+                      {primaryName}
+                    </button>
+                  </h2>
                   {akaList.length > 0 && (
                     <p className="mt-1 text-xs text-zinc-500">aka {akaList.join(' · ')}</p>
                   )}
@@ -164,6 +177,14 @@ export function CharacterDialog() {
                       “{character.personality}”
                     </p>
                   )}
+                  <button
+                    type="button"
+                    onClick={() => openCharacterPage(character.slug)}
+                    className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-1 text-[11px] font-semibold text-amber-300 transition-colors hover:bg-amber-500/20"
+                    aria-label={`Open the full dossier for ${primaryName} — Brain graph, in-character chat, chemistry and fan rating`}
+                  >
+                    <BookOpen className="h-3 w-3" aria-hidden /> Open full dossier
+                  </button>
                 </div>
 
                 {/* looks across shows — swap the main portrait */}

@@ -1,0 +1,2915 @@
+{
+"agent": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"www.cbr.com"
+],
+"top3": 1
+},
+"alfred-pennyworth": {
+"articles": 37,
+"mentions": 37,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"alice": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"alistair-smythe": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"amanda-waller": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"amazo": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"animatronic-clown": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"annie": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"anthony": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"anthony-romulus": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"april": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"aquagirl": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"aquaman-arthur-curry": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"ares": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"aresia": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"arkady-duvall": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"arkham-guard-fear-of-victory": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"arnold-stromwell": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"arnold-stromwell-s-thugs-robin-s-reckoning": {
+"articles": 10,
+"mentions": 11,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"attorney": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"baby-doll": {
+"articles": 6,
+"mentions": 9,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"bane": {
+"articles": 16,
+"mentions": 21,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"barmaid": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"baron-mordo": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"batgirl-barbara-gordon": {
+"articles": 24,
+"mentions": 26,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"batman-bruce-wayne": {
+"articles": 81,
+"mentions": 111,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 13
+},
+"batman-duplicant": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"batman-terry-mcginnis": {
+"articles": 15,
+"mentions": 16,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"beast-hank-mccoy": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"bert": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"betty": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"big-barda": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"biker-thugs-mask-of-the-phantasm": {
+"articles": 9,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"bill-wallace": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"bizarro": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"black-canary": {
+"articles": 5,
+"mentions": 8,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"black-cat-felicia-hardy": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"blade-eric-brooks": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"blight": {
+"articles": 6,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"blockbuster": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"booster-gold": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"boss-biggis": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"brainiac": {
+"articles": 12,
+"mentions": 14,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"bruce-wayne-s-lawyer-feat-of-clay": {
+"articles": 16,
+"mentions": 18,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"bruno": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"bruno-mannheim": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"bullwhip": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"captain-america-steve-rogers": {
+"articles": 7,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"captain-boomerang": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"captain-marvel-billy-batson": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"carnage-cletus-kasady": {
+"articles": 5,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"catwoman-selina-kyle": {
+"articles": 27,
+"mentions": 28,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"cecil": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"chameleon": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"charlie-collins": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"cheetah-barbara-ann-minerva": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"chronos": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"cindy": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"circe": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"clayface-matt-hagen": {
+"articles": 24,
+"mentions": 28,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"clock-king": {
+"articles": 4,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"commissioner-james-gordon": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"computer": {
+"articles": 5,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"condiment-king": {
+"articles": 6,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"count-vertigo": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"creeper": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"criminals-intro": {
+"articles": 17,
+"mentions": 18,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"crooks-robin-s-reckoning": {
+"articles": 10,
+"mentions": 11,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"cyclops-scott-summers": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"daredevil": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"darkseid": {
+"articles": 14,
+"mentions": 18,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"deadman": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"deadshot": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dealer": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dick-grayson-age-9": {
+"articles": 14,
+"mentions": 15,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"director": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"doctor-destiny": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"doctor-doom-victor-von-doom": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"doctor-octopus-dr-otto-octavius": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"doctor-strange": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"doctors-cold-comfort": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"doomsday": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"dormammu": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"dove": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"dr-curt-connors": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dr-emile-dorian": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dr-farley-stillwell": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dr-fate": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dr-leslie-thompkins": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"dr-mariah-crawford": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"driver": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"earth-mover": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"electro-rhindolt-kragov": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ellen-yin": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ethan-bennett": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"etrigan-jason-blood": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"falcone": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"father": {
+"articles": 8,
+"mentions": 8,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"felix-faust": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"female-socialites-mask-of-the-phantasm": {
+"articles": 9,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"ferris-boyle": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"fianc-e-mudslide": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"film-crew-feat-of-clay": {
+"articles": 16,
+"mentions": 18,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"firefly-garfield-lynns": {
+"articles": 2,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"flash-wally-west": {
+"articles": 10,
+"mentions": 12,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"francine": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"freddy": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"galatea": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"general": {
+"articles": 5,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"general-hardcastle": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"germs": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"gil-mason": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"girl": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"gordon": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"gorilla-grodd": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"grace": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"granny-goodness": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"gray-ghost": {
+"articles": 9,
+"mentions": 11,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"green-arrow-oliver-queen": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"green-goblin-norman-osborn": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"green-lantern-hal-jordan": {
+"articles": 10,
+"mentions": 12,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"green-lantern-john-stewart": {
+"articles": 10,
+"mentions": 12,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"green-lantern-kai-ro": {
+"articles": 11,
+"mentions": 13,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"green-lantern-kyle-rayner": {
+"articles": 11,
+"mentions": 13,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"guru": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"gwen-stacy": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"hades": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"hammerhead": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"harley-quinn-harleen-quinzel": {
+"articles": 34,
+"mentions": 41,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"harry-osborn": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"hawk": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"hawkgirl-shayera-hol": {
+"articles": 6,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"hawkman": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"herbert-landon": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"highfather": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"hippolyta": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"hobgoblin-jason-philips": {
+"articles": 5,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"homeless-man-appointment-in-crime-alley": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"host": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"hugo-strange": {
+"articles": 12,
+"mentions": 16,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"huntress": {
+"articles": 5,
+"mentions": 8,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"hydro-man-morrie-bench": {
+"articles": 4,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"ian-peek": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"inque": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"iron-man-tony-stark": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"isis": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"j-jonah-jameson": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jackie": {
+"articles": 5,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"janitor": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"jax-ur": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jazzman": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jimmy-olsen": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"joel": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"john-grayson": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"joker": {
+"articles": 53,
+"mentions": 59,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 3
+},
+"jonah-hex": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jonathan-kent": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jor-el": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"jordan": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"josiah-wormwood": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"journalist": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"jozek": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"jubilee-jubilation-lee": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"katma-tui": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"kevin-mystery-of-the-batwoman": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"killer-croc-waylon-jones": {
+"articles": 18,
+"mentions": 20,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"killer-frost": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"kingpin-wilson-fisk": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"knight": {
+"articles": 11,
+"mentions": 13,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"kraven-sergei-kravenoff": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"krypto": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"lex-luthor": {
+"articles": 18,
+"mentions": 20,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"lily": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"little-girl": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"little-girl-2": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"little-girl-appointment-in-crime-alley": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"little-girl-mudslide": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"livewire": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"lizard": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"lloyd-ventrix": {
+"articles": 4,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"lobo": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"lock-up": {
+"articles": 6,
+"mentions": 10,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"lois-lane": {
+"articles": 6,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"long": {
+"articles": 9,
+"mentions": 12,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"long-shadow": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"lucas": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"lucius-fox": {
+"articles": 4,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"lyle-bolton": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ma-mayhem": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mad-hatter-jervis-tetch": {
+"articles": 15,
+"mentions": 16,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"madame-web": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"major": {
+"articles": 14,
+"mentions": 14,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"man-bat-dr-kirk-langstrom": {
+"articles": 6,
+"mentions": 9,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"mandragora": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"manhunter": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"mariko": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"martha-wayne": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"martian-manhunter-j-onn-j-onzz": {
+"articles": 7,
+"mentions": 8,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"marva": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"marva-cooper": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mary-grayson": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"mary-jane-watson": {
+"articles": 5,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mason": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"master": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"mastermind": {
+"articles": 6,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"matthew-thorne": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"maxie-zeus": {
+"articles": 5,
+"mentions": 8,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"maxima": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mayor-hamilton-hill": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mercy-graves": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"metallo": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"mob-boss-the-cat-and-the-claw": {
+"articles": 10,
+"mentions": 10,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"mob-gang-the-cat-and-the-claw": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mongul": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"morbius": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mother": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"mr-fantastic": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mr-freeze-victor-fries": {
+"articles": 39,
+"mentions": 46,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"mr-mxyzptlk": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"mysterio-quentin-beck": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ned-leeds": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"nick-fury": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ninja": {
+"articles": 5,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"nora-fries": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"nostromos": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"numbers": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"officer-renee-montoya": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"orderly": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"orion": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"palmer": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"parasite": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"parasite-future": {
+"articles": 13,
+"mentions": 15,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"penguin-oswald-cobblepot": {
+"articles": 31,
+"mentions": 37,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"phantasm": {
+"articles": 10,
+"mentions": 11,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"plant-creatures": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"plastique": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"poison-ivy-pamela-isley": {
+"articles": 21,
+"mentions": 28,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"police-officer": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"preserver": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"president": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"professor-emil-hamilton": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"prowler-hobie-brown": {
+"articles": 2,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"queen": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"question": {
+"articles": 10,
+"mentions": 12,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"ra-s-al-ghul": {
+"articles": 12,
+"mentions": 16,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"rampage": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"raven": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"red-claw": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"red-skull": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"red-tornado": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ren-e-montoya-tnba": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"reporters-mask-of-the-phantasm": {
+"articles": 9,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"revolutionary": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"rhino": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"rick-flagg": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"riddler-edward-nigma": {
+"articles": 11,
+"mentions": 15,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"robbers-a-bullet-for-bullock": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"robbers-mask-of-the-phantasm": {
+"articles": 9,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"robert-vance": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"roberta": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"robin-dick-grayson": {
+"articles": 16,
+"mentions": 17,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"robin-tim-drake": {
+"articles": 7,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"robot": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"rocket-racer-robert-farrell": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"rogue": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"roland-daggett": {
+"articles": 8,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"rosie": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"roulette": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"roxy-rocket": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"rupert-thorne": {
+"articles": 8,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"rupert-thorne-s-henchmen-shadow-of-the-bat": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"sarah": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"saunders": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"scarecrow-jonathan-crane": {
+"articles": 18,
+"mentions": 23,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"scarface": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"scientist": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"scorpion-mac-gargan": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"security-guard": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"security-guard-2": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"sewer-king": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"sgt-rock": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"shade": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"sherman-grant": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"shining-knight": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"shocker": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"shriek": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"sidney": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"silvermane": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"simon": {
+"articles": 7,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"simone": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"sinestro": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"solomon-grundy": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"spellbinder": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"spider-carnage": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"spider-man-peter-parker": {
+"articles": 8,
+"mentions": 12,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"spot-dr-jonathon-ohn": {
+"articles": 3,
+"mentions": 5,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"stan-lee": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"star-sapphire": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"stargirl": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"static-virgil-hawkins": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"steel-john-henry-irons": {
+"articles": 10,
+"mentions": 10,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"stephanie-lake": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"steppenwolf": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"steve-trevor": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"storm-ororo-munroe": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"stranger-robin-s-reckoning": {
+"articles": 12,
+"mentions": 13,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"street-vendor-mask-of-the-phantasm": {
+"articles": 9,
+"mentions": 9,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"summer-gleeson": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"supergirl-kara-in-ze": {
+"articles": 30,
+"mentions": 32,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"superman-clark-kent": {
+"articles": 31,
+"mentions": 39,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"talia": {
+"articles": 10,
+"mentions": 13,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"talia-al-ghul": {
+"articles": 11,
+"mentions": 14,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"terminal": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"thanagarian": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"the-architect": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"the-terrible-trio": {
+"articles": 6,
+"mentions": 9,
+"sources": [
+"screenrant.com"
+],
+"top3": 1
+},
+"the-thing": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"thomas-wayne": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"thoth-khepera": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"thugs-robin-s-reckoning": {
+"articles": 10,
+"mentions": 11,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"tombstone-lonnie-lincoln": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"tony-zucco": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"toyman-winslow-schott": {
+"articles": 5,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"two-face-harvey-dent": {
+"articles": 30,
+"mentions": 36,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 3
+},
+"two-face-s-henchmen-shadow-of-the-bat": {
+"articles": 4,
+"mentions": 5,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"tygrus": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ultra-humanite": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"uncle-ben": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"vampire-queen": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"vandal-savage": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"venom-eddie-brock": {
+"articles": 7,
+"mentions": 7,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"ventriloquist-amp-scarface": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"veronica-vreeland": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"vertigo": {
+"articles": 2,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"vigilante": {
+"articles": 6,
+"mentions": 7,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"vixen-mari-mccabe": {
+"articles": 3,
+"mentions": 4,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"vulture-young": {
+"articles": 3,
+"mentions": 3,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"war-machine-jim-rhodey-rhodes": {
+"articles": 1,
+"mentions": 2,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"warden": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"wildcat": {
+"articles": 2,
+"mentions": 2,
+"sources": [
+"www.cbr.com"
+],
+"top3": 0
+},
+"wizard": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"wolverine-logan": {
+"articles": 4,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"woman": {
+"articles": 17,
+"mentions": 18,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 1
+},
+"wonder-woman-diana": {
+"articles": 12,
+"mentions": 14,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 2
+},
+"wong": {
+"articles": 2,
+"mentions": 4,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"young-man": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"zacharias": {
+"articles": 6,
+"mentions": 6,
+"sources": [
+"www.cbr.com",
+"screenrant.com"
+],
+"top3": 0
+},
+"zatanna": {
+"articles": 5,
+"mentions": 6,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+},
+"zatara": {
+"articles": 1,
+"mentions": 1,
+"sources": [
+"screenrant.com"
+],
+"top3": 0
+}
+}

@@ -8,6 +8,7 @@ import { VisuallyHidden } from '@radix-ui/react-visually-hidden';
 import { BookOpen } from 'lucide-react';
 import { useLibrary } from '@/store/library';
 import { FetchError } from './fetch-error';
+import { BrainPanel } from './brain-panel';
 import type { EpisodesResponse, ShowBible, FilmBible } from '@/lib/types';
 
 /** One fact-sheet cell — skipped entirely when the field is empty. */
@@ -256,6 +257,16 @@ export function StoryBibleDialog() {
                 </Section>
               )}
             </>
+          )}
+
+          {/* The Brain — this show's node in the vault knowledge graph:
+              cast, tropes played and episodes hosted, every chip opening
+              the other side's page. Films live in the vault as one-pager
+              notes, not graph nodes, so the panel is show-only. */}
+          {!loading && !failed && !isFilm && bibleShow && (
+            <div className="pt-1">
+              <BrainPanel nodeId={`show:${bibleShow}`} hideKinds={['appears', 'hosts']} />
+            </div>
           )}
         </div>
       </DialogContent>

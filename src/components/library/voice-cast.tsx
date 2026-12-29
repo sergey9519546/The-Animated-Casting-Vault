@@ -250,6 +250,18 @@ export function VoiceCast() {
     return () => { if (debounceRef.current) clearTimeout(debounceRef.current); };
   }, [localQuery]);
 
+  // a Brain va: node arrives with the actor's name — seed the search and
+  // commit it immediately (skip the debounce) so the view lands filtered on
+  // the person the graph just showed; the focus is consumed exactly once
+  const voiceFocus = useLibrary(s => s.voiceFocus);
+  const setVoiceFocus = useLibrary(s => s.setVoiceFocus);
+  useEffect(() => {
+    if (!voiceFocus) return;
+    setLocalQuery(voiceFocus);
+    setQuery(voiceFocus);
+    setVoiceFocus(null);
+  }, [voiceFocus, setVoiceFocus]);
+
   // (re)fetch page 1 whenever the committed query changes (mount included)
   useEffect(() => { fetchPage(1, false); }, [fetchPage]);
 

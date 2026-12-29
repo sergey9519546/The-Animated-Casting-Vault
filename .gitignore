@@ -86,3 +86,4 @@ prisma/custom.db
 /.steward-acceptance.json
 /.wikiurl-sync-done
 /.g-*
+bun-cache/

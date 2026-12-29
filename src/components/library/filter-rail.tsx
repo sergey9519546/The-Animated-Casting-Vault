@@ -62,7 +62,7 @@ export function FilterRail() {
           </div>
 
           <Select value={alignment} onValueChange={v => setFilter('alignment', v)}>
-            <SelectTrigger aria-label="Filter by alignment" className="h-8 w-[130px] border-zinc-800 bg-zinc-900/60 text-xs text-zinc-300">
+            <SelectTrigger aria-label="Filter by alignment" className="h-8 w-[148px] border-zinc-800 bg-zinc-900/60 text-xs text-zinc-300">
               <SelectValue />
             </SelectTrigger>
             <SelectContent className="border-zinc-800 bg-zinc-900 text-zinc-200">

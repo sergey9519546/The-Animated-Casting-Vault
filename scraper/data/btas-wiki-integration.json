@@ -1,0 +1,3985 @@
+{
+ "matched": [
+  {
+   "title": "Achilles Milo",
+   "slug": "dr-achilles-milo",
+   "reason": "token-coverage",
+   "apps": 1
+  },
+  {
+   "title": "Alfred Pennyworth",
+   "slug": "alfred-pennyworth",
+   "reason": "exact",
+   "apps": 19
+  },
+  {
+   "title": "Alfred Pennyworth (TNBA)",
+   "slug": "alfred-pennyworth",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Alice",
+   "slug": "alice",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Andrea",
+   "slug": "andrea",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Annie",
+   "slug": "annie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Anthony Romulus",
+   "slug": "anthony-romulus",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "April",
+   "slug": "april",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Armand Lydecker",
+   "slug": "vulture-armand-lydecker",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Arnold Stromwell",
+   "slug": "arnold-stromwell",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Auctioneer (The Cat and the Claw)",
+   "slug": "auctioneer",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Auctioneer (Time Out of Joint)",
+   "slug": "auctioneer",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Baby Doll",
+   "slug": "baby-doll",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Baby Doll (TNBA)",
+   "slug": "baby-doll",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Bane",
+   "slug": "bane",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Bane (TNBA)",
+   "slug": "bane",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Barkley James",
+   "slug": "barkley-james",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Barmaid",
+   "slug": "barmaid",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Bat-Mite",
+   "slug": "bat-mite",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Batgirl",
+   "slug": "batgirl-barbara-gordon",
+   "reason": "btas-show(exact)",
+   "apps": 2
+  },
+  {
+   "title": "Batgirl (TNBA)",
+   "slug": "batgirl-barbara-gordon",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Batman",
+   "slug": "batman-bruce-wayne",
+   "reason": "btas-show(exact)",
+   "apps": 60
+  },
+  {
+   "title": "Batman (TNBA)",
+   "slug": "batman-bruce-wayne",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Batwoman",
+   "slug": "batwoman",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Beechum",
+   "slug": "beechum",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Bert",
+   "slug": "bert",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Berty",
+   "slug": "berty",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Black Mask",
+   "slug": "black-mask",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Black Spider",
+   "slug": "black-spider",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Boseman",
+   "slug": "boseman",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Boss Biggis",
+   "slug": "boss-biggis",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Boxy Bennett",
+   "slug": "boxy-bennett",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Brenda",
+   "slug": "brenda",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Bronze Tiger",
+   "slug": "bronze-tiger",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Bus Driver (Birds of a Feather)",
+   "slug": "bus-driver",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Bus Driver (Robin's Reckoning)",
+   "slug": "bus-driver",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Calendar Girl",
+   "slug": "calendar-girl",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Calendar Man",
+   "slug": "calendar-man",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Carlos",
+   "slug": "carlos",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Carrie",
+   "slug": "carrie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Cassidy",
+   "slug": "cassidy",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Catwoman",
+   "slug": "catwoman-selina-kyle",
+   "reason": "exact",
+   "apps": 6
+  },
+  {
+   "title": "Catwoman (TNBA)",
+   "slug": "catwoman-selina-kyle",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Chairman (Harley and Ivy)",
+   "slug": "chairman",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Charles Baxter",
+   "slug": "charles-baxter",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Charlie Collins",
+   "slug": "charlie-collins",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Chi Chi",
+   "slug": "chi-chi",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Chick",
+   "slug": "chick",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Chris Carlyle",
+   "slug": "chris-carlyle",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Chubb",
+   "slug": "chubb",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Chuckie Sol",
+   "slug": "chuckie-sol",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Cindy",
+   "slug": "cindy",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Clayface",
+   "slug": "clayface-matt-hagen",
+   "reason": "btas-show(exact)",
+   "apps": 3
+  },
+  {
+   "title": "Clayface (TNBA)",
+   "slug": "clayface-matt-hagen",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Clerk (What is Reality?)",
+   "slug": "clerk",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Clock King",
+   "slug": "clock-king",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Commissioner Gordon",
+   "slug": "commissioner-james-gordon",
+   "reason": "btas-show(token-coverage)",
+   "apps": 39
+  },
+  {
+   "title": "Commissioner Gordon (TNBA)",
+   "slug": "commissioner-james-gordon",
+   "reason": "btas-show(token-coverage)",
+   "apps": 0
+  },
+  {
+   "title": "Condiment King",
+   "slug": "condiment-king",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Connie",
+   "slug": "connie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Connor",
+   "slug": "connor",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Constance Blaine",
+   "slug": "constance-blaine",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Crocker",
+   "slug": "crocker",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Dan Riley",
+   "slug": "dan-riley",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Dana Blessing",
+   "slug": "dana-blessing",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Deadshot",
+   "slug": "deadshot",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Dealer (Harlequinade)",
+   "slug": "dealer",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Dishwasher (Pretty Poison)",
+   "slug": "dishwasher",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Don",
+   "slug": "don",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Donna Day",
+   "slug": "donna-day",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Doobie",
+   "slug": "doobie",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Dr. Bartholomew",
+   "slug": "dr-bartholomew",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Dr. Lee",
+   "slug": "dr-lee",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Dr. March",
+   "slug": "dr-march",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Dr. Margaret Madsen",
+   "slug": "dr-margaret-madsen",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Dr. Wu",
+   "slug": "dr-wu",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Driller",
+   "slug": "driller",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Eagleton",
+   "slug": "eagleton",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Earl Cooper",
+   "slug": "earl-cooper",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Elliot",
+   "slug": "elliot",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Emile Dorian",
+   "slug": "dr-emile-dorian",
+   "reason": "token-coverage",
+   "apps": 0
+  },
+  {
+   "title": "Enrique El Gancho",
+   "slug": "enrique-el-gancho",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Ernie",
+   "slug": "ernie",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Ernie (Joker's aide)",
+   "slug": "ernie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Etrigan",
+   "slug": "etrigan-jason-blood",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Falcone",
+   "slug": "falcone",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Farmer Brown",
+   "slug": "farmer-brown",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Female Cultist",
+   "slug": "female-cultist",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Female Lab Technician",
+   "slug": "female-lab-technician",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Ferris Boyle",
+   "slug": "ferris-boyle",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Firefly",
+   "slug": "firefly-garfield-lynns",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Flight Attendant",
+   "slug": "flight-attendant",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Frank",
+   "slug": "frank",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Frank (manager)",
+   "slug": "frank",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Frankie",
+   "slug": "frankie",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Frankie (agent)",
+   "slug": "frankie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Freddy",
+   "slug": "freddy",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Frederick",
+   "slug": "frederick",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "G. Carl Francis",
+   "slug": "g-carl-francis",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Gabe",
+   "slug": "gabe",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Geena",
+   "slug": "geena",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "General Vreeland",
+   "slug": "general-vreeland",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Germs",
+   "slug": "germs",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Gil Mason",
+   "slug": "gil-mason",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Goliath",
+   "slug": "goliath",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Governor",
+   "slug": "governor",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Grant Walker",
+   "slug": "grant-walker",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Gray Ghost",
+   "slug": "gray-ghost",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Guard (Sideshow)",
+   "slug": "guard",
+   "reason": "btas-show(exact)",
+   "apps": 1
+  },
+  {
+   "title": "Guiseppe Bianci",
+   "slug": "guiseppe-bianci",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Gunther Hardwicke",
+   "slug": "shark",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Guru",
+   "slug": "guru",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "H.A.R.D.A.C.",
+   "slug": "h-a-r-d-a-c",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Hackle",
+   "slug": "hackle",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Hamilton Hill",
+   "slug": "hamilton-hill",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Hamilton Hill (TNBA)",
+   "slug": "hamilton-hill",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Harley Quinn",
+   "slug": "harley-quinn-harleen-quinzel",
+   "reason": "exact",
+   "apps": 9
+  },
+  {
+   "title": "Harry",
+   "slug": "harry",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Harry (tourist)",
+   "slug": "harry",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Hartness",
+   "slug": "hartness",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Harvey Bullock",
+   "slug": "detective-harvey-bullock",
+   "reason": "token-coverage",
+   "apps": 14
+  },
+  {
+   "title": "Harvey Bullock (TNBA)",
+   "slug": "detective-harvey-bullock",
+   "reason": "token-coverage",
+   "apps": 0
+  },
+  {
+   "title": "Henry",
+   "slug": "henry",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Henshaw",
+   "slug": "henshaw",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Hips McManus",
+   "slug": "hips-mcmanus",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Hoffman",
+   "slug": "hoffman",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Host (Make 'Em Laugh)",
+   "slug": "host",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Howlin' Jake",
+   "slug": "howlin-jake",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Hugo Strange",
+   "slug": "hugo-strange",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Irv Kleinman",
+   "slug": "irv-kleinman",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Irving",
+   "slug": "irving",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Isis",
+   "slug": "isis",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Ivan",
+   "slug": "ivan",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "J. Carroll Corcoran",
+   "slug": "j-carroll-corcoran",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Jack",
+   "slug": "jack",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Jaguar Shaman",
+   "slug": "jaguar-shaman",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Jake",
+   "slug": "jake",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Jake (Birds of a Feather)",
+   "slug": "jake",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Janet Van Dorn",
+   "slug": "janet-van-dorn",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Janitor (If You're So Smart, Why Aren't You Rich?)",
+   "slug": "janitor",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Jason Blood",
+   "slug": "etrigan-jason-blood",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Jay",
+   "slug": "jay",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Jazzman",
+   "slug": "jazzman",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Jessy",
+   "slug": "jessy",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Jest",
+   "slug": "jest",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Joan Leland",
+   "slug": "dr-joan-leland",
+   "reason": "token-coverage",
+   "apps": 0
+  },
+  {
+   "title": "Joe Chill",
+   "slug": "joe-chill",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Joel",
+   "slug": "joel",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "John Grayson",
+   "slug": "john-grayson",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Johnny",
+   "slug": "johnny",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Joker",
+   "slug": "joker",
+   "reason": "exact",
+   "apps": 12
+  },
+  {
+   "title": "Joker (TNBA)",
+   "slug": "joker",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Jonah Hex",
+   "slug": "jonah-hex",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Judge (Cat Scratch Fever)",
+   "slug": "judge",
+   "reason": "btas-show(exact)",
+   "apps": 1
+  },
+  {
+   "title": "Judge (Love is a Croc)",
+   "slug": "judge",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Judge (The Clock King)",
+   "slug": "judge",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Judge Vargas",
+   "slug": "judge-maria-vargas",
+   "reason": "token-coverage",
+   "apps": 2
+  },
+  {
+   "title": "Kairi Tanaga",
+   "slug": "kairi-tanaga",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Kelly Carlyle",
+   "slug": "kelly-carlyle",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Killer Croc",
+   "slug": "killer-croc-waylon-jones",
+   "reason": "exact",
+   "apps": 5
+  },
+  {
+   "title": "Killer Croc (TNBA)",
+   "slug": "killer-croc-waylon-jones",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "King Barlowe",
+   "slug": "king-barlowe",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Kyodai Ken",
+   "slug": "ninja",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Lady (Cold Comfort)",
+   "slug": "lady",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Lennie",
+   "slug": "lennie",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Leslie Thompkins",
+   "slug": "dr-leslie-thompkins",
+   "reason": "token-coverage",
+   "apps": 3
+  },
+  {
+   "title": "Lily",
+   "slug": "lily",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Lloyd Ventrix",
+   "slug": "lloyd-ventrix",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Lock-Up",
+   "slug": "lock-up",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Lucas",
+   "slug": "lucas",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Lucius Fox",
+   "slug": "lucius-fox",
+   "reason": "exact",
+   "apps": 8
+  },
+  {
+   "title": "Lucius Fox (TNBA)",
+   "slug": "lucius-fox",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "M2",
+   "slug": "m2",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "M3",
+   "slug": "m3",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Mad Dog",
+   "slug": "mad-dog",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Mad Hatter",
+   "slug": "mad-hatter-jervis-tetch",
+   "reason": "exact",
+   "apps": 4
+  },
+  {
+   "title": "Madman",
+   "slug": "madman",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Man-Bat",
+   "slug": "man-bat-dr-kirk-langstrom",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Manager (Birds of a Feather)",
+   "slug": "manager",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Manager (Read My Lips)",
+   "slug": "manager",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Manny",
+   "slug": "manny",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Manny (Two-Face's henchman)",
+   "slug": "manny",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Marcia Cates",
+   "slug": "marcia-cates",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Mariam",
+   "slug": "mariam",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Martha Wayne",
+   "slug": "martha-wayne",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Martin",
+   "slug": "martin",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mary Grayson",
+   "slug": "mary-grayson",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mary McSweeney",
+   "slug": "mary-mcsweeney",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mason",
+   "slug": "mason",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Matt",
+   "slug": "matt",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Matt Hagen",
+   "slug": "clayface-matt-hagen",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Maven",
+   "slug": "maven",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Maxie Zeus",
+   "slug": "maxie-zeus",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "May and June",
+   "slug": "may-and-june",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "McWhirter",
+   "slug": "mcwhirter",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Michael Stromwell",
+   "slug": "michael-stromwell",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Michael Vreeland",
+   "slug": "michael-vreeland",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mighty Mom",
+   "slug": "mighty-mom",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Min and Max",
+   "slug": "min-and-max",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Miranda Kane",
+   "slug": "miranda-kane",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mister Freeze",
+   "slug": "mr-freeze-victor-fries",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Mister Freeze (TNBA)",
+   "slug": "mr-freeze-victor-fries",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Model (Pretty Poison)",
+   "slug": "model",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Monk",
+   "slug": "monk",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Morrie",
+   "slug": "morrie",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mother (Appointment in Crime Alley)",
+   "slug": "mother",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mrs. Grant",
+   "slug": "mrs-grant",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Mrs. Segar",
+   "slug": "mrs-segar",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Mugsy",
+   "slug": "mugsy",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Murphy",
+   "slug": "murphy",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Museum Guard",
+   "slug": "museum-guard",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Mutant Leader",
+   "slug": "mutant-leader",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Nick",
+   "slug": "nick",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Nick (Legends of the Dark Knight)",
+   "slug": "nick",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Night Manager (Night of the Ninja)",
+   "slug": "night-manager",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Nightwing",
+   "slug": "robin-dick-grayson",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Nitro",
+   "slug": "nitro",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Nivens",
+   "slug": "nivens",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Nora Crest",
+   "slug": "dr-nora-crest",
+   "reason": "token-coverage",
+   "apps": 1
+  },
+  {
+   "title": "Nostromos",
+   "slug": "nostromos",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Office Boy (The Clock King)",
+   "slug": "office-boy",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Pack Rat",
+   "slug": "pack-rat",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Penguin",
+   "slug": "penguin-oswald-cobblepot",
+   "reason": "exact",
+   "apps": 7
+  },
+  {
+   "title": "Penguin (TNBA)",
+   "slug": "penguin-oswald-cobblepot",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Pete",
+   "slug": "pete",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Pete (Boss Biggis' henchman)",
+   "slug": "pete",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Poison Ivy",
+   "slug": "poison-ivy-pamela-isley",
+   "reason": "exact",
+   "apps": 7
+  },
+  {
+   "title": "Poison Ivy (TNBA)",
+   "slug": "poison-ivy-pamela-isley",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Prison Guard (Birds of a Feather)",
+   "slug": "prison-guard",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Ra's al Ghul",
+   "slug": "ra-s-al-ghul",
+   "reason": "exact",
+   "apps": 5
+  },
+  {
+   "title": "Ratso",
+   "slug": "ratso",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Raymond Bell",
+   "slug": "raymond-bell",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Rebecca Fallbrook",
+   "slug": "rebecca-fallbrook",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Red",
+   "slug": "red",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Red Claw",
+   "slug": "red-claw",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Red Hood",
+   "slug": "red-hood",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Reporter (Appointment in Crime Alley)",
+   "slug": "reporter",
+   "reason": "btas-show(exact)",
+   "apps": 1
+  },
+  {
+   "title": "Reporter (Perchance to Dream)",
+   "slug": "reporter",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Rhino",
+   "slug": "rhino",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Richard",
+   "slug": "richard",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Riddler",
+   "slug": "riddler-edward-nigma",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Rob",
+   "slug": "rob",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Roberta",
+   "slug": "roberta",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Robin",
+   "slug": "robin-dick-grayson",
+   "reason": "btas-show(exact)",
+   "apps": 29
+  },
+  {
+   "title": "Robin (TNBA)",
+   "slug": "robin-dick-grayson",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Rocco",
+   "slug": "rocco",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Roland Daggett",
+   "slug": "roland-daggett",
+   "reason": "exact",
+   "apps": 5
+  },
+  {
+   "title": "Roxy Rocket",
+   "slug": "roxy-rocket",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Rupert Thorne",
+   "slug": "rupert-thorne",
+   "reason": "exact",
+   "apps": 9
+  },
+  {
+   "title": "Sam Giddell",
+   "slug": "sam-giddell",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Sarah",
+   "slug": "sarah",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Saunders",
+   "slug": "saunders",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Scarecrow",
+   "slug": "scarecrow-jonathan-crane",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Scarecrow (TNBA)",
+   "slug": "scarecrow-jonathan-crane",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Scarface (thug)",
+   "slug": "scarface",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Shannon",
+   "slug": "shannon",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Sheldrake",
+   "slug": "sheldrake",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Sheriff",
+   "slug": "sheriff",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Sportsmaster",
+   "slug": "sportsmaster",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Spunky Spencer",
+   "slug": "spunky-spencer",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Stavros",
+   "slug": "stavros",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Stella Bates",
+   "slug": "stella-bates",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Steven Carlyle",
+   "slug": "dr-steven-carlyle",
+   "reason": "token-coverage",
+   "apps": 0
+  },
+  {
+   "title": "Summer Gleeson",
+   "slug": "summer-gleeson",
+   "reason": "exact",
+   "apps": 20
+  },
+  {
+   "title": "Susan Maguire",
+   "slug": "susan-maguire",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "SWAT Officer (Mask of the Phantasm)",
+   "slug": "swat-officer",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Tammy Vance",
+   "slug": "tammy-vance",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "The Boss",
+   "slug": "boss",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "The Chemist",
+   "slug": "chemist",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "The Creeper",
+   "slug": "creeper",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "The Judge",
+   "slug": "judge",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "The Mad Hatter (TNBA)",
+   "slug": "mad-hatter-jervis-tetch",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "The Riddler (TNBA)",
+   "slug": "riddler-edward-nigma",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "The Sewer King",
+   "slug": "sewer-king",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "The Ventriloquist and Scarface",
+   "slug": "ventriloquist-and-scarface",
+   "reason": "btas-show(exact)",
+   "apps": 2
+  },
+  {
+   "title": "The Ventriloquist and Scarface (TNBA)",
+   "slug": "ventriloquist-and-scarface",
+   "reason": "btas-show(exact)",
+   "apps": 0
+  },
+  {
+   "title": "Thomas Blake",
+   "slug": "thomas-blake",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Thomas Wayne",
+   "slug": "thomas-wayne",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Thoth Khepera",
+   "slug": "thoth-khepera",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Thrift Store Manager",
+   "slug": "thrift-store-manager",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Tod Baker",
+   "slug": "tod-baker",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Tony Zucco",
+   "slug": "tony-zucco",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Twitch",
+   "slug": "twitch",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Two-Face",
+   "slug": "two-face-harvey-dent",
+   "reason": "exact",
+   "apps": 8
+  },
+  {
+   "title": "Two-Face (TNBA)",
+   "slug": "two-face-harvey-dent",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Tygrus",
+   "slug": "tygrus",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Ubu",
+   "slug": "ubu",
+   "reason": "exact",
+   "apps": 3
+  },
+  {
+   "title": "Veronica Vreeland",
+   "slug": "veronica-vreeland",
+   "reason": "exact",
+   "apps": 4
+  },
+  {
+   "title": "Vincenzo",
+   "slug": "vincenzo",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Violet",
+   "slug": "violet",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Virginia",
+   "slug": "virginia",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Warren Lawford",
+   "slug": "fox",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Wizard",
+   "slug": "wizard",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Yoru",
+   "slug": "yoru",
+   "reason": "exact",
+   "apps": 2
+  },
+  {
+   "title": "Young Man (Christmas with the Joker)",
+   "slug": "young-man",
+   "reason": "exact",
+   "apps": 0
+  },
+  {
+   "title": "Zatanna",
+   "slug": "zatanna",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Zatara",
+   "slug": "zatara",
+   "reason": "exact",
+   "apps": 1
+  },
+  {
+   "title": "Zowie",
+   "slug": "zowie",
+   "reason": "exact",
+   "apps": 1
+  }
+ ],
+ "created": [
+  {
+   "title": "50s Batman",
+   "slug": "50s-batman",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "50s Joker",
+   "slug": "50s-joker",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "50s Joker's Henchmen",
+   "slug": "50s-joker-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "50s Robin",
+   "slug": "50s-robin",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "80s Batman",
+   "slug": "80s-batman",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "80s Robin",
+   "slug": "80s-robin",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Acrophobic Man",
+   "slug": "acrophobic-man",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Airship Captain (Showdown)",
+   "slug": "airship-captain-showdown",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Alaskan Timberwolves",
+   "slug": "alaskan-timberwolves",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Alex",
+   "slug": "alex",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Andre",
+   "slug": "andre",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Angelo's Patrons",
+   "slug": "angelo-s-patrons",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Animatronic Clown",
+   "slug": "animatronic-clown",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Anne Luitina",
+   "slug": "anne-luitina",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Anthony",
+   "slug": "anthony",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Antoine",
+   "slug": "antoine",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Arkady Duvall",
+   "slug": "arkady-duvall",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Arkham Guard (Fear of Victory)",
+   "slug": "arkham-guard-fear-of-victory",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Arkham Nurse (Fear of Victory)",
+   "slug": "arkham-nurse-fear-of-victory",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Armored Car Driver",
+   "slug": "armored-car-driver",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Arnold Rundle",
+   "slug": "arnold-rundle",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Arnold Stromwell's Thugs (Robin's Reckoning)",
+   "slug": "arnold-stromwell-s-thugs-robin-s-reckoning",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Art Museum Owner (Birds of a Feather)",
+   "slug": "art-museum-owner-birds-of-a-feather",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Arthur Reeves",
+   "slug": "arthur-reeves",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Baby Doll's Henchmen",
+   "slug": "baby-doll-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Bambi",
+   "slug": "bambi",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Barbara Gordon's Friends (Batgirl Returns)",
+   "slug": "barbara-gordon-s-friends-batgirl-returns",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Bartender (The Man Who Killed Batman)",
+   "slug": "bartender-the-man-who-killed-batman",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Batman Duplicant",
+   "slug": "batman-duplicant",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Bernie Benson",
+   "slug": "bernie-benson",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Biker Thugs (Mask of the Phantasm)",
+   "slug": "biker-thugs-mask-of-the-phantasm",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Billy the Seal Boy",
+   "slug": "billy-the-seal-boy",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Binky",
+   "slug": "binky",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Blackbeard",
+   "slug": "blackbeard",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Bonnie Collins",
+   "slug": "bonnie-collins",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Boss Biggis' Henchmen",
+   "slug": "boss-biggis-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Boxy Bennett's Henchmen",
+   "slug": "boxy-bennett-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Brian Daly",
+   "slug": "brian-daly",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Brian Rogers",
+   "slug": "brian-rogers",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Bruce Timm (Photographer)",
+   "slug": "bruce-timm-photographer",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Bruce Wayne's Lawyer (Feat of Clay)",
+   "slug": "bruce-wayne-s-lawyer-feat-of-clay",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Bruno",
+   "slug": "bruno",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Bud and Lou",
+   "slug": "bud-and-lou",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Buddy's Agent",
+   "slug": "buddy-s-agent",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Buffy",
+   "slug": "buffy",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Bugs Bunny",
+   "slug": "bugs-bunny",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Bullock Duplicant",
+   "slug": "bullock-duplicant",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Burton Earny",
+   "slug": "burton-earny",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Bus Passengers (Birds of a Feather)",
+   "slug": "bus-passengers-birds-of-a-feather",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Buyer (Moon of the Wolf)",
+   "slug": "buyer-moon-of-the-wolf",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Buyer's Wife (Moon of the Wolf)",
+   "slug": "buyer-s-wife-moon-of-the-wolf",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Buzz Bronski",
+   "slug": "buzz-bronski",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Cab Driver (The Clock King)",
+   "slug": "cab-driver-the-clock-king",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Cameron Kaiser",
+   "slug": "cameron-kaiser",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Candice",
+   "slug": "candice",
+   "alignment": "villain",
+   "apps": 3
+  },
+  {
+   "title": "Captain Clown",
+   "slug": "captain-clown",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Carl Beaumont",
+   "slug": "carl-beaumont",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Carlton Duquesne",
+   "slug": "carlton-duquesne",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Charles \"Chuckie\" Sol",
+   "slug": "charles-chuckie-sol",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Chaz",
+   "slug": "chaz",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Chef (Pretty Poison)",
+   "slug": "chef-pretty-poison",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Children (The Underdwellers)",
+   "slug": "children-the-underdwellers",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Chris Adams",
+   "slug": "chris-adams",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Christine",
+   "slug": "christine",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Chuckie Sol's Henchmen",
+   "slug": "chuckie-sol-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Clio",
+   "slug": "clio",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Connie Stromwell",
+   "slug": "connie-stromwell",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Connor and Geena's Son",
+   "slug": "connor-and-geena-s-son",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Councilman Frye",
+   "slug": "councilman-frye",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Criminals (Intro)",
+   "slug": "criminals-intro",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Crooks (A Bullet for Bullock)",
+   "slug": "crooks-a-bullet-for-bullock",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Crooks (Robin's Reckoning)",
+   "slug": "crooks-robin-s-reckoning",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Crooks (SubZero)",
+   "slug": "crooks-subzero",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Daggett Clerk",
+   "slug": "daggett-clerk",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Daggett's Clear-Out Henchmen",
+   "slug": "daggett-s-clear-out-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Daniel Mockridge",
+   "slug": "daniel-mockridge",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Dean Arbagast",
+   "slug": "dean-arbagast",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Debra",
+   "slug": "debra",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Dennis",
+   "slug": "dennis",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Department Store Manager (Harley's Holiday)",
+   "slug": "department-store-manager-harley-s-holiday",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Dockworkers (Terror in the Sky)",
+   "slug": "dockworkers-terror-in-the-sky",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Doctors (Cold Comfort)",
+   "slug": "doctors-cold-comfort",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Dolly and Polly",
+   "slug": "dolly-and-polly",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Donner & Blitzen",
+   "slug": "donner-blitzen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Dr. Wakati",
+   "slug": "dr-wakati",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Dynamo Dave",
+   "slug": "dynamo-dave",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Eddie G.",
+   "slug": "eddie-g",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Eddie G.'s Henchmen",
+   "slug": "eddie-g-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Emmylou Brown",
+   "slug": "emmylou-brown",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Enrique El Gancho's Henchmen",
+   "slug": "enrique-el-gancho-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Ethan Clark",
+   "slug": "ethan-clark",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Fake Harley",
+   "slug": "fake-harley",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Female Coroner",
+   "slug": "female-coroner",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Female Jogger (SubZero)",
+   "slug": "female-jogger-subzero",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Female Scientist (Mudslide)",
+   "slug": "female-scientist-mudslide",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Female Socialites (Mask of the Phantasm)",
+   "slug": "female-socialites-mask-of-the-phantasm",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Ferris Dolan",
+   "slug": "ferris-dolan",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Fiancée (Mudslide)",
+   "slug": "fianc-e-mudslide",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Film Crew (Feat of Clay)",
+   "slug": "film-crew-feat-of-clay",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Fishermen (The Laughing Fish)",
+   "slug": "fishermen-the-laughing-fish",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Forklifter (Cat Scratch Fever)",
+   "slug": "forklifter-cat-scratch-fever",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Francine Langstrom",
+   "slug": "francine-langstrom",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Franklin",
+   "slug": "franklin",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Frederick Fournier",
+   "slug": "frederick-fournier",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Frog",
+   "slug": "frog",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Garth",
+   "slug": "garth",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "GCPD Doctor",
+   "slug": "gcpd-doctor",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Getaway Car Thugs (Perchance to Dream)",
+   "slug": "getaway-car-thugs-perchance-to-dream",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Getaway Pilot",
+   "slug": "getaway-pilot",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Gilbert",
+   "slug": "gilbert",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Global Motors CEO",
+   "slug": "global-motors-ceo",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Global Motors CEO's Aides",
+   "slug": "global-motors-ceo-s-aides",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Gordon Duplicant",
+   "slug": "gordon-duplicant",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Gorilla Boss",
+   "slug": "gorilla-boss",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Gotham Angels Biker",
+   "slug": "gotham-angels-biker",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Gotham City Police Officers",
+   "slug": "gotham-city-police-officers",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "GothCorp Security Guards",
+   "slug": "gothcorp-security-guards",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Grace Lamont",
+   "slug": "grace-lamont",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Grant Walker's Followers",
+   "slug": "grant-walker-s-followers",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Grant Walker's Robots (Deep Freeze)",
+   "slug": "grant-walker-s-robots-deep-freeze",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Gregory Belson",
+   "slug": "gregory-belson",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Harry's Wife",
+   "slug": "harry-s-wife",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Hayden Sloan",
+   "slug": "hayden-sloan",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Hazel",
+   "slug": "hazel",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Helen Ventrix",
+   "slug": "helen-ventrix",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Helicopter Crew (Blind as a Bat)",
+   "slug": "helicopter-crew-blind-as-a-bat",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Hill Duplicant",
+   "slug": "hill-duplicant",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Homeless Man (Appointment in Crime Alley)",
+   "slug": "homeless-man-appointment-in-crime-alley",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Hoskins",
+   "slug": "hoskins",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Ice Maidens",
+   "slug": "ice-maidens",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Irving Faucewater",
+   "slug": "irving-faucewater",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Jack Haley",
+   "slug": "jack-haley",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Jack Napier",
+   "slug": "jack-napier",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Jake and Dougan",
+   "slug": "jake-and-dougan",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jay, Lark and Raven",
+   "slug": "jay-lark-and-raven",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jazzman's Henchmen",
+   "slug": "jazzman-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jekko the Clown",
+   "slug": "jekko-the-clown",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Jennifer Westing",
+   "slug": "jennifer-westing",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Jenny",
+   "slug": "jenny",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Jest's Partner",
+   "slug": "jest-s-partner",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jewel Thieves (Fear of Victory)",
+   "slug": "jewel-thieves-fear-of-victory",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jewel Thieves (SubZero)",
+   "slug": "jewel-thieves-subzero",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Joey Martin",
+   "slug": "joey-martin",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Joey Stromwell",
+   "slug": "joey-stromwell",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Jogger (What is Reality?)",
+   "slug": "jogger-what-is-reality",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "John",
+   "slug": "john",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "John Hamner",
+   "slug": "john-hamner",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Joker Fish",
+   "slug": "joker-fish",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Joker's Henchmen",
+   "slug": "joker-s-henchmen",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Joker's Henchmen (Almost Got 'Im)",
+   "slug": "joker-s-henchmen-almost-got-im",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Joker's Henchmen (The Man Who Killed Batman)",
+   "slug": "joker-s-henchmen-the-man-who-killed-batman",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Joker's Two Thugs (The Laughing Fish)",
+   "slug": "joker-s-two-thugs-the-laughing-fish",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Jonesy",
+   "slug": "jonesy",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Jordan Hill",
+   "slug": "jordan-hill",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Julie Madison",
+   "slug": "julie-madison",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "June Winthrop",
+   "slug": "june-winthrop",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Kaitlin",
+   "slug": "kaitlin",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Karl Rossum",
+   "slug": "karl-rossum",
+   "alignment": "neutral",
+   "apps": 4
+  },
+  {
+   "title": "Karos",
+   "slug": "karos",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Kathy Duquesne",
+   "slug": "kathy-duquesne",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Kenny Collins",
+   "slug": "kenny-collins",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Kevin",
+   "slug": "kevin",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Kevin (Mystery of the Batwoman)",
+   "slug": "kevin-mystery-of-the-batwoman",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Killer Croc's Henchmen",
+   "slug": "killer-croc-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Killer Croc's Henchmen (Bane)",
+   "slug": "killer-croc-s-henchmen-bane",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Kimberly Ventrix",
+   "slug": "kimberly-ventrix",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Klarion",
+   "slug": "klarion",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Knuckles, Vinnie and Kowalski",
+   "slug": "knuckles-vinnie-and-kowalski",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Koonak",
+   "slug": "koonak",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Landlord (Beware the Gray Ghost)",
+   "slug": "landlord-beware-the-gray-ghost",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Leon the Bookie",
+   "slug": "leon-the-bookie",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Leon's Henchman",
+   "slug": "leon-s-henchman",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Lisa Clark",
+   "slug": "lisa-clark",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Little Girl (Appointment in Crime Alley)",
+   "slug": "little-girl-appointment-in-crime-alley",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Little Girl (Mudslide)",
+   "slug": "little-girl-mudslide",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Long",
+   "slug": "long",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Lyle Bolton",
+   "slug": "lyle-bolton",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "M1",
+   "slug": "m1",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mad Dog Ted",
+   "slug": "mad-dog-ted",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mad Hatter's First Henchmen",
+   "slug": "mad-hatter-s-first-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mad Hatter's Henchmen (The Worry Men)",
+   "slug": "mad-hatter-s-henchmen-the-worry-men",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Maggie",
+   "slug": "maggie",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Maggie Page",
+   "slug": "maggie-page",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Male Lab Technician",
+   "slug": "male-lab-technician",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Manny's son",
+   "slug": "manny-s-son",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Marie",
+   "slug": "marie",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mariko",
+   "slug": "mariko",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Marion",
+   "slug": "marion",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Marlot Benson",
+   "slug": "marlot-benson",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Marva Cooper",
+   "slug": "marva-cooper",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Mask of the Phantasm Characters",
+   "slug": "mask-of-the-phantasm-characters",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mastermind",
+   "slug": "mastermind",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Matt Thorne",
+   "slug": "matt-thorne",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Maxie Zeus' Henchmen",
+   "slug": "maxie-zeus-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Maxie Zeus' Second Henchman",
+   "slug": "maxie-zeus-second-henchman",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mick",
+   "slug": "mick",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mike McSweeney",
+   "slug": "mike-mcsweeney",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Miss Perkins",
+   "slug": "miss-perkins",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Miss Solstice",
+   "slug": "miss-solstice",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Miss Wellbach",
+   "slug": "miss-wellbach",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mister Freeze's First Henchmen",
+   "slug": "mister-freeze-s-first-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mister Freeze's Henchmen",
+   "slug": "mister-freeze-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mister Nice",
+   "slug": "mister-nice",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mitch Nole",
+   "slug": "mitch-nole",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mo",
+   "slug": "mo-btas-wiki",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mo, Lar and Cur",
+   "slug": "mo-lar-and-cur",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mob Boss (The Cat and the Claw)",
+   "slug": "mob-boss-the-cat-and-the-claw",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mob Gang (The Cat and the Claw)",
+   "slug": "mob-gang-the-cat-and-the-claw",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Montague Kane",
+   "slug": "montague-kane",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Montoya's husband",
+   "slug": "montoya-s-husband",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mr. Big",
+   "slug": "mr-big",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mr. Johnson",
+   "slug": "mr-johnson",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mr. Stern",
+   "slug": "mr-stern",
+   "alignment": "villain",
+   "apps": 2
+  },
+  {
+   "title": "Mr. Tarnower",
+   "slug": "mr-tarnower",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Mrs. Carlyle",
+   "slug": "mrs-carlyle",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mrs. Gleeson",
+   "slug": "mrs-gleeson",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Mrs. Thomas",
+   "slug": "mrs-thomas",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Muggers (Old Wound)",
+   "slug": "muggers-old-wound",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Mutants",
+   "slug": "mutants",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Myron",
+   "slug": "myron",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Nigel",
+   "slug": "nigel",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Nocturna",
+   "slug": "nocturna",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Nora Fries",
+   "slug": "nora-fries",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Norman",
+   "slug": "norman",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Notchka and Shaka",
+   "slug": "notchka-and-shaka",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Numbers",
+   "slug": "numbers",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Officer Wilkes",
+   "slug": "officer-wilkes",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Palmer",
+   "slug": "palmer",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Paunch",
+   "slug": "paunch",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Peaches",
+   "slug": "peaches",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Penguin's Henchmen",
+   "slug": "penguin-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Percival",
+   "slug": "percival",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Perfesser",
+   "slug": "perfesser",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Perry",
+   "slug": "perry",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Pete the Knife-Thrower",
+   "slug": "pete-the-knife-thrower",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Phantasm",
+   "slug": "phantasm",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Piedmont Police Chief",
+   "slug": "piedmont-police-chief",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Pierce Chapman",
+   "slug": "pierce-chapman",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Plant Creatures",
+   "slug": "plant-creatures",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Police Blimp Co-Pilot",
+   "slug": "police-blimp-co-pilot",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Police Blimp Pilot",
+   "slug": "police-blimp-pilot",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Police Blimp Radioman (On Leather Wings)",
+   "slug": "police-blimp-radioman-on-leather-wings",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Professor Milo's Henchmen",
+   "slug": "professor-milo-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "R. Newman",
+   "slug": "r-newman",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Ra's al Ghul's Henchmen (Showdown)",
+   "slug": "ra-s-al-ghul-s-henchmen-showdown",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Randa Duane",
+   "slug": "randa-duane",
+   "alignment": "villain",
+   "apps": 2
+  },
+  {
+   "title": "Raven",
+   "slug": "raven",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Real Estate Agent (Moon of the Wolf)",
+   "slug": "real-estate-agent-moon-of-the-wolf",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Red Claw's First Henchmen",
+   "slug": "red-claw-s-first-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Red Claw's London Gang (The Lion and the Unicorn)",
+   "slug": "red-claw-s-london-gang-the-lion-and-the-unicorn",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Renée Montoya",
+   "slug": "ren-e-montoya",
+   "alignment": "hero",
+   "apps": 3
+  },
+  {
+   "title": "Renée Montoya (TNBA)",
+   "slug": "ren-e-montoya-tnba",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Reporters (Mask of the Phantasm)",
+   "slug": "reporters-mask-of-the-phantasm",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Rich Woman (Christmas with the Joker)",
+   "slug": "rich-woman-christmas-with-the-joker",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Rick Gale",
+   "slug": "rick-gale",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Riddler's First Henchmen",
+   "slug": "riddler-s-first-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Riddler's Henchmen",
+   "slug": "riddler-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Robbers (A Bullet for Bullock)",
+   "slug": "robbers-a-bullet-for-bullock",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Robbers (His Silicon Soul)",
+   "slug": "robbers-his-silicon-soul",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Robbers (Mask of the Phantasm)",
+   "slug": "robbers-mask-of-the-phantasm",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rocky Ballantine",
+   "slug": "rocky-ballantine",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Roland Daggett's Henchmen",
+   "slug": "roland-daggett-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Roland Daggett's Henchmen (Batgirl Returns)",
+   "slug": "roland-daggett-s-henchmen-batgirl-returns",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Roland Daggett's Third Henchman",
+   "slug": "roland-daggett-s-third-henchman",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rosie",
+   "slug": "rosie",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Rossum Duplicant",
+   "slug": "rossum-duplicant",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rudy Lovell",
+   "slug": "rudy-lovell",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Rupert Thorne's First Henchmen",
+   "slug": "rupert-thorne-s-first-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rupert Thorne's Henchmen (Shadow of the Bat)",
+   "slug": "rupert-thorne-s-henchmen-shadow-of-the-bat",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rupert Thorne's Henchmen (Vendetta)",
+   "slug": "rupert-thorne-s-henchmen-vendetta",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Rusty",
+   "slug": "rusty",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Salvatore Valestra",
+   "slug": "salvatore-valestra",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Salvo Smith",
+   "slug": "salvo-smith",
+   "alignment": "hero",
+   "apps": 1
+  },
+  {
+   "title": "Sam Pryor",
+   "slug": "sam-pryor",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Scarecrow's Henchmen",
+   "slug": "scarecrow-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Scarecrow's Henchmen (Dreams in Darkness)",
+   "slug": "scarecrow-s-henchmen-dreams-in-darkness",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Scarecrow's Henchmen (Never Fear)",
+   "slug": "scarecrow-s-henchmen-never-fear",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Scrap",
+   "slug": "scrap",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Senator Eric Chandler",
+   "slug": "senator-eric-chandler",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Senator Finch",
+   "slug": "senator-finch",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Seymour Grey",
+   "slug": "seymour-grey",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Shadow Agents",
+   "slug": "shadow-agents",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Shaugnessy's Manager",
+   "slug": "shaugnessy-s-manager",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Shaugnessy's Patrons",
+   "slug": "shaugnessy-s-patrons",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Sheldon Fallbrook",
+   "slug": "sheldon-fallbrook",
+   "alignment": "neutral",
+   "apps": 1
+  },
+  {
+   "title": "Sherman Grant",
+   "slug": "sherman-grant",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Shifty Drake",
+   "slug": "shifty-drake",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Sidney Debris",
+   "slug": "sidney-debris",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Simon",
+   "slug": "simon",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Simone",
+   "slug": "simone",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Sitka",
+   "slug": "sitka",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Skaz",
+   "slug": "skaz",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Snap",
+   "slug": "snap",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Sonia Alcana",
+   "slug": "sonia-alcana",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Southside Eddie",
+   "slug": "southside-eddie",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Spider Conway",
+   "slug": "spider-conway",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Sports Store Owner (Perchance to Dream)",
+   "slug": "sports-store-owner-perchance-to-dream",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Stacked Deck Patrons",
+   "slug": "stacked-deck-patrons",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Stanton Vreeland",
+   "slug": "stanton-vreeland",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Stash",
+   "slug": "stash",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Stefan Parry",
+   "slug": "stefan-parry",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Stevedore",
+   "slug": "stevedore",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Stockholders (What is Reality?)",
+   "slug": "stockholders-what-is-reality",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Stonegate Escapee",
+   "slug": "stonegate-escapee",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Stranger (Robin's Reckoning)",
+   "slug": "stranger-robin-s-reckoning",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Street Vendor (Mask of the Phantasm)",
+   "slug": "street-vendor-mask-of-the-phantasm",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Submarine Crew (SubZero)",
+   "slug": "submarine-crew-subzero",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "SubZero Characters",
+   "slug": "subzero-characters",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Superman",
+   "slug": "superman",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Susan",
+   "slug": "susan",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "SWAT Leader (Appointment in Crime Alley)",
+   "slug": "swat-leader-appointment-in-crime-alley",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Talia",
+   "slug": "talia",
+   "alignment": "villain",
+   "apps": 4
+  },
+  {
+   "title": "Team Doctor (Fear of Victory)",
+   "slug": "team-doctor-fear-of-victory",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Teddy Lupus",
+   "slug": "teddy-lupus",
+   "alignment": "unknown",
+   "apps": 2
+  },
+  {
+   "title": "Teekl",
+   "slug": "teekl",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Teenage Boys (The Underdwellers)",
+   "slug": "teenage-boys-the-underdwellers",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Telegram Boy (Fear of Victory)",
+   "slug": "telegram-boy-fear-of-victory",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Temple Fugate's Attorney",
+   "slug": "temple-fugate-s-attorney",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "The Architect",
+   "slug": "the-architect",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "The Interrogator",
+   "slug": "the-interrogator",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "The Mad Bomber",
+   "slug": "the-mad-bomber",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "The Mad Maestro",
+   "slug": "the-mad-maestro",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "The Terrible Trio",
+   "slug": "the-terrible-trio",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thomas Jackson",
+   "slug": "thomas-jackson",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (Be a Clown)",
+   "slug": "thugs-be-a-clown",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (Birds of a Feather)",
+   "slug": "thugs-birds-of-a-feather",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (P.O.V.)",
+   "slug": "thugs-p-o-v",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (Pilot)",
+   "slug": "thugs-pilot",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (Robin's Reckoning)",
+   "slug": "thugs-robin-s-reckoning",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Thugs (The Mechanic)",
+   "slug": "thugs-the-mechanic",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Timmy Frye",
+   "slug": "timmy-frye",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Tony Zucco's Henchmen",
+   "slug": "tony-zucco-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Torchy",
+   "slug": "torchy",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Tough Patron (The Man Who Killed Batman)",
+   "slug": "tough-patron-the-man-who-killed-batman",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Trent Wallace",
+   "slug": "trent-wallace",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "TV Crew (Riddler's Reform)",
+   "slug": "tv-crew-riddler-s-reform",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Two Face's Henchmen",
+   "slug": "two-face-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two Thugs (Mad as a Hatter)",
+   "slug": "two-thugs-mad-as-a-hatter",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two Thugs (Perchance to Dream)",
+   "slug": "two-thugs-perchance-to-dream",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two-Face's Henchmen",
+   "slug": "two-face-s-henchmen-2",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two-Face's Henchmen (Second Chance)",
+   "slug": "two-face-s-henchmen-second-chance",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two-Face's Henchmen (Shadow of the Bat)",
+   "slug": "two-face-s-henchmen-shadow-of-the-bat",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Two-Ton Gang",
+   "slug": "two-ton-gang",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Unknown Man (The Strange Secret of Bruce Wayne)",
+   "slug": "unknown-man-the-strange-secret-of-bruce-wayne",
+   "alignment": "neutral",
+   "apps": 0
+  },
+  {
+   "title": "Valet (Heart of Ice)",
+   "slug": "valet-heart-of-ice",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Vertigo",
+   "slug": "vertigo",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Video Store Owner",
+   "slug": "video-store-owner",
+   "alignment": "unknown",
+   "apps": 1
+  },
+  {
+   "title": "Vinnie \"The Shark\"",
+   "slug": "vinnie-the-shark",
+   "alignment": "villain",
+   "apps": 1
+  },
+  {
+   "title": "Vinnie \"The Shark\"'s Henchmen",
+   "slug": "vinnie-the-shark-s-henchmen",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Wacklaw Josek",
+   "slug": "wacklaw-josek",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Warehouse Guards (Bane)",
+   "slug": "warehouse-guards-bane",
+   "alignment": "hero",
+   "apps": 0
+  },
+  {
+   "title": "Willie",
+   "slug": "willie",
+   "alignment": "villain",
+   "apps": 0
+  },
+  {
+   "title": "Woobie",
+   "slug": "woobie",
+   "alignment": "unknown",
+   "apps": 0
+  },
+  {
+   "title": "Zoo Security Guard",
+   "slug": "zoo-security-guard",
+   "alignment": "neutral",
+   "apps": 0
+  }
+ ],
+ "ambiguous": [
+  {
+   "title": "Billy",
+   "reason": "ambiguous: billy,billy-2,billy-3"
+  },
+  {
+   "title": "Billy (security guard)",
+   "reason": "ambiguous: billy,billy-2,billy-3"
+  },
+  {
+   "title": "Doctor (Mask of the Phantasm)",
+   "reason": "ambiguous: doctor,doctor-2,doctor-3,doctor-4"
+  },
+  {
+   "title": "Doctor (Pretty Poison)",
+   "reason": "ambiguous: doctor,doctor-2,doctor-3,doctor-4"
+  },
+  {
+   "title": "Doctor (Two-Face)",
+   "reason": "ambiguous: doctor,doctor-2,doctor-3,doctor-4"
+  },
+  {
+   "title": "Matron (The Cape and Cowl Conspiracy)",
+   "reason": "ambiguous: matron,matron-2"
+  },
+  {
+   "title": "Matron (The Underdwellers)",
+   "reason": "ambiguous: matron,matron-2"
+  },
+  {
+   "title": "Security Guard (Cold Comfort)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (If You're So Smart, Why Aren't You Rich?)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (Legends of the Dark Knight)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (Mask of the Phantasm)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (Mudslide)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (Night of the Ninja)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (Nothing to Fear)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (On Leather Wings)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  },
+  {
+   "title": "Security Guard (See No Evil)",
+   "reason": "ambiguous: security-guard,security-guard-2"
+  }
+ ],
+ "dryRun": false
+}

@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, ArrowRight, Plus, Check, Copy, Star, Sparkles, Swords, BookOpen,
-  Feather, Clapperboard, Tv, Flame, Users2, Loader2, ChevronDown, Link2, Waypoints,
-  FlaskConical, TrendingUp, TrendingDown, Scale,
+  Feather, Clapperboard, Tv, Flame, Users2, Loader2, ChevronDown, Link2, BrainCircuit,
+  FlaskConical, TrendingUp, TrendingDown,
 } from 'lucide-react';
 import { useLibrary } from '@/store/library';
 import { useCharacterProfile } from '@/hooks/use-character-profile';
@@ -14,6 +14,7 @@ import { SectionTitle, StoryEngine, BibleQueued, LookThumb, PartnerAvatar, build
 import { InCharacterChat } from './character-chat';
 import { FetchError } from './fetch-error';
 import { Monogram } from './monogram';
+import { BrainPanel } from './brain-panel';
 import { cn } from '@/lib/utils';
 import { ALIGNMENT_META, TIER_META, SHOW_META, SECTION_META } from '@/lib/types';
 import { toast } from 'sonner';
@@ -57,7 +58,7 @@ export function CharacterPage() {
   }, [storiesFetched, fetchStories]);
   const openTrope = useLibrary(s => s.openTrope);
   const setView = useLibrary(s => s.setView);
-  const setConstellationStar = useLibrary(s => s.setConstellationStar);
+  const openBrain = useLibrary(s => s.openBrain);
   const addToCast = useLibrary(s => s.addToCast);
   const cast = useLibrary(s => s.cast);
   const stats = useLibrary(s => s.stats);
@@ -273,12 +274,12 @@ export function CharacterPage() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => { setConstellationStar(character.slug); setView('constellation'); }}
-                  aria-label="View this character's relationships in the Constellation"
-                  title="View in Constellation — the relationship graph centered here"
+                  onClick={() => openBrain(`character:${character.slug}`)}
+                  aria-label="Open this character's node in the Brain graph"
+                  title="Open in the Brain — every measured connection, scored"
                   className="flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-800 bg-zinc-900/60 text-zinc-400 transition-colors hover:border-amber-500/50 hover:text-amber-300"
                 >
-                  <Waypoints className="h-3.5 w-3.5" aria-hidden />
+                  <BrainCircuit className="h-3.5 w-3.5" aria-hidden />
                 </button>
               </>
             )}
@@ -397,6 +398,21 @@ export function CharacterPage() {
                   </p>
                 )}
 
+                {/* The Brain — this character's node in the vault knowledge
+                    graph, right under the identity it belongs to. Leads
+                    with what the dossier doesn't already show: BrainScore,
+                    canon bonds, screen chemistry, the voice cast, the
+                    Obsidian note and the way into the full graph. The
+                    trope/appearance/best-of wiring the page renders in its
+                    own voice stays hidden here — the panel complements the
+                    dossier, it never re-lists it. */}
+                <div className="mt-6 text-left">
+                  <BrainPanel
+                    nodeId={`character:${character.slug}`}
+                    hideKinds={['carries', 'appears', 'featured']}
+                  />
+                </div>
+
                 {/* fan rating — researched 0-100 score with full breakdown */}
                 {character.fanScore > 0 && (
                   <div className="mt-6 text-left">
@@ -511,14 +527,6 @@ export function CharacterPage() {
                             </>
                           ) : 'Not yet placed in the fan ledger.'}
                         </p>
-                        <button
-                          type="button"
-                          onClick={() => setView('favorites')}
-                          aria-label="Open The Favorites — the fan ledger's boards"
-                          className="flex shrink-0 items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-zinc-600 transition-colors hover:text-amber-300"
-                        >
-                          <Flame className="h-3 w-3" aria-hidden /> The Favorites
-                        </button>
                       </div>
                     </div>
                   </div>
@@ -845,23 +853,13 @@ export function CharacterPage() {
                           </button>
                         )}
                         {fan && (
-                          <button
-                            type="button"
-                            onClick={() => setView('favorites')}
-                            aria-label={`The fans rank them #${fan.rank} of ${fan.scored} — open The Favorites`}
-                            className="rounded-sm border border-amber-400/30 bg-amber-500/10 px-1.5 py-px text-[10.5px] font-medium text-amber-300 transition-colors hover:border-amber-400/60"
+                          <span
+                            aria-label={`The fans rank them #${fan.rank} of ${fan.scored}`}
+                            className="rounded-sm border border-amber-400/30 bg-amber-500/10 px-1.5 py-px text-[10.5px] font-medium text-amber-300"
                           >
                             fans: #{fan.rank}
-                          </button>
+                          </span>
                         )}
-                        <button
-                          type="button"
-                          onClick={() => setView('ledger')}
-                          aria-label="Open The Ledger boards — the canon's own numbers"
-                          className="ml-auto flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-zinc-600 transition-colors hover:text-amber-300"
-                        >
-                          <Scale className="h-3 w-3" aria-hidden /> The Ledger
-                        </button>
                       </div>
                     </div>
                   )}
