@@ -75,23 +75,23 @@ def blob_sha(path):
 
 
 def local_files():
-    """git-tracked files PLUS a disk walk of the sync-scope dirs.
+    """git-tracked files PLUS a full disk walk (minus VCS/build noise).
 
     git ls-files alone has a blind spot: freshly rebuilt shard parts and new
     portraits sit on disk untracked until the automation commits, and would
     be misreported as REMOTE_ONLY "orphans" (that false alarm almost caused
-    a wrong deletion round on 2026-12-29). The walk closes it.
+    a wrong deletion round on 2026-12-29). Recycled containers compound it:
+    the .git can be an old snapshot while the boot topup has restored the
+    CURRENT files to disk untracked — on 2026-12-29 that mismatch made 100+
+    live files look like remote-only orphans. The full walk closes both.
     """
     out = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT,
                          capture_output=True, check=True).stdout
     paths = set(p.decode() for p in out.split(b"\0") if p)
-    for top in ("data-shards", "avatar-shards", "gallery-shards"):
-        d = os.path.join(ROOT, top)
-        if os.path.isdir(d):
-            for f in os.listdir(d):
-                if f.endswith(".b64"):
-                    paths.add(f"{top}/{f}")
-    for root, _, fs in os.walk(os.path.join(ROOT, "public", "characters")):
+    skip_dirs = {".git", "node_modules", "node_modules2", ".next", ".turbo",
+                 "__pycache__", ".cache", "dist", "build", "logs"}
+    for root, dirs, fs in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in skip_dirs]
         for f in fs:
             rel = os.path.relpath(os.path.join(root, f), ROOT)
             paths.add(rel.replace(os.sep, "/"))
