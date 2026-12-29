@@ -1,7 +1,7 @@
 {
  "what": "recycle-recovery manifest: every path the platform recycle can clobber or clean (template overlay set + files absent from the archive git). The watchdog fetches this on detection and raw-restores each path.",
  "source": "sergey9519546/The-Animated-Casting-Vault@main",
- "generated": "2026-12-22T22:45:45Z",
+ "generated": "2026-12-29T06:31:00Z",
  "paths": [
   ".github/workflows/ingest-vault-data.yml",
   ".gitignore",
@@ -37,15 +37,11 @@
   "scripts/watchdog-progress.py",
   "scripts/zoom_sheet.mjs",
   "src/app/api/chemistry/route.ts",
-  "src/app/api/constellation/route.ts",
-  "src/app/api/fan-favorites/route.ts",
   "src/app/api/route.ts",
   "src/app/api/tropes/route.ts",
   "src/app/globals.css",
   "src/app/layout.tsx",
   "src/app/page.tsx",
-  "src/components/library/constellation-shared.tsx",
-  "src/components/library/constellation.tsx",
   "src/components/library/fetch-error.tsx",
   "src/components/library/footer.tsx",
   "src/components/library/story-bible-dialog.tsx",
@@ -112,7 +108,6 @@
   "src/lib/trope-cache.ts",
   "src/lib/utils.ts",
   "tailwind.config.ts",
-  "tools/ingest-workflow.yml",
   "tsconfig.json"
  ]
 }

@@ -37,18 +37,6 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules",
-    "scraper",
-    "examples",
-    "scripts",
-    "tools",
-    "mini-services",
-    "tests",
-    "verify-v1",
-    "verify-v2",
-    "download",
-    "upload",
-    "docs",
-    "skills"
+    "node_modules"
   ]
 }

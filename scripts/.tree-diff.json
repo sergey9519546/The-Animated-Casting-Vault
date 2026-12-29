@@ -1,0 +1,6537 @@
+{
+ "repo": "sergey9519546/The-Animated-Casting-Vault",
+ "branch": "main",
+ "remote_cutoff": "2026-12-27T21:03:12Z",
+ "counts": {
+  "MATCH": 5894,
+  "LOCAL_ONLY": 906,
+  "DRIFT": 6,
+  "REMOTE_ONLY": 28
+ },
+ "rows": [
+  {
+   "path": ".audit-push-stage/manifest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 152,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".audit-push-stage/part01.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 6801,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".brain-push-stage/part01.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 62141,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".brain-push-stage/rearm.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 4066,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".brain-push-stage/stage-manifest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 2866,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".brain25-push-stage/part01.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 27701,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".brain25-push-stage/stage-manifest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 210,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".clawhub/lock.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 171,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".env",
+   "state": "LOCAL_ONLY",
+   "bytes": 50,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": ".github-push-ledger.json",
+   "state": "DRIFT",
+   "bytes": 400390,
+   "local_commit": "2026-12-29T04:14:03Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".github-push-ledger.json.lock",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": ".github-push-queue.json",
+   "state": "DRIFT",
+   "bytes": 8724,
+   "local_commit": "2026-12-19T16:28:10Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": ".steward-acceptance.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 66,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": ".unslop-ui/taste.md",
+   "state": "LOCAL_ONLY",
+   "bytes": 1568,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".vault-sync/manifest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 66935,
+   "local_commit": "2026-12-29T04:14:03Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".vault-sync/part01.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 52440911,
+   "local_commit": "2026-12-29T04:14:03Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".vault-sync/uploads.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 644,
+   "local_commit": "2026-12-29T04:14:03Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".verdict-push-stage/part01.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 58686,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": ".wikiurl-sync-done",
+   "state": "LOCAL_ONLY",
+   "bytes": 5,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": ".zscripts/dev.pid",
+   "state": "LOCAL_ONLY",
+   "bytes": 5,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "brain-verification.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 245994,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "bun.lock",
+   "state": "LOCAL_ONLY",
+   "bytes": 346265,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "db/custom.db",
+   "state": "DRIFT",
+   "bytes": 64557056,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "docs/superpowers/specs/2026-12-25-brain-2-design.md",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "examples/websocket/frontend.tsx",
+   "state": "LOCAL_ONLY",
+   "bytes": 6310,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "examples/websocket/server.ts",
+   "state": "LOCAL_ONLY",
+   "bytes": 3536,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "ithImages,+3p",
+   "state": "LOCAL_ONLY",
+   "bytes": 1810,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "mini-services/.gitkeep",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "mini-services/watchdog-service/recover-manifest.json",
+   "state": "DRIFT",
+   "bytes": 3888,
+   "local_commit": "2026-12-29T06:31:48Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "nm/bun.lock",
+   "state": "LOCAL_ONLY",
+   "bytes": 341883,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "nm/package.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3543,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "node_modules2/marker",
+   "state": "LOCAL_ONLY",
+   "bytes": 2,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "probe-c/decoy/marker",
+   "state": "LOCAL_ONLY",
+   "bytes": 2,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A01.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 576811,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A02.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 625215,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A03.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 590772,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A04.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 632644,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A05.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 515896,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A06.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 489448,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A07.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 545256,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A08.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 491621,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/A09.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 482513,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B01.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 429573,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B02.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 424239,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B03.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 422929,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B04.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 440906,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B05.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 419839,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B06.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 444479,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B07.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 428150,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B08.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 424411,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B09.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 436049,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B10.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 434495,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B11.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 424630,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B12.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 437935,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B13.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 430335,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/B14.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 127134,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S01.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 494073,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S02.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 484932,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S03.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 469468,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S04.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 462923,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S05.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 446912,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S06.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 459883,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S07.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 464413,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S08.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 468326,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S09.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 485060,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S10.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 457497,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S11.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 431207,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S12.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 484546,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S13.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 477428,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S14.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 474391,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S15.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 476040,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S16.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 453007,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S17.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 454762,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S18.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 490431,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S19.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 462531,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S20.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 462052,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S21.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 498262,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S22.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 466108,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S23.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 472691,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S24.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 508948,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S25.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 486128,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S26.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 486083,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S27.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 464706,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S28.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 484625,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S29.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 469749,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S30.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 466416,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S31.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 462939,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S32.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 463817,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/S33.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 282439,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V01.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 227007,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V02.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 252663,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V03.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 264002,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V04.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 189335,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V05.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 193730,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V06.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 180091,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V07.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 162333,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V08.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 159824,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "public/audit/V09.jpg",
+   "state": "LOCAL_ONLY",
+   "bytes": 110414,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/bl-download-exact.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/bl-download-six.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/bl-portraits.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/browserless.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/btva-download.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/btva-faces.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/btva-gallery.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/btva-match.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/btva-portraits.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/charimages.py",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/data/archive/wiki-images-progress.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 24831,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/archive/wiki-images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 611094,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/backstories.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 2616757,
+   "local_commit": "2026-12-19T16:28:10Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/btva-faces.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 540703,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/btva-gallery.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 156919,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/btva-match.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 614591,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/btva-portraits.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 642947,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/btva-upgrade.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 106292,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/characters-merged.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 1019441,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/characters-raw.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 559740,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/characters-with-slugs.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 920268,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/curated-profiles.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 91421,
+   "local_commit": "2026-12-19T16:28:10Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/dup-removed.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 164,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/episodes/cast-imdb.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 509250,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/episodes/episodes-final.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 1377194,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/episodes/episodes-template.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 859430,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/episodes/recap-parsed.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 886058,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/fan-export.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 602711,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/fan-research/fan-scores.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 552139,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/fandom-meta.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 64970,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/films.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 43566,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024255/images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 151284,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024255/wiki-images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 611094,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024643/btva-gallery.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 156919,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024643/btva-match.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 614591,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024643/images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 151284,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/fix-backup-20261115-024643/wiki-images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 611094,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/gallery.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 62697,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 185609,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/images.json.dup-strip-bak",
+   "state": "LOCAL_ONLY",
+   "bytes": 151284,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/imdb/episodes.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 25035,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/imdb/title.episode.tsv.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 55517052,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work.tar.gz",
+   "state": "LOCAL_ONLY",
+   "bytes": 6640121,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/FRAMEWORK-PLAYBOOK.md",
+   "state": "LOCAL_ONLY",
+   "bytes": 4199,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/__pycache__/build_fb052.cpython-312.pyc",
+   "state": "LOCAL_ONLY",
+   "bytes": 108422,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/__pycache__/build_fb060.cpython-312.pyc",
+   "state": "LOCAL_ONLY",
+   "bytes": 94888,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-052.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 27743,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-053.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 26662,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-060.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 40360,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-062.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 29086,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-063.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 25336,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-064.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 22999,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-065.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 21044,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-067.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 37413,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-068.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 30226,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-069.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 34816,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-070.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 37618,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-071.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 25797,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-072.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 25298,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-073.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 24117,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-074.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 33049,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-076.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 33595,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-077.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 27821,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/briefs/fb-078.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 23278,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb-010.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 74494,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb-026.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 91898,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb001.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 74759,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb002.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 83810,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb003.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 70789,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb004.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 93106,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb005.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 78206,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb006.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 74689,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb007.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 81415,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb008.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 84334,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb009.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 96376,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb011.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 79317,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb012.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 95908,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb013.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 98320,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb014.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 85495,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb015.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 76160,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb016.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 82139,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb017.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 95195,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb018.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 96000,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb019.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 100041,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb020.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 107680,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb021.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 91835,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb022.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 97879,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb023.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 86904,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb024.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 92503,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb027.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 118159,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb028.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 86454,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb029.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 119588,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb030.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 101073,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb031.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 92566,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb032.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 131696,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb033.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 96417,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb034.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 110513,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb035.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 105877,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb036.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 96243,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb037.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 105194,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb038.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 102934,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb039.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 97534,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb040.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 106429,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb044.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 99211,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb045.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 113475,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb046.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 79641,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb047.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 90593,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb048.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 98646,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb049.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 106188,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb050.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 112307,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb051.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 143359,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb052.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 104911,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb053.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 87129,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb060.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 109770,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb062.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 117900,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb063.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 110696,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb064.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 114411,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb065.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 102834,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb067.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 101447,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb068.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 116409,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb069.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 106437,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb070.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 89356,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb071.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 107747,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb072.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 122674,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb073.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 95980,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb074.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 46614,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/build_fb_025.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 85847,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/alfred-pennyworth.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4536,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/batman-bruce-wayne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4547,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/catwoman-selina-kyle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4750,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/commissioner-james-gordon.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4813,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/detective-harvey-bullock.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4501,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/harley-quinn-harleen-quinzel.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4629,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/joker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4595,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/lucius-fox.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5350,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/mayor-hamilton-hill.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5035,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/officer-renee-montoya.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4955,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/penguin-oswald-cobblepot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4921,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/poison-ivy-pamela-isley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4834,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/robin-dick-grayson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4304,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/summer-gleeson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4979,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-001/two-face-harvey-dent.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4893,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/batgirl-barbara-gordon.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6166,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/clayface-matt-hagen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5030,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/clock-king.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5805,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/killer-croc-waylon-jones.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4809,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/mad-hatter-jervis-tetch.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5156,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/man-bat-dr-kirk-langstrom.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5474,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/mr-freeze-victor-fries.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4918,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/ra-s-al-ghul.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5801,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/riddler-edward-nigma.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5139,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/roland-daggett.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5786,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/rupert-thorne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5247,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/scarecrow-jonathan-crane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5027,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/talia-al-ghul.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5595,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/ubu.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5728,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-002/ventriloquist-and-scarface.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5708,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/arnold-stromwell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4607,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/candace.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4324,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/computer.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4632,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/dr-achilles-milo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4527,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/dr-bartholomew.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4661,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/dr-leslie-thompkins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4460,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/dr-march.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4735,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/francine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4468,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/h-a-r-d-a-c.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4924,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/isis.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4126,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/maven.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4363,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/ninja.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4762,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/red-claw.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4765,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/veronica-vreeland.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4233,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-003/yoru.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4447,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/baby-doll.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 7066,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/bane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6262,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/bat-mite.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6555,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/boxy-bennett.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5921,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/eagleton.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5806,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/falcone.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5408,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/gray-ghost.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6588,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/janet-van-dorn.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5693,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/jonah-hex.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6407,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/judge-maria-vargas.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5397,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/rhino.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5696,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/rossum.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5456,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/sheldrake.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5455,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/zatanna.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6144,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-004/zatara.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6947,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/anthony-romulus.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5545,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/count-vertigo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4531,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/fox.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4771,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/hugo-strange.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4666,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/lloyd-ventrix.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5375,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/lock-up.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4575,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/martha-wayne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4874,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/maxie-zeus.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4626,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/nostromos.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5209,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/sewer-king.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5281,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/shark.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4967,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/thomas-wayne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5193,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/tony-zucco.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4681,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/tygrus.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4889,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-005/vulture-armand-lydecker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4853,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/dishwasher.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4592,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/doctor.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4741,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/dr-emile-dorian.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4932,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/dr-long.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4718,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/driller.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4987,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/driver.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4659,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/female-lab-technician.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4811,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/hackle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5306,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/jest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4500,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/matron.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4806,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/model.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4518,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/nurse.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4413,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/scarface.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4646,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/werewolf-fx.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4405,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-006/wilkes.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5058,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/boss-biggis.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4978,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/carlos.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5336,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/chick.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5192,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/dan-riley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4952,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/doctor-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5442,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/doobie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5017,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/dr-nora-crest.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5289,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/frankie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4985,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/grace.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5129,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/guard-1.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5115,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/ivan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5051,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/jordan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4733,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/min-and-max.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5293,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/real-jekko.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5154,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-007/salvo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5061,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/connie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5510,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/constance-blaine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5851,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/elliot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5708,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/father-michael-stromwell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5533,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/ferris-boyle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5582,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/frank.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5065,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/hartness.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5895,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/jay.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5400,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/mason.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5340,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/mrs-grant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5154,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/nick.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5114,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/roberta.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5066,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/sam-giddell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5828,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/sherman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5411,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-008/stern.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6057,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/boseman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6826,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/brian.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6181,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/charlie-collins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6574,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/ethan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6264,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/germs.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6060,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/helen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6022,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/kimmy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5954,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/lisa.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6171,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/lucas.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6482,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/narrator.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6802,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/office-boy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6474,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/raymond-bell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6150,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/security-guard.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6533,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/ted-dymer.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6167,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-009/teddy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6198,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/alice.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4810,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/billy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4506,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/crocker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4654,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/dr-wu.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4876,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/girl.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4473,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/josiah-wormwood.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4658,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/lily.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4633,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/madman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4681,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/maggie-pie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4924,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/marcia-cates.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4978,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/nitro.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5028,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/orderly.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4659,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/reporter.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4674,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/violet.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4695,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-010/woman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4733,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/berty.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4676,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/bus-driver.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4492,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/chi-chi.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5019,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/dick-grayson-age-9.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4902,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/dolan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4760,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/g-carl-francis.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4860,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/jessy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4932,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/jozek.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5767,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/judge.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4790,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/lennie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4640,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/matron-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4739,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/mcwhirter.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4826,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/night-manager.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4735,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/radio-d-j.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4847,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-011/randa.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5768,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/2nd-longshoreman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6022,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/andrea.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5996,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/broker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6359,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/clerk.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6399,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/dan-mockridge.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6037,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/flight-attendant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5899,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/guard.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6038,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/hamner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5783,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/henchman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5575,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/irving.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5952,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/kairi.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5725,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/kaiser.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6133,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/pierce.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6039,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/security-guard-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6255,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-012/tv-host.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6227,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/billy-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5820,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/chubb.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6284,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/eddie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6208,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/fauncewater.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6503,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/fiancee.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5835,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/jazzman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6012,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/matthew-thorne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6334,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/monk.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5271,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/murphy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5588,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/shadow-agent.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6334,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/sidney.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6322,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/stella-bates.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6253,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/twitch.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5585,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/wizard.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5402,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-013/woman-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 6243,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/captor.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5554,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/chairman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5204,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/cilo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5496,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/doctor-3.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5191,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/dr-kane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4921,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/dr-lee.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5030,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/earl-cooper.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5248,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/gil-mason.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5344,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/mad-dog.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5220,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/manager.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5260,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/marva.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5241,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/red.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5048,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/rundle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4808,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/stavros.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4941,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-014/thug.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5147,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/_done",
+   "state": "LOCAL_ONLY",
+   "bytes": 0,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/billy-3.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4525,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/chris-carlyle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5006,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/cindy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5294,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/dana-blessing.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4912,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/doctor-4.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5074,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/goliath.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4690,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-015/hayden-sloane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4717,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-075/cash-tankenson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5004,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/abra-kadabra.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4046,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/johnny.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3877,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/lady-shiva.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5010,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/lois.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4868,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/manager-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4427,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/red-hood.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3999,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/vicki-vale.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4667,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-092/watchtower-ops-tech.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5062,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/aaron-cash.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5136,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/anarky.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4018,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/batcomputer.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4736,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/black-spider.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4173,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/calendar-man.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4135,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/carmine-falcone.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4486,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/hush.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4275,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/king-tut.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4878,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/kite-man.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5271,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/owlman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4953,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/professor-pyg.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4628,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/quincy-sharp.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4852,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-093/victor-zsasz.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4179,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/andrea-beaumont.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3971,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/batman-kirk-langstrom.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4800,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/chief-o-hara.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4932,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/chuckie-sol.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4401,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/detective-arnold-flass.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4845,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/electrocutioner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4750,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/ellen-yindel.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4167,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/mayor-stevenson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5308,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/proto-bot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4801,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/sal-maroni.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4462,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/sarah-essen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4014,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/spoiler.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4514,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-094/talon.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4298,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/batwing.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4522,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/brother-eye.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4411,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/commissioner-gillian-loeb.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4248,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/dr-bartholomew-wolper.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4783,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/lola-chang.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4599,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/martin-joseph.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4852,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/matches-malone.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4388,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/michelle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4581,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/mister-toad.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3860,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/onyx.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4593,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/ratcatcher.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4502,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/sons-of-batman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4654,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/stan-merkel.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4887,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-095/tumbler-computer-voice.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4820,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/anchor-bill.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4525,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/anchor-carla.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4256,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/anchor-tom.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4208,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/anchor-trish.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4587,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/aunt-harriet.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4040,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/don.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5535,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/frank-boles.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4899,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/frank-dumfree.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4042,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/gilda-dent.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4386,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/jacob-kane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4636,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/morrie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4180,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/regina-zellerbach.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4211,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/rob.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4502,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-096/takeo-yamashiro.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5327,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/artemis-crock.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4828,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/atom-ryan-choi.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4223,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/black-lightning.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5427,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/elasti-girl.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4448,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/gideon.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4787,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/john-constantine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4640,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/king-shark.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5131,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-097/music-meister.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4753,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-104/captain-storm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4658,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-104/chas-chandler.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5063,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-104/gus-the-goon.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4538,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-104/harbinger.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5311,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-104/superman-earth-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4521,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/80s-batman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4689,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/80s-robin.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3840,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/acrophobic-man.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4348,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/airship-captain-showdown.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3949,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/alaskan-timberwolves.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4608,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/alex.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3998,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/andre.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4578,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/angelo-s-patrons.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5011,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/animatronic-clown.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4305,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/anne-luitina.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4549,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/anthony.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4493,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/antoine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4564,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-105/arkady-duvall.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4663,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/arkham-guard-fear-of-victory.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4005,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/arkham-nurse-fear-of-victory.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4339,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/armored-car-driver.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4315,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/arnold-stromwell-s-thugs-robin-s-reckoning.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3956,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/art-museum-owner-birds-of-a-feather.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4529,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/arthur-reeves.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3821,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/baby-doll-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4181,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/bambi.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4014,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/barbara-gordon-s-friends-batgirl-returns.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4450,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/bartender-the-man-who-killed-batman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5090,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/batman-duplicant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4534,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/bernie-benson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5460,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/biker-thugs-mask-of-the-phantasm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4414,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-106/billy-the-seal-boy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4318,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/binky.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4266,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/blackbeard.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4431,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bonnie-collins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4474,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/boss-biggis-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3904,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/boxy-bennett-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4212,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/brian-daly.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4112,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/brian-rogers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4741,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bruce-timm-photographer.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4478,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bruce-wayne-s-lawyer-feat-of-clay.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4812,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bruno.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4489,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bud-and-lou.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5240,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/buddy-s-agent.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4650,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/buffy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4162,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bugs-bunny.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4559,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-107/bullock-duplicant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4560,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/burton-earny.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5154,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/bus-passengers-birds-of-a-feather.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5014,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/buyer-moon-of-the-wolf.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4222,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/buyer-s-wife-moon-of-the-wolf.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4240,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/buzz-bronski.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4043,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/cab-driver-the-clock-king.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4098,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/cameron-kaiser.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4439,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/carl-beaumont.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4128,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/carlton-duquesne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4363,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/charles-chuckie-sol.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3959,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/chaz.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4597,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/chef-pretty-poison.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4107,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-108/children-the-underdwellers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4131,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/chris-adams.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4397,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/christine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4202,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/chuckie-sol-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4106,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/clio.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3828,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/connie-stromwell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4374,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/connor-and-geena-s-son.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3863,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/councilman-frye.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4894,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/criminals-intro.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4086,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/crooks-a-bullet-for-bullock.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4338,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/crooks-robin-s-reckoning.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3668,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/crooks-subzero.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4067,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/daggett-clerk.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4475,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/daggett-s-clear-out-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4685,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/daniel-mockridge.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4367,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-109/dean-arbagast.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4218,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/debra.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4323,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/dennis.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4020,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/department-store-manager-harley-s-holiday.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4418,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/dockworkers-terror-in-the-sky.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4206,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/doctors-cold-comfort.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4823,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/dolly-and-polly.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3984,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/donner-blitzen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3963,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/dr-wakati.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4662,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/dynamo-dave.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3892,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/eddie-g-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4152,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/enrique-el-gancho-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4309,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-110/fake-harley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4260,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/female-coroner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4572,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/female-jogger-subzero.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4413,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/female-scientist-mudslide.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4828,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/female-socialites-mask-of-the-phantasm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3973,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/fianc-e-mudslide.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4551,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/film-crew-feat-of-clay.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4475,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/fishermen-the-laughing-fish.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4229,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/forklifter-cat-scratch-fever.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4576,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/franklin.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5123,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/frederick-fournier.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5231,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/frog.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4094,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/garth.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4235,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-111/gcpd-doctor.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4766,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/getaway-car-thugs-perchance-to-dream.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4522,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/getaway-pilot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5189,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gilbert.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4513,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/global-motors-ceo-s-aides.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3319,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/global-motors-ceo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4991,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gordon-duplicant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4434,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gorilla-boss.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4486,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gotham-angels-biker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4105,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gotham-city-police-officers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4336,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gothcorp-security-guards.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4146,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/grant-walker-s-followers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4158,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/grant-walker-s-robots-deep-freeze.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4161,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/gregory-belson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4075,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-112/harry-s-wife.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4143,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/hayden-sloan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4534,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/hazel.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4359,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/helicopter-crew-blind-as-a-bat.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4501,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/hill-duplicant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4173,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/homeless-man-appointment-in-crime-alley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4565,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/hoskins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3649,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/ice-maidens.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4097,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/irving-faucewater.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4372,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/jack-haley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4242,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/jake-and-dougan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3681,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/jay-lark-and-raven.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4207,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/jazzman-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4241,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-113/jekko-the-clown.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4310,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jennifer-westing.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4539,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jenny.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4280,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jest-s-partner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4238,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jewel-thieves-fear-of-victory.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4804,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jewel-thieves-subzero.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4396,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joey-martin.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4182,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joey-stromwell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4840,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/jogger-what-is-reality.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4795,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/john-hamner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4771,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/john.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4831,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joker-fish.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4768,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joker-s-henchmen-almost-got-im.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3893,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joker-s-henchmen-the-man-who-killed-batman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4922,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joker-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4124,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-114/joker-s-two-thugs-the-laughing-fish.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4842,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/jonesy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4218,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/jordan-hill.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5071,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/julie-madison.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4286,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/june-winthrop.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4094,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kaitlin.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4291,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/karos.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4642,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kathy-duquesne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4365,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kenny-collins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4506,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kevin-mystery-of-the-batwoman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4109,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kevin.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4534,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/killer-croc-s-henchmen-bane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4254,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/killer-croc-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4870,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/kimberly-ventrix.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4602,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-115/klarion.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3905,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/knuckles-vinnie-and-kowalski.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4710,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/koonak.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3981,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/landlord-beware-the-gray-ghost.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4429,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/leon-s-henchman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3869,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/leon-the-bookie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4424,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/lisa-clark.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4145,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/little-girl-appointment-in-crime-alley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4301,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/little-girl-mudslide.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3924,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/m1.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4388,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/mad-dog-ted.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4612,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/mad-hatter-s-first-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4200,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/mad-hatter-s-henchmen-the-worry-men.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4296,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-116/maggie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4802,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/maggie-page.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4504,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/male-lab-technician.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4667,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/manny-s-son.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4350,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/marie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4021,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/mariko.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4110,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/marion.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4412,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/marlot-benson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3917,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/marva-cooper.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4682,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/mastermind.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5283,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/matt-thorne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4344,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/maxie-zeus-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4786,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/maxie-zeus-second-henchman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4139,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/mick.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4041,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-117/mike-mcsweeney.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4452,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/miss-perkins.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4487,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/miss-solstice.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3862,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/miss-wellbach.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4549,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mister-freeze-s-first-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4383,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mister-freeze-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4350,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mister-nice.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4742,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mitch-nole.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4597,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mo-btas-wiki.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4627,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mo-lar-and-cur.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4845,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mob-boss-the-cat-and-the-claw.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4473,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mob-gang-the-cat-and-the-claw.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4051,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/montague-kane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4858,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/montoya-s-husband.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4834,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mr-big.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4694,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-118/mr-johnson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4506,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/mr-tarnower.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4778,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/mrs-carlyle.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4797,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/mrs-gleeson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4866,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/mrs-thomas.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5240,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/muggers-old-wound.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4523,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/mutants.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4007,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/myron.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4464,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/nigel.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4306,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/nocturna.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5111,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/nora-fries.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5060,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/norman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4815,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/notchka-and-shaka.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4531,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-119/numbers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4585,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/palmer.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4416,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/paunch.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4488,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/peaches.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4532,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/penguin-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4156,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/percival.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4202,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/perfesser.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4404,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/perry.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3989,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/pete-the-knife-thrower.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4245,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/piedmont-police-chief.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5109,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/plant-creatures.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4833,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/police-blimp-co-pilot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4744,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/police-blimp-pilot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4065,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-120/police-blimp-radioman-on-leather-wings.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4569,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/professor-milo-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4259,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/r-newman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5296,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/ra-s-al-ghul-s-henchmen-showdown.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3614,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/raven.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4051,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/real-estate-agent-moon-of-the-wolf.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4648,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/red-claw-s-first-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4533,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/red-claw-s-london-gang-the-lion-and-the-unicorn.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4255,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/reporters-mask-of-the-phantasm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4437,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/rich-woman-christmas-with-the-joker.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4480,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/rick-gale.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4563,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/riddler-s-first-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4546,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-121/riddler-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4014,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/robbers-a-bullet-for-bullock.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4767,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/robbers-his-silicon-soul.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5395,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/robbers-mask-of-the-phantasm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4381,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rocky-ballantine.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4247,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/roland-daggett-s-henchmen-batgirl-returns.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4215,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/roland-daggett-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5365,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/roland-daggett-s-third-henchman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4848,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rosie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4510,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rossum-duplicant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4649,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rudy-lovell.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4775,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rupert-thorne-s-first-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4242,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rupert-thorne-s-henchmen-shadow-of-the-bat.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4152,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rupert-thorne-s-henchmen-vendetta.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4219,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/rusty.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4528,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-122/salvatore-valestra.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4189,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/salvo-smith.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4160,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/sam-pryor.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4702,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/scarecrow-s-henchmen-dreams-in-darkness.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4228,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/scarecrow-s-henchmen-never-fear.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4726,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/scarecrow-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4412,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/scrap.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4289,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/senator-eric-chandler.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5000,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/senator-finch.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4261,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/seymour-grey.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4556,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/shadow-agents.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4469,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/shaugnessy-s-manager.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4619,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/shaugnessy-s-patrons.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4734,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/sheldon-fallbrook.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5007,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/sherman-grant.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3964,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-123/shifty-drake.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4246,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/simone.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4679,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/sitka.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4634,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/skaz.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4042,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/snap.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4789,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/sonia-alcana.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4033,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/southside-eddie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4590,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/spider-conway.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3787,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/sports-store-owner-perchance-to-dream.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4361,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/stacked-deck-patrons.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4092,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/stanton-vreeland.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5251,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/stash.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4759,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/stefan-parry.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4799,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-124/stevedore.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4431,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/stockholders-what-is-reality.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4386,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/stonegate-escapee.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3995,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/stranger-robin-s-reckoning.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3957,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/street-vendor-mask-of-the-phantasm.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4788,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/submarine-crew-subzero.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4987,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/superman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5049,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/susan.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4388,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/swat-leader-appointment-in-crime-alley.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4053,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/team-doctor-fear-of-victory.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4575,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/teekl.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4729,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/teenage-boys-the-underdwellers.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4613,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-125/telegram-boy-fear-of-victory.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4711,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/temple-fugate-s-attorney.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5642,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/the-architect.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4139,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/the-interrogator.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4758,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/the-mad-bomber.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4735,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/the-mad-maestro.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4041,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/the-terrible-trio.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4679,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thomas-jackson.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4421,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-be-a-clown.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4161,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-birds-of-a-feather.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4241,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-p-o-v.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4873,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-pilot.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4843,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-robin-s-reckoning.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4729,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/thugs-the-mechanic.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4074,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/timmy-frye.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4203,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-126/tony-zucco-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4853,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/torchy.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4495,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/tough-patron-the-man-who-killed-batman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4493,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/trent-wallace.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4692,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/tv-crew-riddler-s-reform.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4835,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-face-s-henchmen-2.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4530,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-face-s-henchmen-second-chance.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4535,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-face-s-henchmen-shadow-of-the-bat.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4526,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-face-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4102,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-thugs-mad-as-a-hatter.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4589,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-thugs-perchance-to-dream.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4290,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/two-ton-gang.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4161,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/unknown-man-the-strange-secret-of-bruce-wayne.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3890,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/valet-heart-of-ice.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4314,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/vertigo.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4598,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-127/video-store-owner.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4440,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/vinnie-the-shark-s-henchmen.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4480,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/vinnie-the-shark.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3963,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/wacklaw-josek.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4355,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/warehouse-guards-bane.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4262,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/willie.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4254,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/chunks/fb-128/zoo-security-guard.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4063,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narr2-work/gen-failures.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 682,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narratives-export.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 10626821,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/narratives.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3196735,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/portrait-upgrade.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 16463,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/relationships.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 287145,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/show-bibles.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 8815,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/skip-images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 4409,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/tropes-detail-progress.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 5322,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/tropes-dict.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 11987235,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/tropes-junk.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 3746,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/tropes-raw.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 956234,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/tropes.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 702627,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/voice-cast.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 203118,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-crawl2-progress.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 2,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-data.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 1663140,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-images-progress.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 24831,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-images.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 611094,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-images.json.charimages-run2",
+   "state": "LOCAL_ONLY",
+   "bytes": 25507,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-images.json.purged-wiki-art",
+   "state": "LOCAL_ONLY",
+   "bytes": 642338,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-images.log.bak2",
+   "state": "LOCAL_ONLY",
+   "bytes": 520,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scraper/data/wiki-pages/batman2004.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 240219,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/beyond.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 160955,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/btas.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 208772,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/jl.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 110087,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/jlu.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 135150,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/spiderman.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 181340,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/stas.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 196022,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wiki-pages/tnba.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 283717,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/data/wikiurl-work/progress.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 118799,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "scraper/fandom-images.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/fetch.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/fix-dupes.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/fix-merged.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/gallery-download.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/images.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/last-mile-portraits.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/merge.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/parse.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/resolve-six.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/run-pipeline.sh",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/showbibles.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/showbibles2.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/test-reader.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/tropes.ts",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scraper/tropes2.py",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "scripts/.tree-diff.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 184457,
+   "local_commit": "2026-12-29T06:08:13Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scripts/github-tree-diff.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 6016,
+   "local_commit": "2026-12-29T06:08:13Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scripts/personality-fill.progress.json",
+   "state": "DRIFT",
+   "bytes": 8519,
+   "local_commit": "2026-12-29T06:08:54Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "scripts/sync-requeue-extras.py",
+   "state": "LOCAL_ONLY",
+   "bytes": 5812,
+   "local_commit": "2026-12-29T06:31:48Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "tailwind.config.ts",
+   "state": "LOCAL_ONLY",
+   "bytes": 1696,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "tests/database-runtime-build.sh",
+   "state": "LOCAL_ONLY",
+   "bytes": 2191,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "tests/python-runtime-build.sh",
+   "state": "LOCAL_ONLY",
+   "bytes": 1843,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "tests/python-runtime-container.sh",
+   "state": "LOCAL_ONLY",
+   "bytes": 837,
+   "local_commit": "2026-12-27T06:52:07Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "tools/ingest-workflow.yml",
+   "state": "REMOTE_ONLY",
+   "bytes": null
+  },
+  {
+   "path": "tsconfig.json",
+   "state": "DRIFT",
+   "bytes": 730,
+   "local_commit": "2026-12-29T03:44:34Z",
+   "direction": "local-newer"
+  },
+  {
+   "path": "upload/Animated Series Development Template.md",
+   "state": "LOCAL_ONLY",
+   "bytes": 2676,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/Trope_Atlas.html",
+   "state": "LOCAL_ONLY",
+   "bytes": 32030802,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/atlas_payload.json",
+   "state": "LOCAL_ONLY",
+   "bytes": 31980260,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/batman_animated_series_scrape (1).json",
+   "state": "LOCAL_ONLY",
+   "bytes": 2799750,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/btas-episode-pages.zip",
+   "state": "LOCAL_ONLY",
+   "bytes": 14723613,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/btas-episodes (2).json",
+   "state": "LOCAL_ONLY",
+   "bytes": 2587488,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/btas-hq-image-links.csv",
+   "state": "LOCAL_ONLY",
+   "bytes": 1917334,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/btas-hq-image-links.html",
+   "state": "LOCAL_ONLY",
+   "bytes": 2051537,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1794656602887.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 324992,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1794708836359.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 234456,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1794708863497.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 428247,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795059343118.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 1008776,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795063338784.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 562985,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795096898556.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 478997,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795306595374.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 4096239,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307742126.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 946469,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307773359.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 363042,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307868868.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 114453,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307899479.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 499894,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307919516.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 801610,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307938470.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 787815,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307961422.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 787815,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795307990870.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 1023870,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308019028.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 970871,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308044842.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 3640607,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308057431.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 3958199,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308073541.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 3014818,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308563821.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 1042251,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795308651985.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 4014923,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  },
+  {
+   "path": "upload/pasted_image_1795565558936.png",
+   "state": "LOCAL_ONLY",
+   "bytes": 2568607,
+   "local_commit": "2026-12-19T16:07:14Z",
+   "direction": "remote-newer-or-ambiguous"
+  }
+ ]
+}
