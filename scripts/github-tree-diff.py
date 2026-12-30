@@ -31,8 +31,11 @@ REPO = "sergey9519546/The-Animated-Casting-Vault"
 BRANCH = "main"
 REPORT = os.path.join(ROOT, "scripts", ".tree-diff.json")
 ALLOWLIST = os.path.join(ROOT, "scripts", ".remote-archive-allowlist.json")
-# last vault-sync ingest commit on GitHub (0fe667e, approved-decisions payload)
-REMOTE_CUTOFF = "2026-12-27T21:03:12Z"
+# last vault-sync ingest commit on GitHub (5644260, archive-allowlist payload).
+# Keep in step with the newest vault-sync[bot] commit on main: DRIFT direction
+# is judged against it, and a stale cutoff mislabels a local file as
+# "local-newer" when the remote copy was actually ingested later.
+REMOTE_CUTOFF = "2026-12-29T07:32:03Z"
 
 
 def archive_allowlist():
