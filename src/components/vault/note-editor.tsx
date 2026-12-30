@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Lightbulb, Loader2, PenLine, Pin, PinOff, Trash2, Tv, User, Wand2, X } from 'lucide-react';
 import { toast } from 'sonner';
 import { MarkdownView } from '@/components/vault/markdown-view';
