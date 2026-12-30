@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Clapperboard, Lightbulb, PenLine, Search, SearchX, Star, Tv, User } from 'lucide-react';
 import { parseTags, type NoteDTO, type Suggestions } from '@/lib/vault/core';
 import { cn } from '@/lib/utils';
