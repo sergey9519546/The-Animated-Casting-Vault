@@ -27,7 +27,7 @@ post() { # post <label> <expected> <url> <json>
   IFS=',' read -ra exps <<< "${expected//:/,}"
   for e in "${exps[@]}"; do [[ "$code" == "$e" ]] && ok=1; done
   if [[ $ok == 1 ]]; then PASS=$((PASS+1)); printf "PASS %-52s %s\n" "$label" "$code"
-  else FAIL=$((FAIL+1)); printf "FAIL %-52s %s (want %s) :: %s\n" "$label" "$code" "$expected" "$body" fi
+  else FAIL=$((FAIL+1)); printf "FAIL %-52s %s (want %s) :: %s\n" "$label" "$code" "$expected" "$body"; fi
   # show contract bodies for the character-chat series regardless
   if [[ "$url" == *character-chat* ]]; then printf "     ↳ body: %s\n" "$body"; fi
 }
@@ -53,9 +53,9 @@ check "shared-stories a/b"         200 "/api/shared-stories?a=batman-bruce-wayne
 check "picks"                      200 /api/picks
 check "brain id=character:batman"  200 "/api/brain?id=character:batman-bruce-wayne"
 check "projects list"              200 /api/projects
-check "stories list"               200 /api/stories
+check "stories list"               200 "/api/stories"
 check "vault notes list"           200 /api/vault/notes
-check "vault graph"                200 "/api/vault/graph"
+post "vault graph POST"            200 /api/vault/graph '{"title":"Batman"}'
 check "vault resolve title"        200 "/api/vault/resolve?title=Batman"
 check "vault suggest q=bat"        200 "/api/vault/suggest?q=bat"
 check "api root"                   200,404,405 /api

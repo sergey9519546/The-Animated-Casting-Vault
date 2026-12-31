@@ -128,7 +128,7 @@ interface Cand { original_url: string; original_width?: string; original_height?
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 
 async function fetchImage(url: string): Promise<Buffer> {
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux xname; Linux x86_64) AppleWebKit/537.36' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36' } });
   if (!res.ok) throw new Error(`fetch ${res.status}`);
   return Buffer.from(await res.arrayBuffer());
 }
