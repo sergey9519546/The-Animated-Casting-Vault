@@ -19,6 +19,13 @@ const nextConfig: NextConfig = {
   // sandbox preview reaches the dev server via the gateway origin — silence
   // the cross-origin request warnings it logged on every load
   allowedDevOrigins: ["127.0.0.1", "localhost", "*.space-z.ai"],
+  // 2026-12-31: Prisma must stay external to the Turbopack bundle — the
+  // generated .prisma/client's runtime require of @prisma/client/runtime/
+  // library.js fails inside Turbopack's virtualized module context
+  // (Cannot find module '@prisma/client/runtime/library.js') on the cloud.
+  // External packages are loaded via native Node.js require from the real
+  // node_modules path, where the file exists.
+  serverExternalPackages: ["@prisma/client", ".prisma/client"],
 };
 
 export default nextConfig;
