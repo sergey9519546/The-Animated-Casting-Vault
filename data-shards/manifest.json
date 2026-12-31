@@ -379,8 +379,8 @@
   },
   {
    "target": "bun.lock",
-   "sha256": "051342e0e888f12f4e9789df538b9d5167b2c6b138b6843e924abe90ea35b0e9",
-   "size": 346265,
+   "sha256": "ca87947d49a7ea784ac99d93ff2c0aa091bb8acc3c8024738ee78d0fa77ec54f",
+   "size": 332997,
    "parts": [
     "data-shards/bun.lock.000.b64"
    ],
@@ -388,8 +388,8 @@
   },
   {
    "target": "db/custom.db",
-   "sha256": "cba343976d730f8d77af09fd83e0313a5bef13b053f5a886a5cf39a64c9ed7a0",
-   "size": 64557056,
+   "sha256": "713284cc76798ffa6b51f512af34e95027906dcdf0115bea54fb22d3b71d0904",
+   "size": 42352640,
    "parts": [
     "data-shards/custom.db.000.b64",
     "data-shards/custom.db.001.b64",
@@ -474,46 +474,14 @@
     "data-shards/custom.db.080.b64",
     "data-shards/custom.db.081.b64",
     "data-shards/custom.db.082.b64",
-    "data-shards/custom.db.083.b64",
-    "data-shards/custom.db.084.b64",
-    "data-shards/custom.db.085.b64",
-    "data-shards/custom.db.086.b64",
-    "data-shards/custom.db.087.b64",
-    "data-shards/custom.db.088.b64",
-    "data-shards/custom.db.089.b64",
-    "data-shards/custom.db.090.b64",
-    "data-shards/custom.db.091.b64",
-    "data-shards/custom.db.092.b64",
-    "data-shards/custom.db.093.b64",
-    "data-shards/custom.db.094.b64",
-    "data-shards/custom.db.095.b64",
-    "data-shards/custom.db.096.b64",
-    "data-shards/custom.db.097.b64",
-    "data-shards/custom.db.098.b64",
-    "data-shards/custom.db.099.b64",
-    "data-shards/custom.db.100.b64",
-    "data-shards/custom.db.101.b64",
-    "data-shards/custom.db.102.b64",
-    "data-shards/custom.db.103.b64",
-    "data-shards/custom.db.104.b64",
-    "data-shards/custom.db.105.b64",
-    "data-shards/custom.db.106.b64",
-    "data-shards/custom.db.107.b64",
-    "data-shards/custom.db.108.b64",
-    "data-shards/custom.db.109.b64",
-    "data-shards/custom.db.110.b64",
-    "data-shards/custom.db.111.b64",
-    "data-shards/custom.db.112.b64",
-    "data-shards/custom.db.113.b64",
-    "data-shards/custom.db.114.b64",
-    "data-shards/custom.db.115.b64"
+    "data-shards/custom.db.083.b64"
    ],
    "kind": "file"
   },
   {
    "target": "scraper/data/narr2-work.tar.gz",
-   "sha256": "5363fb48c0e78ade03951bb6c993e9fdab7ead0504fc73777aed7fff3e06606c",
-   "size": 3312305,
+   "sha256": "b1e220f25dd7eb8d4525ec396dd069e86dc9f9c8efcf00dab0edae287e078f97",
+   "size": 5737514,
    "parts": [
     "data-shards/narr2-work.tar.gz.000.b64",
     "data-shards/narr2-work.tar.gz.001.b64",
@@ -533,7 +501,20 @@
     "data-shards/narr2-work.tar.gz.015.b64",
     "data-shards/narr2-work.tar.gz.016.b64",
     "data-shards/narr2-work.tar.gz.017.b64",
-    "data-shards/narr2-work.tar.gz.018.b64"
+    "data-shards/narr2-work.tar.gz.018.b64",
+    "data-shards/narr2-work.tar.gz.019.b64",
+    "data-shards/narr2-work.tar.gz.020.b64",
+    "data-shards/narr2-work.tar.gz.021.b64",
+    "data-shards/narr2-work.tar.gz.022.b64",
+    "data-shards/narr2-work.tar.gz.023.b64",
+    "data-shards/narr2-work.tar.gz.024.b64",
+    "data-shards/narr2-work.tar.gz.025.b64",
+    "data-shards/narr2-work.tar.gz.026.b64",
+    "data-shards/narr2-work.tar.gz.027.b64",
+    "data-shards/narr2-work.tar.gz.028.b64",
+    "data-shards/narr2-work.tar.gz.029.b64",
+    "data-shards/narr2-work.tar.gz.030.b64",
+    "data-shards/narr2-work.tar.gz.031.b64"
    ],
    "kind": "archive"
   }
