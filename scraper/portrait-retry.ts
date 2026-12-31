@@ -19,6 +19,10 @@
  *
  * Resume-safe, atomic checkpoint after every character, 429 cool-down,
  * dry-window (401 missing X-Token x3) → exit 1 so the daemon restarts later.
+ * 2026-12-31: sustained 429 storms now trip a 6-strike circuit breaker with
+ * progressive back-off (90s→360s) — same exit-1 dry-window contract — so a
+ * dry quota window costs ~6 probes per pass instead of grinding the whole
+ * 19-target queue (was up to 114 doomed requests per pass per chain).
  *
  * Run: bun run scraper/portrait-retry.ts
  */
@@ -124,7 +128,7 @@ interface Cand { original_url: string; original_width?: string; original_height?
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 
 async function fetchImage(url: string): Promise<Buffer> {
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux xname; Linux x86_64) AppleWebKit/537.36' } });
   if (!res.ok) throw new Error(`fetch ${res.status}`);
   return Buffer.from(await res.arrayBuffer());
 }
@@ -164,6 +168,7 @@ async function main() {
   const sharp = (await import('sharp')).default;
   let installed = 0, failedN = 0, skipped = 0;
   let dryStrikes = 0;
+  let consec429 = 0; // consecutive quota-429s across the whole pass
 
   const save = () => {
     // 2026-12-31: scraper/audit/ is untracked and vanishes on every container
@@ -203,6 +208,7 @@ async function main() {
           const r = await zai.images.search.create({ query: q, count: 8, gl: 'us' });
           results = ((r?.results || []) as Cand[]).filter(bigEnough);
           realAttempt = true; // a successful search call = a real attempt (even at 0 results)
+          consec429 = 0; // quota answered — the window is open again
           break;
         } catch (e: any) {
           const msg = String(e?.message || e);
@@ -213,8 +219,18 @@ async function main() {
             await sleep(60_000);
             continue;
           }
+          if (msg.includes('429')) {
+            consec429++;
+            console.log(`  quota strike ${consec429}/6 (${t.slug}) — backing off ${90 * Math.min(consec429, 4)}s`);
+            if (consec429 >= 6) {
+              console.log('quota dry (429 x6) — exiting 1 so the daemon restarts later');
+              process.exit(1);
+            }
+            await sleep(90_000 * Math.min(consec429, 4));
+            continue;
+          }
           console.log(`  search error ${t.slug} (${q.slice(0, 40)}): ${msg.slice(0, 100)}`);
-          await sleep(msg.includes('429') ? 90_000 : 15_000);
+          await sleep(15_000);
         }
       }
       if (dryStrikes >= 3) break;

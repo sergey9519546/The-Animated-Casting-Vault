@@ -23,6 +23,24 @@ racing on checkpoint writes. Fix:
 - SIGTERM/SIGINT handler removes the lock ONLY if it still contains our own
   pid — a killed orphan can no longer delete the real supervisor's lock.
 
+HARDENED 2026-12-31 (v3, orphan reaping): boots 10:15/10:21/10:29/10:37 — the
+platform SIGKILLed three successive imgupgrade supervisors WITHOUT delivering
+SIGTERM (no signal lines in the daemon log, lock files left stale, flock free).
+Each death left its worker chain (sh + bun) alive and reparented to init, and
+each revival then spawned a FRESH chain next to the orphans: four concurrent
+imgupgrade chains quadrupled image-search traffic into a self-inflicted 429
+storm (all four grinding the same 19-target retry queue with the checkpoint
+directory empty after the recycle). Fix:
+- ORPHAN REAPING: once this supervisor has won the flock, no other supervisor
+  of this daemon is alive BY DEFINITION — so every process matching the
+  daemon's worker signature is an orphan of a dead generation. The supervisor
+  scans /proc cmdlines, TERMs the orphan process groups, KILLs survivors
+  after 3s, and only then spawns its own worker.
+- Consequence worth knowing: a MANUALLY run worker script (e.g. `bun run
+  scraper/portrait-retry.ts` in a shell) matches the signature and will be
+  reaped when its daemon's supervisor next (re)starts. Stop the daemon first
+  if you need a manual run to survive a revival.
+
 Usage:
     python3 scraper/run-daemon.py <name> <command> [args...]
     python3 scraper/run-daemon.py devserver   bun run dev
@@ -102,6 +120,84 @@ def stamp() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
+# ---- 2026-12-31 v3: orphan reaping ----------------------------------------
+# Distinctive cmdline substrings that identify each daemon's worker tree.
+# The map covers daemons whose command line doesn't name a script
+# (devserver is just `bun run dev`); everything else derives signatures
+# from its own command tokens below.
+WORKER_SIGNATURES = {
+    "imgupgrade": ["scraper/main-image-upgrade.ts", "scraper/portrait-retry.ts"],
+    "devserver": ["next dev", "next-server"],
+    "chardatafill": ["personality-fill.mjs"],
+    "auditchain": ["scraper/grid-judge.ts"],
+}
+
+
+def worker_signatures(name: str, cmd) -> list:
+    sigs = list(WORKER_SIGNATURES.get(name, []))
+    for tok in " ".join(cmd).split():
+        if "/" in tok and tok.split("?")[0].endswith((".ts", ".tsx", ".mjs", ".py", ".js", ".sh")):
+            if tok not in sigs:
+                sigs.append(tok)
+    return sigs
+
+
+def find_orphans(sigs) -> list:
+    """[(pid, pgid, cmdline)] of live processes matching a worker signature.
+    Cheap /proc scan (no ps dependency). Never returns ourselves or members
+    of our own process group — the supervisor can never reap itself."""
+    me = os.getpid()
+    try:
+        my_pgid = os.getpgid(0)
+    except OSError:
+        my_pgid = os.getpgrp()
+    hits = []
+    for entry in os.listdir("/proc"):
+        if not entry.isdigit():
+            continue
+        pid = int(entry)
+        if pid == me or pid == 1:
+            continue
+        try:
+            with open(f"/proc/{pid}/cmdline", "rb") as f:
+                cmd = f.read().replace(b"\x00", b" ").decode("utf-8", "replace")
+        except OSError:
+            continue  # raced exit, or not ours to read
+        if not cmd:
+            continue  # kernel thread / zombie
+        if any(s in cmd for s in sigs):
+            try:
+                pgid = os.getpgid(pid)
+            except OSError:
+                continue
+            if pgid == my_pgid:
+                continue
+            hits.append((pid, pgid, cmd[:90]))
+    return hits
+
+
+def reap_orphans(sigs, w) -> None:
+    """Kill worker trees left behind by a SIGKILLed predecessor. Only ever
+    called AFTER this supervisor won the flock — so by the single-winner
+    contract, every matching process belongs to a dead generation."""
+    orphans = find_orphans(sigs)
+    if not orphans:
+        return
+    for pid, pgid, cmd in orphans:
+        w(f"v3 reap: orphaned worker pid={pid} pgid={pgid} TERM — {cmd}")
+        try:
+            os.killpg(pgid, signal.SIGTERM)
+        except OSError:
+            pass
+    time.sleep(3)
+    for pid, pgid, cmd in find_orphans(sigs):
+        w(f"v3 reap: orphaned worker pid={pid} pgid={pgid} survived TERM — KILL")
+        try:
+            os.killpg(pgid, signal.SIGKILL)
+        except OSError:
+            pass
+
+
 def supervise(name: str, cmd, log_path: str, lock_path: str, lock_fd: int) -> None:
     logf = open(log_path, "a", buffering=1)
     running = {"proc": None}
@@ -140,6 +236,12 @@ def supervise(name: str, cmd, log_path: str, lock_path: str, lock_fd: int) -> No
         f.write(str(os.getpid()))
 
     w(f"supervisor started (pid {os.getpid()}), command: {' '.join(cmd)}")
+
+    # v3 (2026-12-31): a SIGKILLed predecessor may have left its worker tree
+    # alive; with the flock now ours, every signature match is an orphan.
+    # Reap BEFORE spawning our own worker so exactly one chain ever runs.
+    reap_orphans(worker_signatures(name, cmd), w)
+
     while True:
         code = 1
         try:
