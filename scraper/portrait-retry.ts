@@ -22,7 +22,7 @@
  *
  * Run: bun run scraper/portrait-retry.ts
  */
-import { readFileSync, writeFileSync, renameSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, renameSync, existsSync, mkdirSync } from 'fs';
 import path from 'path';
 import ZAI from 'z-ai-web-dev-sdk';
 
@@ -166,6 +166,10 @@ async function main() {
   let dryStrikes = 0;
 
   const save = () => {
+    // 2026-12-31: scraper/audit/ is untracked and vanishes on every container
+    // recycle — the first save() then ENOENTs and the daemon crash-loops
+    // every 15s forever. Recreate the directory before the atomic write.
+    mkdirSync(path.dirname(CHECKPOINT), { recursive: true });
     writeFileSync(CHECKPOINT + '.tmp', JSON.stringify(cp, null, 1));
     renameSync(CHECKPOINT + '.tmp', CHECKPOINT);
   };

@@ -86,4 +86,12 @@ prisma/custom.db
 /.steward-acceptance.json
 /.wikiurl-sync-done
 /.g-*
-bun-cache/
+.zcode-site/
+
+# container-recycle debris (root-owned, unreadable, never pushable)
+/vault/
+/node_modules2/
+/nm/
+/probe-c/
+/bun-cache/
+/ithImages,+3p

@@ -362,6 +362,7 @@ interface NameIndex {
 const nameIndexCache = new WeakMap<object, NameIndex>();
 
 function buildNameIndex(rows: CharacterRow[]): NameIndex {
+  const bySlugPrev = new Map(rows.map(r => [r.slug, r] as [string, CharacterRow]));
   const phrases: NameIndex['phrases'] = [];
   const words = new Map<string, string>();
   const clean = (s: string) => s
@@ -377,8 +378,25 @@ function buildNameIndex(rows: CharacterRow[]): NameIndex {
       if (t.includes(' ') || t.length >= 8) {
         if (t.length >= 6) phrases.push({ phrase: t, slug: c.slug });
       } else if (t.length >= 5 && !GENERIC_NAME_WORDS.has(t) && !STOPWORDS.has(t)) {
-        // first character (tier-ordered cache) wins the word
-        if (!words.has(t)) words.set(t, c.slug);
+        // 2026-12-31: a shared name word ("batman" is claimed by the main
+        // Batman AND one-shot variants like "Batman (Kirk Langstrom)") must
+        // resolve to the most prominent bearer — main > recurring > guest,
+        // then fanScore. The old first-row-wins rule trusted the cache's
+        // row order, letting a guest-tier variant steal the name guarantee
+        // while the real character landed in a lesser slot.
+        const prev = words.get(t);
+        if (!prev) {
+          words.set(t, c.slug);
+        } else {
+          const tierRank = (tier: string) => tier === 'main' ? 0 : tier === 'recurring' ? 1 : 2;
+          const prevRow = bySlugPrev.get(prev);
+          if (prevRow && (
+            tierRank(c.tier) < tierRank(prevRow.tier) ||
+            (tierRank(c.tier) === tierRank(prevRow.tier) && c.fanScore > prevRow.fanScore)
+          )) {
+            words.set(t, c.slug);
+          }
+        }
       }
     }
   }

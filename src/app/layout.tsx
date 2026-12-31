@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Animated Casting Vault",
+  title: "The Animated Casting Vault — Character Library for Story Writers",
   description:
-    "The animated casting vault: 1,893 researched characters, the trope codex, every story dossier and the voice department — all wired into one knowledge graph (the Brain) you can open from anywhere.",
-  keywords: ["casting", "animated series", "characters", "tropes", "story bible", "knowledge graph", "voice actors"],
+    "Cast your next story from the animated multiverse: 1,500+ DC and Marvel animated characters with portraits, wiki-researched backstories, voice actors, and pro casting notes. Data from BehindTheVoiceActors.",
+  keywords: ["character library", "story writing", "casting", "DC Animated Universe", "Batman TAS", "Justice League", "Spider-Man 1994", "voice actors", "writing resources"],
   authors: [{ name: "The Animated Casting Vault" }],
   icons: {
     // local vault mark — an external CDN favicon is a hard dependency the
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "The Animated Casting Vault",
-    description: "Characters, tropes, stories and voices — one wired vault of animated-series knowledge.",
+    description: "A character casting library for story writers — browse the animated multiverse, read backstories, and build your cast.",
     siteName: "The Animated Casting Vault",
     type: "website",
   },

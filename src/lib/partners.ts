@@ -73,7 +73,10 @@ export async function scenePartnersFor(slug: string, limit = 8): Promise<ScenePa
       hasImage: c?.hasImage ?? false,
       franchise: c?.franchise,
       alignment: c?.alignment,
-      shared: r.count,
+      // 2026-12-31: field renamed shared→count to match the ScenePartnerLite
+      // contract (use-character-profile) — the page rendered "undefined
+      // stories" aria-labels and a missing count with the old name.
+      count: r.count,
       sampleTitle: r.firstTitle,
       sampleShow: r.firstShow,
     };

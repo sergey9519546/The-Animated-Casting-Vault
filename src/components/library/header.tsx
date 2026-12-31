@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  Search, Menu, X, Clapperboard, BookOpen, Users, Tv, Dices,
-  Sparkles, CornerDownLeft, NotebookPen, Mic, BrainCircuit,
+  Search, Menu, X, Clapperboard, BookOpen, Users, Tv, Trophy, Dices, Waypoints,
+  Sparkles, CornerDownLeft, NotebookPen, Scale, Mic, BrainCircuit,
 } from 'lucide-react';
 import { useLibrary } from '@/store/library';
 import { Button } from '@/components/ui/button';
@@ -12,7 +12,7 @@ import { Monogram } from './monogram';
 import { TIER_META, type CharacterSummary } from '@/lib/types';
 import { cn } from '@/lib/utils';
 
-type ViewName = 'characters' | 'tropes' | 'stories' | 'cast' | 'room' | 'voices';
+type ViewName = 'characters' | 'tropes' | 'stories' | 'cast' | 'favorites' | 'ledger' | 'constellation' | 'brain' | 'room' | 'voices';
 
 const VIEW_LINKS: { view: ViewName; label: string; icon: typeof Users }[] = [
   { view: 'characters', label: 'Characters grid', icon: Users },
@@ -20,6 +20,10 @@ const VIEW_LINKS: { view: ViewName; label: string; icon: typeof Users }[] = [
   { view: 'stories', label: 'Stories', icon: Tv },
   { view: 'voices', label: 'Voice Department', icon: Mic },
   { view: 'cast', label: 'Cast a Story', icon: Clapperboard },
+  { view: 'favorites', label: 'Fan Favorites', icon: Trophy },
+  { view: 'ledger', label: 'The Ledger', icon: Scale },
+  { view: 'constellation', label: 'Constellation', icon: Waypoints },
+  { view: 'brain', label: 'The Brain', icon: BrainCircuit },
   { view: 'room', label: 'Development Room', icon: NotebookPen },
 ];
 
@@ -38,7 +42,6 @@ export function VaultHeader() {
   const view = useLibrary(s => s.view);
   const setView = useLibrary(s => s.setView);
   const openTrope = useLibrary(s => s.openTrope);
-  const openBrain = useLibrary(s => s.openBrain);
 
   const [localQuery, setLocalQuery] = useState(query);
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -308,6 +311,58 @@ export function VaultHeader() {
             <span className="hidden sm:inline">Cast a Story</span>
             <span className="sr-only">Cast a Story</span>
           </button>
+          <button
+            type="button"
+            aria-pressed={view === 'favorites'}
+            onClick={() => setView('favorites')}
+            className={cn(
+              'flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-semibold transition-colors',
+              view === 'favorites' ? 'bg-amber-500/20 text-amber-300' : 'text-zinc-500 hover:text-zinc-300'
+            )}
+          >
+            <Trophy className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">Favorites</span>
+            <span className="sr-only">Fan Favorites</span>
+          </button>
+          <button
+            type="button"
+            aria-pressed={view === 'ledger'}
+            onClick={() => setView('ledger')}
+            className={cn(
+              'flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-semibold transition-colors',
+              view === 'ledger' ? 'bg-amber-500/15 text-amber-300' : 'text-zinc-500 hover:text-zinc-300'
+            )}
+          >
+            <Scale className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">The Ledger</span>
+            <span className="sr-only">The Ledger</span>
+          </button>
+          <button
+            type="button"
+            aria-pressed={view === 'constellation'}
+            onClick={() => setView('constellation')}
+            className={cn(
+              'flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-semibold transition-colors',
+              view === 'constellation' ? 'bg-amber-500/15 text-amber-300' : 'text-zinc-500 hover:text-zinc-300'
+            )}
+          >
+            <Waypoints className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">Constellation</span>
+            <span className="sr-only">Constellation</span>
+          </button>
+          <button
+            type="button"
+            aria-pressed={view === 'brain'}
+            onClick={() => setView('brain')}
+            className={cn(
+              'flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-semibold transition-colors',
+              view === 'brain' ? 'bg-violet-500/20 text-violet-300' : 'text-zinc-500 hover:text-zinc-300'
+            )}
+          >
+            <BrainCircuit className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">The Brain</span>
+            <span className="sr-only">The Brain</span>
+          </button>
           {/* Development Room stays reachable — via the search palette (type
               "room"), the footer link, and ?view=room — but no longer holds a
               top-level seat: the episode companion is the front door now */}
@@ -464,16 +519,6 @@ export function VaultHeader() {
           <Button
             size="sm"
             variant="outline"
-            onClick={() => openBrain(null)}
-            aria-label="Open the Brain — the vault knowledge graph"
-            className="h-9 border-violet-500/30 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20 hover:text-violet-200"
-          >
-            <BrainCircuit className="h-4 w-4 sm:hidden" aria-hidden />
-            <span className="hidden sm:inline">Brain</span>
-          </Button>
-          <Button
-            size="sm"
-            variant="outline"
             onClick={surprise}
             aria-label="Surprise me with a random character"
             className="h-9 border-amber-500/30 bg-amber-500/10 text-amber-300 hover:bg-amber-500/20 hover:text-amber-200"
@@ -532,7 +577,7 @@ export function VaultHeader() {
             {typeof stats.withBibles === 'number' && stats.characters > 0 && (
               <span
                 className="hidden items-center gap-2 whitespace-nowrap lg:flex"
-                title="26-field story engines written. The writers' room is working through the vault"
+                title="26-field story-engine bibles written. The writers' room is working through the vault"
               >
                 <span className="flex h-1.5 w-16 overflow-hidden rounded-full bg-zinc-800" aria-hidden>
                   <span
@@ -543,7 +588,7 @@ export function VaultHeader() {
                 <strong className="font-semibold tabular-nums text-zinc-300">
                   {stats.withBibles.toLocaleString()}
                 </strong>{' '}
-                <span className="text-zinc-500">story engines</span>
+                <span className="text-zinc-500">story bibles</span>
               </span>
             )}
           </div>

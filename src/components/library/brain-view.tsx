@@ -66,13 +66,13 @@ interface InsightsPayload {
 
 // ---- type + edge chrome ----------------------------------------------------
 
-const TYPE_META: Record<BrainNodeType, { label: string; color: string; icon: typeof Users }> = {
-  character: { label: 'Characters', color: '#f59e0b', icon: Users },
-  trope: { label: 'Tropes', color: '#8b5cf6', icon: BookOpen },
-  show: { label: 'Stories', color: '#34d399', icon: Tv },
+const TYPE_META: Record<BrainNodeType, { label: string; singular: string; color: string; icon: typeof Users }> = {
+  character: { label: 'Characters', singular: 'Character', color: '#f59e0b', icon: Users },
+  trope: { label: 'Tropes', singular: 'Trope', color: '#8b5cf6', icon: BookOpen },
+  show: { label: 'Stories', singular: 'Story', color: '#34d399', icon: Tv },
   // Brain 3.0 node types — the casting half of the vault
-  va: { label: 'Voice Actors', color: '#60a5fa', icon: Mic },
-  episode: { label: 'Episodes', color: '#94a3b8', icon: Clapperboard },
+  va: { label: 'Voice Actors', singular: 'Voice Actor', color: '#60a5fa', icon: Mic },
+  episode: { label: 'Episodes', singular: 'Episode', color: '#94a3b8', icon: Clapperboard },
 };
 
 const EDGE_META: Record<BrainEdgeKind, { color: string; label: string }> = {
@@ -1078,7 +1078,7 @@ export function BrainView() {
           {(Object.keys(TYPE_META) as BrainNodeType[]).map(t => (
             <span key={t} className="flex items-center gap-1.5 text-[10px] text-zinc-400">
               <span className="h-2 w-2 rounded-full" style={{ background: TYPE_META[t].color }} aria-hidden />
-              {TYPE_META[t].label.slice(0, -1)}
+              {TYPE_META[t].singular}
             </span>
           ))}
           <span className="mt-0.5 flex flex-wrap gap-x-2 gap-y-0.5 text-[9px] text-zinc-500">
